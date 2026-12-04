@@ -1,0 +1,12 @@
+{
+  "projections": 4096,
+  "distinct": 2048,
+  "coverage": {
+    "[0, 2]": 1024,
+    "[1, 3]": 1024
+  },
+  "wrong_replica_count": 0,
+  "missing": 0,
+  "bad_count": 0,
+  "first_mismatch": []
+}

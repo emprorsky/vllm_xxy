@@ -1,0 +1,6 @@
+ready pin-A 34.26878523826599
+data/replay-pin-A-fit-warm-mixed-0.json 2780.4689763370343 71.68274037539932 0
+data/replay-pin-A-dp0-correct-correct-mixed-0.json 1035.863942950241 None 0
+data/replay-pin-A-dp1-correct-correct-mixed-0.json 986.7368343228306 None 0
+{'ref': 'pin-A-dp0', 'candidate': 'pin-A-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'pin-A-dp1', 'candidate': 'pin-A-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

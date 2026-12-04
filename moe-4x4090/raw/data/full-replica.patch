@@ -1,0 +1,56 @@
+--- model_executor/layers/fused_moe/layer.py
++++ model_executor/layers/fused_moe/layer.py
+@@ -247,6 +247,14 @@
+     moe_activation = MoEActivation.from_str(activation)
+     is_act_and_mul = moe_activation.is_gated
+ 
++    import re, os
++    token=re.search(r'(?:^|\.)layers\.(\d+)\.',layer_name+'.')
++    if token and int(token[1]) in {int(x) for x in os.environ['EP_REPLICA_LAYERS'].split(',')}:
++        assert is_sequence_parallel and num_experts==128 and top_k==8
++        tp_size=dp_size=pcp_size=1
++        is_sequence_parallel=False
++        from vllm.logger import init_logger
++        init_logger(__name__).info("EP4 full local replica layer=%s mode=%s",token[1],os.environ['EP_FULL_MODE'])
+     moe_parallel_config = make_parallel_config(
+         tp_size=tp_size,
+         dp_size=dp_size,
+
+--- model_executor/layers/fused_moe/experts/triton_moe.py
++++ model_executor/layers/fused_moe/experts/triton_moe.py
+@@ -383,6 +383,15 @@
+             block_shape=self.block_shape,
+         )
+ 
++        import os
++        full_replica = w1.shape[0] == 128 and global_num_experts == 128 and top_k_num == 8 and os.environ.get('EP_FULL_MODE') is not None
++        if full_replica and os.environ['EP_FULL_MODE'] == 'treecfg':
++            from vllm.model_executor.layers.fused_moe.experts import replicate_tree
++            sizes = replicate_tree.sizes()
++            if sizes is not None:
++                config = try_get_optimal_moe_config(
++                    torch.Size([32,*w1.shape[1:]]),torch.Size([32,*w2.shape[1:]]),top_k_num,
++                    self.quant_config.config_name(hidden_states.dtype),2*sum(sizes),block_shape=self.block_shape)
+         compute_dtype = (
+             self.moe_config.in_dtype
+             if self.activation_key == kInt8StaticTensorSym
+@@ -816,9 +825,16 @@
+                 return routed
+             self._run_post_gemm2_hook(routed, output)
+         else:
+-            self._finalize_expert_output(
+-                intermediate_cache3, output, topk_ids, expert_map
+-            )
++            if full_replica and os.environ['EP_FULL_MODE'] in ('tree','treecfg'):
++                assert self._apply_router_weight_in_gemm2(apply_router_weight_on_input) and not apply_router_weight_on_input
++                from vllm.model_executor.layers.fused_moe.experts import replicate_tree
++                if not getattr(self,'_canonical_seen',False):
++                    from vllm.logger import init_logger
++                    self._canonical_seen=True
++                    init_logger(__name__).info("EP4 canonical partial reduction M=%s",num_tokens)
++                replicate_tree.apply(intermediate_cache3,output,topk_ids)
++            else:
++                self._finalize_expert_output(intermediate_cache3,output,topk_ids,expert_map)
+         return None
+ 
+     def moe_sum(

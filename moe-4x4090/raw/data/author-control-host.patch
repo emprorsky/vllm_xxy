@@ -1,0 +1,10 @@
+--- model_executor/models/qwen3_moe.py
++++ model_executor/models/qwen3_moe.py
+@@ -204,6 +204,7 @@
+             self.shared_expert_gate = None
+             self.shared_expert = None
+ 
++        torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction = False
+         self.experts = FusedMoEFactory(
+             shared_experts=self.shared_expert,
+             gate=self.gate,

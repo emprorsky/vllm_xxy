@@ -1,0 +1,5 @@
+set -eu -o pipefail
+exec 9>gpu.lock
+while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 4;done
+export EP_TREE_FILE="$PWD/data/nccl-trees.json" EP_OBS_PATH="$PWD/full-experts"
+timeout -k 6 150 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 replica_oracle_check.py

@@ -1,0 +1,7 @@
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+0 1 13 10
+0 48 13 12
+0 256 13 13

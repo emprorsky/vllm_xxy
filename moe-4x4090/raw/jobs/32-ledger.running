@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+while test "$(date +%s)" -lt "$((EP_STOP_EPOCH-45))";do "$p" live_ledger.py; sleep 45;done
+"$p" live_ledger.py

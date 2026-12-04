@@ -1,0 +1,50 @@
+rank0 N=1: replay bit-exact
+rank1 N=1: replay bit-exact
+rank2 N=1: replay bit-exact
+rank3 N=1: replay bit-exact
+rank0 N=4: replay bit-exactrank3 N=4: replay bit-exactrank1 N=4: replay bit-exactrank2 N=4: replay bit-exact
+
+
+
+rank0 N=32: replay bit-exactrank2 N=32: replay bit-exactrank1 N=32: replay bit-exact
+rank3 N=32: replay bit-exact
+
+
+rank0 PASS
+rank3 PASSrank2 PASSrank1 PASS
+
+
+W1204 05:08:38.943000 9173 site-packages/torch/distributed/elastic/agent/server/api.py:753] Received 15 death signal, shutting down workers
+W1204 05:08:38.946000 9173 site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9181 closing signal SIGTERM
+W1204 05:08:38.948000 9173 site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9182 closing signal SIGTERM
+W1204 05:08:38.949000 9173 site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9183 closing signal SIGTERM
+W1204 05:08:38.949000 9173 site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 9184 closing signal SIGTERM
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/run.py", line 1032, in <module>
+    main()
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 367, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/run.py", line 1028, in main
+    run(args)
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/run.py", line 1019, in run
+    elastic_launch(
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 194, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 374, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 745, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 923, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 9173 got signal: 15

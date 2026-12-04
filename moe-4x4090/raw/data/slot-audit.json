@@ -1,0 +1,130 @@
+[
+  {
+    "group": "SlotHot",
+    "layer": 0,
+    "moved_slots": 123,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 3248,
+    "default_adjacent": 2623
+  },
+  {
+    "group": "SlotPair",
+    "layer": 0,
+    "moved_slots": 124,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 13387,
+    "default_adjacent": 2623
+  },
+  {
+    "group": "SlotHot",
+    "layer": 1,
+    "moved_slots": 127,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 3460,
+    "default_adjacent": 2683
+  },
+  {
+    "group": "SlotPair",
+    "layer": 1,
+    "moved_slots": 124,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 11295,
+    "default_adjacent": 2683
+  },
+  {
+    "group": "SlotHot",
+    "layer": 2,
+    "moved_slots": 125,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 4177,
+    "default_adjacent": 3297
+  },
+  {
+    "group": "SlotPair",
+    "layer": 2,
+    "moved_slots": 123,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 12637,
+    "default_adjacent": 3297
+  },
+  {
+    "group": "SlotHot",
+    "layer": 3,
+    "moved_slots": 127,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 3624,
+    "default_adjacent": 2210
+  },
+  {
+    "group": "SlotPair",
+    "layer": 3,
+    "moved_slots": 125,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 9499,
+    "default_adjacent": 2210
+  },
+  {
+    "group": "SlotHot",
+    "layer": 4,
+    "moved_slots": 126,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 7184,
+    "default_adjacent": 2286
+  },
+  {
+    "group": "SlotPair",
+    "layer": 4,
+    "moved_slots": 126,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 11711,
+    "default_adjacent": 2286
+  },
+  {
+    "group": "SlotHot",
+    "layer": 5,
+    "moved_slots": 123,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 5732,
+    "default_adjacent": 2513
+  },
+  {
+    "group": "SlotPair",
+    "layer": 5,
+    "moved_slots": 123,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 9518,
+    "default_adjacent": 2513
+  },
+  {
+    "group": "SlotHot",
+    "layer": 6,
+    "moved_slots": 126,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 4842,
+    "default_adjacent": 1845
+  },
+  {
+    "group": "SlotPair",
+    "layer": 6,
+    "moved_slots": 125,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 11529,
+    "default_adjacent": 1845
+  },
+  {
+    "group": "SlotHot",
+    "layer": 7,
+    "moved_slots": 125,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 9315,
+    "default_adjacent": 1920
+  },
+  {
+    "group": "SlotPair",
+    "layer": 7,
+    "moved_slots": 123,
+    "moved_ranks": 0,
+    "adjacent_cooccurrence": 13106,
+    "default_adjacent": 1920
+  }
+]

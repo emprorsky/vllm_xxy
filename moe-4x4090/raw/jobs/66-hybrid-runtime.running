@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-hybrid.py
+for n in 8 32 0 2 128;do "$p" launch-graph-tag.py graph-combo-switch-$n || true;done

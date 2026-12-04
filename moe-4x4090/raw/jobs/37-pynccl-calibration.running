@@ -1,0 +1,4 @@
+set -eu -o pipefail
+exec 9>gpu.lock;flock 9
+export EP_OBS_PATH="$PWD/ep4-packet"
+timeout -k 5 300 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 comm_screen.py

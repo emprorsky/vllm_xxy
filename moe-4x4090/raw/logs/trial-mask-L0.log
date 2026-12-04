@@ -1,0 +1,11 @@
+ready mask-L0 34.26976037025452
+data/replay-mask-L0-fit-warm-mixed-0.json 2679.5899380780565 74.2627062834798 0
+data/replay-mask-L0-dp0-correct-correct-mixed-0.json 1035.3555685620013 None 0
+data/replay-mask-L0-dp1-correct-correct-mixed-0.json 1082.4204930821704 None 0
+data/replay-mask-L0-correct-correct-mixed-0.json 997.4407907800523 None 0
+data/replay-mask-L0-dev-main-mixed-0.json 9595.147581726631 68.65375861525536 0
+data/replay-mask-L0-dev-main-mixed-1.json 10332.650664071221 65.14373505488038 0
+data/replay-mask-L0-dev-main-mixed-2.json 8625.355245980092 66.65460113435984 0
+data/replay-mask-L0-dev-main-mixed-3.json 10473.553965385778 66.70843553729355 0
+data/replay-mask-L0-dev-main-mixed-4.json 10207.348148265984 80.93552151694894 0
+{'ref': 'dev01-A', 'candidate': 'mask-L0', 'exact_requests': 8, 'requests': 16, 'equal_positions': 90, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.5886073112487793}

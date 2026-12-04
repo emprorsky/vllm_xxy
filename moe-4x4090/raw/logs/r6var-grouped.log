@@ -1,0 +1,3 @@
+{"tokens_per_rank": 4, "ms_per_layer_median": 1.4847999811172485, "ms_per_layer_min": 1.4374560117721558, "ms_per_layer_max": 2.30297589302063, "host_ms_per_layer_rank0": 1.4901584945619106, "send_rows": 15, "recv_rows": 13, "received_branches": null}
+{"tokens_per_rank": 32, "ms_per_layer_median": 1.486847996711731, "ms_per_layer_min": 1.449720025062561, "ms_per_layer_max": 2.8689920902252197, "host_ms_per_layer_rank0": 1.491645583882928, "send_rows": 117, "recv_rows": 117, "received_branches": null}
+{"tokens_per_rank": 128, "ms_per_layer_median": 1.5905280113220215, "ms_per_layer_min": 1.5633920431137085, "ms_per_layer_max": 5.080848217010498, "host_ms_per_layer_rank0": 1.5956924762576818, "send_rows": 459, "recv_rows": 460, "received_branches": null}

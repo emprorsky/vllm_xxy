@@ -1,0 +1,26 @@
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+1 81 pass
+3 81 pass
+2 81 pass
+0 81 pass
+{'ref': 'graph-A-dp0', 'candidate': 'graph-small-8-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-small-8-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp0', 'candidate': 'graph-small-32-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-small-32-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp0', 'candidate': 'graph-small-128-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-small-128-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

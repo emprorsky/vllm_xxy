@@ -1,0 +1,36 @@
+--- a/distributed/eplb/eplb_state.py
++++ b/distributed/eplb/eplb_state.py
+@@ -1035,6 +1035,33 @@
+         # Perform all-reduce to get the expert load across all ranks for each model
+         global_expert_load_windows = self._allreduce_list(global_expert_load_windows)
+ 
++        # The existing all-reduce has produced the same logical loads for every rank.
++        # Decide on one rank, then publish a single decision before any worker starts.
++        if (not is_profile and rank_mapping is None and not use_last_expert_load
++                and self.is_async and len(self.model_states) == 1):
++            import os as _os
++            import torch.distributed as _dist
++            ms = next(iter(self.model_states.values()))
++            if ms.model.num_physical_experts == ms.model.num_logical_experts:
++                load = global_expert_load_windows[0]
++                flag = torch.zeros(1, device=load.device, dtype=torch.int32)
++                if ep_rank == 0:
++                    with gpu_sync_allowed():
++                        mapping = ms.physical_to_logical_map.cpu()
++                        loads = load.cpu()
++                    if (mapping >= 0).all():
++                        ratio = _rank_load_imbalance(loads, mapping, ep_group.size())
++                        cap = float(_os.environ['EP_ROI_LIMIT'])
++                        skip = ratio < cap
++                        flag.fill_(int(skip))
++                        logger.info("EP4 ROI cap=%.3f imbalance=%.4f skip=%s", cap, ratio, skip)
++                _dist.broadcast(flag, group=ep_group, group_src=0)
++                with gpu_sync_allowed():
++                    skip_here = bool(flag.item())
++                if skip_here:
++                    ms.last_expert_load = load
++                    return None
++
+         # TODO(bowen): Treat differently for prefill and decode nodes
+         if rank_mapping is not None and len(rank_mapping) == ep_group.size():
+             # NOTE(yongji): scale down, we need to rebalance the experts on

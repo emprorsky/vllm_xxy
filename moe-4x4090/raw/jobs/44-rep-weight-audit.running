@@ -1,0 +1,7 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-repaudit.py
+export EP_REPLICA_LAYERS=0,1,2,3,4,5,6,7 EP_OBS_PATH="$PWD/rep-audit" EP_GRAPHS=default
+"$p" serve_batch.py rep-weights A pinned-client.sh --timeout 500 >logs/trial-rep-weights.log 2>&1
+"$p" verify_replicas.py
+for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r rep-weights-dp$r;done

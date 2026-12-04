@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" repair-fusion-wave.py
+bash jobs/53-fused-gate-up.running

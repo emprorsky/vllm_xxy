@@ -1,0 +1,538 @@
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+(MainProcess pid=164451) INFO 12-04 08:21:40 [serve.py:128] Defaulting api_server_count to data_parallel_size (2).
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:38] 
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:38]        █     █     █▄   ▄█
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.35.0rc1.dev179+g519fc2628
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:38]   █▄█▀ █     █     █     █  model   /root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:38] 
+(MainProcess pid=164451) INFO 12-04 08:21:40 [startup.py:96] non-default args: {'model_tag': '/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer', 'api_server_count': 2, 'host': '127.0.0.1', 'port': 8137, 'model': '/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer', 'dtype': 'bfloat16', 'seed': 42, 'max_model_len': 1024, 'served_model_name': ['epstudy'], 'tensor_parallel_size': 2, 'data_parallel_size': 2, 'enable_expert_parallel': True, 'enable_eplb': True, 'eplb_config': EPLBConfig(window_size=16, step_interval=32, num_redundant_experts=0, draft_num_redundant_experts=None, log_balancedness=False, log_balancedness_interval=1, use_async=True, policy=None, communicator=None, enable_migration_batching=False), 'gpu_memory_utilization': 0.66, 'kv_cache_memory_bytes': 536870912, 'enable_prefix_caching': False, 'max_num_seqs': 8, 'profiler_config': ProfilerConfig(profiler='torch', torch_profiler_dir='/root/autodl-tmp/miniep1/stage2-20261204-episode1/traces/trace-graph-B', torch_profiler_activities=None, proton_profiler_dir='', proton_context='shadow', proton_data='tree', proton_backend=None, proton_mode=None, proton_hook=None, proton_output_format=None, proton_graph_attribution=False, torch_profiler_with_stack=False, torch_profiler_with_flops=False, torch_profiler_use_gzip=True, torch_profiler_dump_cuda_time_total=True, torch_profiler_record_shapes=False, torch_profiler_with_memory=False, capture_torch_profiler=False, detailed_trace_annotation=False, ignore_frontend=False, delay_iterations=0, max_iterations=0, warmup_iterations=0, active_iterations=5, wait_iterations=0)}
+(MainProcess pid=164451) INFO 12-04 08:21:47 [model.py:788] Resolved architecture: Qwen3MoeForCausalLM
+(MainProcess pid=164451) INFO 12-04 08:21:47 [model.py:2434] Using max model len 1024
+(MainProcess pid=164451) INFO 12-04 08:21:47 [vllm.py:1863] Disabling NCCL for DP synchronization when using async scheduling.
+(MainProcess pid=164451) INFO 12-04 08:21:47 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+(MainProcess pid=164451) INFO 12-04 08:21:53 [utils.py:1296] Started DP Coordinator process (PID: 164497)
+(MainProcess pid=164451) INFO 12-04 08:21:53 [numa_utils.py:576] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+(MainProcess pid=164451) INFO 12-04 08:21:53 [utils.py:262] Started 2 API server processes
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+[W1204 08:21:59.909840299 Backend.hpp:556] Warning: setSequenceNumberForGroup() is deprecated and is now a no-op; sequence numbers always start at 0 on every rank. Remove calls to _set_sequence_number_for_group(). (function operator())
+[W1204 08:21:59.909865255 Backend.hpp:556] Warning: setSequenceNumberForGroup() is deprecated and is now a no-op; sequence numbers always start at 0 on every rank. Remove calls to _set_sequence_number_for_group(). (function operator())
+(EngineCore_DP0 pid=164524) INFO 12-04 08:21:59 [core.py:158] Initializing a V1 LLM engine (v0.35.0rc1.dev179+g519fc2628) with config: model='/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer', speculative_config=None, tokenizer='/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=1024, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=2, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None, object_key_prefix=None, object_store='mooncake', object_store_extra_config={}), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=42, served_model_name=epstudy, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::qwen_gdn_attention_core_fused_norm_rocm', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::nemotron_shortcut_gdp', 'vllm::nemotron_shortcut_sdsa_indexer', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16], 'max_prefill_cudagraph_capture_tokens': 16, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8], 'max_decode_cudagraph_capture_requests': 8, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 16, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native']), enable_flashinfer_autotune=True, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)
+(EngineCore_DP0 pid=164524) INFO 12-04 08:21:59 [multiproc_executor.py:192] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=private-network-address (local), world_size=2, local_world_size=2
+(EngineCore_DP1 pid=164525) INFO 12-04 08:21:59 [multiproc_executor.py:192] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=private-network-address (local), world_size=2, local_world_size=2
+(ApiServer_0 pid=164526) INFO 12-04 08:22:00 [model.py:788] Resolved architecture: Qwen3MoeForCausalLM
+(ApiServer_0 pid=164526) INFO 12-04 08:22:00 [model.py:2434] Using max model len 1024
+(ApiServer_1 pid=164527) INFO 12-04 08:22:01 [model.py:788] Resolved architecture: Qwen3MoeForCausalLM
+(ApiServer_1 pid=164527) INFO 12-04 08:22:01 [model.py:2434] Using max model len 1024
+(ApiServer_0 pid=164526) INFO 12-04 08:22:01 [scheduler.py:394] Chunked prefill is enabled with max_num_batched_tokens=2048.
+(ApiServer_0 pid=164526) INFO 12-04 08:22:01 [vllm.py:1863] Disabling NCCL for DP synchronization when using async scheduling.
+(ApiServer_0 pid=164526) INFO 12-04 08:22:01 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+(ApiServer_1 pid=164527) INFO 12-04 08:22:01 [scheduler.py:394] Chunked prefill is enabled with max_num_batched_tokens=2048.
+(ApiServer_1 pid=164527) INFO 12-04 08:22:01 [vllm.py:1863] Disabling NCCL for DP synchronization when using async scheduling.
+(ApiServer_1 pid=164527) INFO 12-04 08:22:01 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+(Worker pid=164570) INFO 12-04 08:22:06 [parallel_state.py:1981] world_size=4 rank=0 local_rank=0 distributed_init_method=tcp://127.0.0.1:38951 backend=nccl
+(Worker pid=164569) INFO 12-04 08:22:07 [parallel_state.py:1981] world_size=4 rank=1 local_rank=1 distributed_init_method=tcp://127.0.0.1:38951 backend=nccl
+(Worker pid=164571) INFO 12-04 08:22:07 [parallel_state.py:1981] world_size=4 rank=3 local_rank=3 distributed_init_method=tcp://127.0.0.1:38951 backend=nccl
+(Worker pid=164572) INFO 12-04 08:22:07 [parallel_state.py:1981] world_size=4 rank=2 local_rank=2 distributed_init_method=tcp://127.0.0.1:38951 backend=nccl
+(Worker pid=164570) INFO 12-04 08:22:08 [pynccl.py:148] vLLM is using nccl==2.30.7
+(Worker pid=164572) WARNING 12-04 08:22:08 [symm_mem.py:71] SymmMemCommunicator: Device capability 8.9 not supported, communicator is not available.
+(Worker pid=164571) WARNING 12-04 08:22:08 [symm_mem.py:71] SymmMemCommunicator: Device capability 8.9 not supported, communicator is not available.
+(Worker pid=164572) WARNING 12-04 08:22:08 [flashinfer_all_reduce.py:467] FlashInfer All Reduce is disabled because it is not supported for world_size=2.
+(Worker pid=164571) WARNING 12-04 08:22:08 [flashinfer_all_reduce.py:467] FlashInfer All Reduce is disabled because it is not supported for world_size=2.
+(Worker pid=164571) WARNING 12-04 08:22:08 [custom_all_reduce.py:295] Custom allreduce is disabled because your platform lacks GPU P2P capability or P2P test failed. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(Worker pid=164572) WARNING 12-04 08:22:08 [custom_all_reduce.py:295] Custom allreduce is disabled because your platform lacks GPU P2P capability or P2P test failed. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(Worker pid=164570) WARNING 12-04 08:22:08 [symm_mem.py:71] SymmMemCommunicator: Device capability 8.9 not supported, communicator is not available.
+(Worker pid=164569) WARNING 12-04 08:22:08 [symm_mem.py:71] SymmMemCommunicator: Device capability 8.9 not supported, communicator is not available.
+(Worker pid=164570) WARNING 12-04 08:22:08 [flashinfer_all_reduce.py:467] FlashInfer All Reduce is disabled because it is not supported for world_size=2.
+(Worker pid=164569) WARNING 12-04 08:22:08 [flashinfer_all_reduce.py:467] FlashInfer All Reduce is disabled because it is not supported for world_size=2.
+(Worker pid=164569) WARNING 12-04 08:22:08 [custom_all_reduce.py:295] Custom allreduce is disabled because your platform lacks GPU P2P capability or P2P test failed. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(Worker pid=164570) WARNING 12-04 08:22:08 [custom_all_reduce.py:295] Custom allreduce is disabled because your platform lacks GPU P2P capability or P2P test failed. To silence this warning, specify disable_custom_all_reduce=True explicitly.
+(Worker pid=164570) INFO 12-04 08:22:08 [cuda_communicator.py:386] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+(Worker pid=164570) INFO 12-04 08:22:08 [cuda_communicator.py:386] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'dp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+(Worker pid=164570) INFO 12-04 08:22:08 [cuda_communicator.py:386] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'ep:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+(Worker pid=164570) INFO 12-04 08:22:08 [cuda_communicator.py:308] Using AgRsAll2AllManager all2all manager.
+(Worker pid=164570) INFO 12-04 08:22:08 [cuda_communicator.py:386] Using ['PYNCCL'] all-reduce backends (in dispatch order) for group 'eplb:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+(Worker pid=164570) INFO 12-04 08:22:08 [parallel_state.py:2461] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank 0, EPLB rank 0
+(Worker pid=164569) INFO 12-04 08:22:09 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+(Worker pid=164570) INFO 12-04 08:22:09 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:09 [model_runner.py:421] Loading model from scratch...
+(Worker pid=164572) INFO 12-04 08:22:09 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+(Worker pid=164571) INFO 12-04 08:22:09 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:09 [flash_attn.py:1201] Using FlashAttention version 2
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:09 [expert_map_manager.py:250] [EP Rank 0/4] Expert parallelism is enabled. Expert placement strategy: linear. Local/global number of experts: 32/128. Experts local to global index map: 0->0, 1->1, 2->2, 3->3, 4->4, 5->5, 6->6, 7->7, 8->8, 9->9, 10->10, 11->11, 12->12, 13->13, 14->14, 15->15, 16->16, 17->17, 18->18, 19->19, 20->20, 21->21, 22->22, 23->23, 24->24, 25->25, 26->26, 27->27, 28->28, 29->29, 30->30, 31->31.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:09 [base_loader.py:149] Initializing model took 0.324936 seconds
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:09 [weight_utils.py:1091] Filesystem type for checkpoints: XFS. Checkpoint size: 10.44 GiB. Available RAM: 439.63 GiB.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:09 [weight_utils.py:1114] Auto-prefetch is disabled because the filesystem (XFS) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:00<00:00,  3.27it/s]
+Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:00<00:00,  3.27it/s]
+Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:00<00:00,  3.89it/s]
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:10 [model_runner.py:461] Model loading took 2.99 GiB memory and 1.135907 seconds
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:10 [model_runner.py:461] Model loading took 2.99 GiB memory and 1.183510 seconds
+Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:00<00:00,  4.63it/s]
+
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:10 [model_runner.py:461] Model loading took 2.99 GiB memory and 1.188283 seconds
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [default_loader.py:572] Loading weights took 0.87 seconds
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [base.py:396] Using MoEPrepareAndFinalizeNaiveDPEPModular
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [utils.py:415] Backends selected for Qwen3MoeForCausalLM (/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer):
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [utils.py:415]   layer     | count | backend                  | modules
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [utils.py:415]   attention |     8 | FLASH_ATTN               | model.layers.[0-7].self_attn.attn
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [utils.py:415]   linear    |    26 | unquantized [w=bfloat16] | model.embed_tokens, model.layers.[0-7].self_attn.{qkv_proj,o_proj}, model.layers.[0-7].mlp.gate, lm_head
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [utils.py:415]   moe       |     8 | TritonExperts            | model.layers.[0-7].mlp.experts.routed_experts
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [model_runner.py:461] Model loading took 2.99 GiB memory and 1.226540 seconds
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [topk_topp_sampler.py:102] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [eplb_utils.py:172] EPLB is enabled for MoE part of model /root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:10 [eplb_communicator.py:119] Initialized EPLB communicator: TorchDistGlooStagedEplbCommunicator.
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:15 [utils.py:428] Using LBNHC KV cache layout.
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:15 [utils.py:428] Using LBNHC KV cache layout.
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:15 [caching.py:357] reconstructed serializable fn from standalone compile artifacts. num_artifacts=3 num_submods=9
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:15 [caching.py:357] reconstructed serializable fn from standalone compile artifacts. num_artifacts=3 num_submods=9
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:15 [decorators.py:322] [backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7c60fbc5b998712db40e3aa794a6a56bb99056f4cd9d4f24beb4b8fea22d2711/rank_1_1/model
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:15 [monitor.py:62] [backbone] torch.compile took 0.27 s in total
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:15 [caching.py:357] reconstructed serializable fn from standalone compile artifacts. num_artifacts=3 num_submods=9
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:15 [caching.py:357] reconstructed serializable fn from standalone compile artifacts. num_artifacts=3 num_submods=9
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:15 [decorators.py:322] [backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7c60fbc5b998712db40e3aa794a6a56bb99056f4cd9d4f24beb4b8fea22d2711/rank_1_0/model
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:15 [monitor.py:62] [backbone] torch.compile took 0.28 s in total
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:15 [decorators.py:322] [backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7c60fbc5b998712db40e3aa794a6a56bb99056f4cd9d4f24beb4b8fea22d2711/rank_0_0/model
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:15 [monitor.py:62] [backbone] torch.compile took 0.29 s in total
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:15 [decorators.py:322] [backbone] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/7c60fbc5b998712db40e3aa794a6a56bb99056f4cd9d4f24beb4b8fea22d2711/rank_0_1/model
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:15 [monitor.py:62] [backbone] torch.compile took 0.29 s in total
+(Worker_DP0_TP0_EP0 pid=164570) WARNING 12-04 08:22:15 [fused_moe.py:1350] Using default MoE config. Performance might be sub-optimal! Config file not found at /root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/model_executor/layers/fused_moe/configs/E=32,N=768,device_name=NVIDIA_GeForce_RTX_4090.json
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:15 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.09 s
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:15 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.08 s
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:15 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.09 s
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:15 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.13 s
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:15 [eplb_state.py:996] Rearranging experts (async mode) (profile)...
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:15 [eplb_state.py:1140] Rearranged experts  (profile)  in 0.15 s.
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:16 [gpu_worker.py:785] Initial free memory 22.85 GiB, reserved 0.5 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:16 [gpu_worker.py:785] Initial free memory 22.85 GiB, reserved 0.5 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:16 [gpu_worker.py:785] Initial free memory 22.85 GiB, reserved 0.5 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:16 [kv_cache_utils.py:1218] GPU KV cache size: 65,536 tokens, Maximum concurrency for 1,024 tokens per request: 64.00x
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:16 [kernel_warmup.py:298] JIT kernel warmup starting.
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:16 [kernel_warmup.py:298] JIT kernel warmup starting.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:16 [kernel_warmup.py:308] JIT kernel warmup finished in 0.00s.
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:16 [kernel_warmup.py:308] JIT kernel warmup finished in 0.00s.
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:16 [gpu_worker.py:785] Initial free memory 22.85 GiB, reserved 0.5 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial free memory between the current run and the previous run where kv_cache_memory_bytes is suggested and update it correspondingly.
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:16 [kv_cache_utils.py:1218] GPU KV cache size: 65,536 tokens, Maximum concurrency for 1,024 tokens per request: 64.00x
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:16 [kernel_warmup.py:298] JIT kernel warmup starting.
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:16 [kernel_warmup.py:298] JIT kernel warmup starting.
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:16 [kernel_warmup.py:308] JIT kernel warmup finished in 0.00s.
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:16 [kernel_warmup.py:308] JIT kernel warmup finished in 0.00s.
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 4/5 [00:00<00:00, 32.99it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 5/5 [00:00<00:00, 33.25it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/4 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 36.07it/s]Capturing CUDA graphs (FULL): 100%|██████████| 4/4 [00:00<00:00, 36.02it/s]
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:16 [model_runner.py:1244] Graph capturing finished in 1 secs, took 0.05 GiB
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:16 [model_runner.py:1244] Graph capturing finished in 1 secs, took 0.05 GiB
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:16 [model_runner.py:1244] Graph capturing finished in 1 secs, took 0.05 GiB
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:16 [model_runner.py:1244] Graph capturing finished in 1 secs, took 0.05 GiB
+(Worker_DP0_TP1_EP1 pid=164569) INFO 12-04 08:22:17 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(Worker_DP1_TP1_EP3 pid=164571) INFO 12-04 08:22:17 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:17 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(Worker_DP1_TP0_EP2 pid=164572) INFO 12-04 08:22:17 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:17 [core.py:447] init engine (profile, create kv cache, warmup model) took 2.59 s (compilation: 0.29 s)
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:17 [core.py:447] init engine (profile, create kv cache, warmup model) took 2.66 s (compilation: 0.29 s)
+(VLLM_DP_Coordinator pid=164497) INFO 12-04 08:22:18 [coordinator.py:268] All engine subscriptions received by DP coordinator
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:18 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+(MainProcess pid=164451) INFO 12-04 08:22:18 [utils.py:664] Waiting for API servers to complete ...
+(ApiServer_0 pid=164526) WARNING 12-04 08:22:18 [loggers.py:1400] AsyncLLM created with api_server_count more than 1; disabling stats logging to avoid incomplete stats.
+(ApiServer_1 pid=164527) WARNING 12-04 08:22:18 [loggers.py:1400] AsyncLLM created with api_server_count more than 1; disabling stats logging to avoid incomplete stats.
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:18 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+(ApiServer_0 pid=164526) WARNING 12-04 08:22:18 [async_llm.py:263] Frontend CPU profiling is disabled when multiple API server processes share an engine.
+(ApiServer_1 pid=164527) WARNING 12-04 08:22:18 [async_llm.py:263] Frontend CPU profiling is disabled when multiple API server processes share an engine.
+(ApiServer_0 pid=164526) INFO 12-04 08:22:18 [entry.py:135] Supported tasks: ['generate']
+(ApiServer_1 pid=164527) INFO 12-04 08:22:18 [entry.py:135] Supported tasks: ['generate']
+(ApiServer_0 pid=164526) WARNING 12-04 08:22:18 [api_router.py:63] Profiler with mode 'torch' is enabled in the API server. This should ONLY be used for local development!
+(ApiServer_1 pid=164527) WARNING 12-04 08:22:18 [api_router.py:63] Profiler with mode 'torch' is enabled in the API server. This should ONLY be used for local development!
+(ApiServer_0 pid=164526) INFO 12-04 08:22:18 [factories.py:109] Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+(ApiServer_1 pid=164527) INFO 12-04 08:22:18 [factories.py:109] Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [hf.py:762] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+(ApiServer_0 pid=164526) WARNING 12-04 08:22:19 [model.py:2156] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [hf.py:762] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+(ApiServer_1 pid=164527) WARNING 12-04 08:22:19 [model.py:2156] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [entry.py:139] Starting vLLM server on http://127.0.0.1:8137
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:189] Available routes are:
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /openapi.json, Methods: GET, HEAD
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /docs, Methods: GET, HEAD
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /redoc, Methods: GET, HEAD
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /load, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /version, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /kv_event_sources, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /health, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /health_generate, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /metrics, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /start_profile, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /stop_profile, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /tokenize, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /detokenize, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/models, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/systemone, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/decisions, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /ping, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /ping, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /invocations, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions/batch, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses/{response_id}, Methods: GET
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/completions, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/messages, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/messages/count_tokens, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /generative_scoring, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /scale_elastic_ep, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /is_scaling_elastic_ep, Methods: POST
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions/render, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/messages/render, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/completions/render, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses/render, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions/derender, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/completions/derender, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /inference/v1/generate, Methods: POST (disabled)
+(ApiServer_0 pid=164526) INFO 12-04 08:22:19 [launcher.py:199] Route: /inference/v1/abort_requests, Methods: POST (disabled)
+INFO:     Started server process [164526]
+INFO:     Waiting for application startup.
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [entry.py:139] Starting vLLM server on http://127.0.0.1:8137
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:189] Available routes are:
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /openapi.json, Methods: GET, HEAD
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /docs, Methods: GET, HEAD
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /redoc, Methods: GET, HEAD
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /load, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /version, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /kv_event_sources, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /health, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /health_generate, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /metrics, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /start_profile, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /stop_profile, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /tokenize, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /detokenize, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/models, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/systemone, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/decisions, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /ping, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /ping, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /invocations, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions/batch, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses/{response_id}, Methods: GET
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/completions, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/messages, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/messages/count_tokens, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /generative_scoring, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /scale_elastic_ep, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /is_scaling_elastic_ep, Methods: POST
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions/render, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/messages/render, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/completions/render, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/responses/render, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/chat/completions/derender, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /v1/completions/derender, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /inference/v1/generate, Methods: POST (disabled)
+(ApiServer_1 pid=164527) INFO 12-04 08:22:19 [launcher.py:199] Route: /inference/v1/abort_requests, Methods: POST (disabled)
+INFO:     Started server process [164527]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:55902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+(Worker_DP0_TP0_EP0 pid=164570) WARNING 12-04 08:22:20 [jit_monitor.py:143] Triton kernel JIT compilation during inference: fused_moe_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:20 [eplb_state.py:996] Rearranging experts (async mode) ...
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+(Worker_DP0_TP0_EP0 pid=164570) WARNING 12-04 08:22:20 [eplb_state.py:872] Async EPLB rearrangement still in progress after 32 steps: 1/8 layers of /root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer committed, slowest EP ranks [2, 3]: transferring layer 1
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+(Worker_DP0_TP0_EP0 pid=164570) WARNING 12-04 08:22:21 [eplb_state.py:872] Async EPLB rearrangement still in progress after 64 steps: 3/8 layers of /root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer committed, slowest EP ranks [0, 1, 2, 3]: transferring layer 3
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55918 - "POST /v1/completions HTTP/1.1" 200 OK
+(Worker_DP0_TP0_EP0 pid=164570) WARNING 12-04 08:22:21 [eplb_state.py:872] Async EPLB rearrangement still in progress after 96 steps: 4/8 layers of /root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer committed, slowest EP ranks [0, 1, 2, 3]: published layer 4
+(ApiServer_0 pid=164526) INFO 12-04 08:22:21 [api_router.py:42] Starting profiler...
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:21 [wrapper.py:248] Torch profiling enabled. Traces will be saved to: /root/autodl-tmp/miniep1/stage2-20261204-episode1/traces/trace-graph-B
+USDT:2026-12-04 08:22:21 164569:164569 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 08:22:21 164571:164571 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 08:22:21 164570:164570 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 08:22:21 164572:164572 SyncActivityProfilerHandler.cpp:39] profiler_start
+(ApiServer_0 pid=164526) INFO 12-04 08:22:21 [api_router.py:47] Profiler started.
+INFO:     127.0.0.1:55940 - "POST /start_profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55954 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55964 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55976 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55988 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55972 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56018 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56032 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56000 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56014 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56058 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56034 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56050 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56064 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56096 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56076 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56084 - "POST /v1/completions HTTP/1.1" 200 OK
+(ApiServer_0 pid=164526) INFO 12-04 08:22:22 [api_router.py:53] Stopping profiler...
+USDT:2026-12-04 08:22:22 164569:164569 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 08:22:22 164570:164570 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 08:22:22 164571:164571 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 08:22:22 164572:164572 SyncActivityProfilerHandler.cpp:46] profiler_stop
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                   execute_context_0(0)_generation_8(8)         0.00%       0.000us         0.00%       0.000us       0.000us      54.728ms        32.67%      54.728ms       3.649ms            15  
+                                      vllm::moe_forward        18.35%      29.856ms        26.45%      43.020ms       1.793ms      54.304ms        32.42%      55.062ms       2.294ms            24  
+                 execute_context_3(212)_generation_1(1)         0.00%       0.000us         0.00%       0.000us       0.000us      51.588ms        30.80%      51.588ms      51.588ms             1  
+                 execute_context_4(339)_generation_4(4)         0.00%       0.000us         0.00%       0.000us       0.000us      46.975ms        28.04%      46.975ms      46.975ms             1  
+                         Memcpy DtoH (Device -> Pinned)         0.00%       0.000us         0.00%       0.000us       0.000us      32.686ms        19.51%      32.686ms     272.381us           120  
+ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsSt...         0.00%       0.000us         0.00%       0.000us       0.000us      28.290ms        16.89%      28.290ms     392.910us            72  
+ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsSto...         0.00%       0.000us         0.00%       0.000us       0.000us      23.423ms        13.98%      23.423ms      96.790us           242  
+                 execute_context_1(104)_generation_0(0)         0.00%       0.000us         0.00%       0.000us       0.000us      21.528ms        12.85%      21.528ms      21.528ms             1  
+                         Memcpy HtoD (Pinned -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us      20.984ms        12.53%      20.984ms     255.907us            82  
+ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelA...         0.00%       0.000us         0.00%       0.000us       0.000us      17.380ms        10.38%      17.380ms     724.172us            24  
+                                       fused_moe_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      15.710ms         9.38%      15.710ms      61.368us           256  
+                   execute_context_0(0)_generation_7(7)         0.00%       0.000us         0.00%       0.000us       0.000us      10.692ms         6.38%      10.692ms       3.564ms             3  
+ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKern...         0.00%       0.000us         0.00%       0.000us       0.000us       9.437ms         5.63%       9.437ms      65.537us           144  
+                   execute_context_0(0)_generation_4(4)         0.00%       0.000us         0.00%       0.000us       0.000us       6.432ms         3.84%       6.432ms       2.144ms             3  
+                                       vllm::all_reduce         1.21%       1.969ms         3.53%       5.746ms     212.830us       6.384ms         3.81%       6.384ms     236.451us            27  
+ncclDevKernel_ReduceScatter_Sum_bf16_RING_LL(ncclDev...         0.00%       0.000us         0.00%       0.000us       0.000us       4.830ms         2.88%       4.830ms      46.441us           104  
+                                       vllm::all_gather         1.88%       3.051ms         5.29%       8.607ms     253.160us       4.778ms         2.85%       4.809ms     141.439us            34  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us       4.622ms         2.76%       4.622ms      38.198us           121  
+                                               aten::mm         2.08%       3.376ms         3.82%       6.218ms      75.827us       4.544ms         2.71%       4.545ms      55.422us            82  
+                                        cudaMemcpyAsync         1.58%       2.572ms         1.65%       2.684ms      11.374us       2.500ms         1.49%       2.500ms      10.592us           236  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us       1.457ms         0.87%       1.457ms      15.026us            97  
+                                      _copy_rows_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     926.978us         0.55%     926.978us     231.744us             4  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us     648.052us         0.39%     648.052us      11.572us            56  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us     646.265us         0.39%     646.265us       6.214us           104  
+void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bf...         0.00%       0.000us         0.00%       0.000us       0.000us     498.900us         0.30%     498.900us       3.898us           128  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     433.585us         0.26%     433.585us      18.066us            24  
+void vllm::moe::topkGating<8, 128, 4, 16, 32, int, _...         0.00%       0.000us         0.00%       0.000us       0.000us     397.583us         0.24%     397.583us       3.106us           128  
+void vllm::moe::moe_align_block_size_kernel<int>(int...         0.00%       0.000us         0.00%       0.000us       0.000us     371.026us         0.22%     371.026us       2.899us           128  
+void flash::flash_fwd_splitkv_combine_kernel<Flash_f...         0.00%       0.000us         0.00%       0.000us       0.000us     358.191us         0.21%     358.191us       3.444us           104  
+                                       _C::silu_and_mul         0.22%     357.119us         0.34%     553.878us      23.078us     340.810us         0.20%     340.810us      14.200us            24  
+                                  _gumbel_sample_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     324.430us         0.19%     324.430us      32.443us            10  
+void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, in...         0.00%       0.000us         0.00%       0.000us       0.000us     307.536us         0.18%     307.536us       2.403us           128  
+                                  cudaStreamIsCapturing         0.22%     357.990us         0.22%     361.026us       1.011us     251.720us         0.15%     251.720us       0.705us           357  
+                        _eplb_map_and_record_i32_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     244.811us         0.15%     244.811us       1.913us           128  
+                                _vllm_fa2_C::varlen_fwd         0.51%     823.436us         3.43%       5.578ms     232.419us     244.106us         0.15%     244.106us      10.171us            24  
+void flash::flash_fwd_splitkv_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us     244.106us         0.15%     244.106us      10.171us            24  
+triton_per_fused_rms_norm_rotary_embedding_split_wit...         0.00%       0.000us         0.00%       0.000us       0.000us     240.197us         0.14%     240.197us       1.877us           128  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us     237.002us         0.14%     237.002us      14.813us            16  
+                                            aten::copy_         0.94%       1.534ms         1.75%       2.850ms       6.598us     231.368us         0.14%     237.321us       0.549us           432  
+            triton_red_fused_fused_add_rms_norm_slice_1         0.00%       0.000us         0.00%       0.000us       0.000us     224.714us         0.13%     224.714us       1.756us           128  
+ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_6...         0.00%       0.000us         0.00%       0.000us       0.000us     223.272us         0.13%     223.272us      27.909us             8  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us     207.754us         0.12%     207.754us       1.717us           121  
+triton_per_fused_rms_norm_rotary_embedding_split_wit...         0.00%       0.000us         0.00%       0.000us       0.000us     199.015us         0.12%     199.015us       1.777us           112  
+triton_red_fused_fused_add_rms_norm_sequence_paralle...         0.00%       0.000us         0.00%       0.000us       0.000us     195.109us         0.12%     195.109us       1.524us           128  
+void vllm::reshape_and_cache_flash_kernel<__nv_bfloa...         0.00%       0.000us         0.00%       0.000us       0.000us     177.928us         0.11%     177.928us       1.390us           128  
+                                       cuLaunchKernelEx         1.68%       2.740ms         1.69%       2.745ms       8.318us     148.998us         0.09%     148.998us       0.452us           330  
+void vllm::moe::count_and_sort_expert_tokens_kernel<...         0.00%       0.000us         0.00%       0.000us       0.000us     145.518us         0.09%     145.518us       1.137us           128  
+                                          memcpy32_post         0.00%       0.000us         0.00%       0.000us       0.000us     139.426us         0.08%     139.426us       0.845us           165  
+ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f...         0.00%       0.000us         0.00%       0.000us       0.000us     132.132us         0.08%     132.132us      16.516us             8  
+                           _moe_C::moe_align_block_size         0.34%     559.119us         0.75%       1.226ms      51.097us     126.662us         0.08%     126.662us       5.278us            24  
+                                            aten::fill_         0.82%       1.332ms         1.61%       2.617ms       8.178us     123.935us         0.07%     123.935us       0.387us           320  
+                            _gather_block_tables_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     110.659us         0.07%     110.659us      11.066us            10  
+std::enable_if<!(false), void>::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us     108.869us         0.06%     108.869us       2.268us            48  
+               _combine_sampled_and_draft_tokens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      99.589us         0.06%      99.589us       9.959us            10  
+                                    _apply_write_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      98.628us         0.06%      98.628us       7.045us            14  
+                                        _moe_C::moe_sum         0.16%     261.802us         0.26%     429.756us      17.906us      98.023us         0.06%      98.023us       4.084us            24  
+                                   _moe_C::topk_softmax         0.30%     485.689us         0.60%     983.817us      40.992us      82.436us         0.05%      82.436us       3.435us            24  
+                   _get_num_sampled_and_rejected_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      81.795us         0.05%      81.795us       8.180us            10  
+                                            aten::index         0.59%     955.168us         1.14%       1.851ms      42.078us      76.064us         0.05%      83.584us       1.900us            44  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      69.246us         0.04%      69.246us       0.844us            82  
+void cublasLt::splitKreduce_kernel<32, 16, int, __nv...         0.00%       0.000us         0.00%       0.000us       0.000us      65.826us         0.04%      65.826us       1.646us            40  
+            triton_red_fused_fused_add_rms_norm_slice_1         0.42%     682.694us         0.54%     883.613us      36.817us      58.242us         0.03%      58.242us       2.427us            24  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      55.241us         0.03%      55.241us       0.863us            64  
+                                    _post_update_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      52.288us         0.03%      52.288us       5.229us            10  
+triton_per_fused_rms_norm_rotary_embedding_split_wit...         0.29%     479.030us         0.39%     641.799us      26.742us      51.779us         0.03%      51.779us       2.157us            24  
+triton_red_fused_fused_add_rms_norm_sequence_paralle...         1.36%       2.216ms         1.47%       2.396ms      99.836us      46.082us         0.03%      46.082us       1.920us            24  
+                  _C_cache_ops::reshape_and_cache_flash         0.27%     434.522us         0.43%     698.025us      29.084us      46.048us         0.03%      46.048us       1.919us            24  
+                         Memcpy DtoD (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us      40.800us         0.02%      40.800us       1.200us            34  
+triton_per_fused_rms_norm_rotary_embedding_split_wit...         0.20%     318.271us         0.27%     442.502us      21.072us      40.385us         0.02%      40.385us       1.923us            21  
+triton_per_fused_rms_norm_rotary_embedding_split_wit...         0.00%       0.000us         0.00%       0.000us       0.000us      30.564us         0.02%      30.564us       1.910us            16  
+                         _prepare_prefill_inputs_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      30.080us         0.02%      30.080us      10.027us             3  
+void vllm::vocab_embedding::vocab_parallel_embedding...         0.00%       0.000us         0.00%       0.000us       0.000us      28.801us         0.02%      28.801us       1.800us            16  
+void cutlass::Kernel2<cutlass_80_tensorop_bf16_s1681...         0.00%       0.000us         0.00%       0.000us       0.000us      27.073us         0.02%      27.073us       3.384us             8  
+void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_...         0.00%       0.000us         0.00%       0.000us       0.000us      22.113us         0.01%      22.113us       2.764us             8  
+                                        Memset (Device)         0.00%       0.000us         0.00%       0.000us       0.000us      21.956us         0.01%      21.956us       1.372us            16  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      21.535us         0.01%      21.535us       2.154us            10  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      21.504us         0.01%      21.504us       2.150us            10  
+                            triton_red_fused_rms_norm_0         0.00%       0.000us         0.00%       0.000us       0.000us      21.376us         0.01%      21.376us       1.336us            16  
+                          _compute_slot_mappings_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      20.320us         0.01%      20.320us       2.032us            10  
+void at::native::index_elementwise_kernel<128, 4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      20.256us         0.01%      20.256us       2.894us             7  
+                                           aten::arange         0.20%     325.532us         0.99%       1.612ms      33.591us      19.071us         0.01%      42.622us       0.888us            48  
+void at::native::vectorized_elementwise_kernel<4, at...         0.00%       0.000us         0.00%       0.000us       0.000us      14.690us         0.01%      14.690us       0.918us            16  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us      13.598us         0.01%      13.598us       0.850us            16  
+                                           aten::cumsum         0.12%     190.343us         0.18%     289.832us      36.229us      13.538us         0.01%      13.538us       1.692us             8  
+                                 _gumbel_combine_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      13.313us         0.01%      13.313us       1.331us            10  
+void at::native::vectorized_gather_kernel<16, long>(...         0.00%       0.000us         0.00%       0.000us       0.000us      12.769us         0.01%      12.769us       1.419us             9  
+                           _prepare_pos_seq_lens_kernel         0.00%       0.000us         0.00%       0.000us       0.000us      11.104us         0.01%      11.104us       1.110us            10  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us      10.557us         0.01%      10.557us       0.880us            12  
+void at_cuda_detail::cub::detail::scan::DeviceScanKe...         0.00%       0.000us         0.00%       0.000us       0.000us       8.609us         0.01%       8.609us       1.435us             6  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       7.520us         0.00%       7.520us       1.253us             6  
+triton_per_fused_rms_norm_rotary_embedding_split_wit...         0.05%      78.285us         0.06%     101.705us      33.902us       6.625us         0.00%       6.625us       2.208us             3  
+                           _C::vocab_parallel_embedding         0.03%      52.384us         0.06%     100.466us      33.489us       6.368us         0.00%       6.368us       2.123us             3  
+                               cudaEventRecordWithFlags         0.24%     388.547us         0.24%     390.920us       2.506us       5.760us         0.00%       5.760us       0.037us           156  
+                                              aten::sub         0.13%     213.213us         0.23%     376.246us      10.451us       5.632us         0.00%       5.632us       0.156us            36  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       5.632us         0.00%       5.632us       0.939us             6  
+void (anonymous namespace)::elementwise_kernel_with_...         0.00%       0.000us         0.00%       0.000us       0.000us       5.473us         0.00%       5.473us       0.912us             6  
+void at::native::vectorized_elementwise_kernel<2, at...         0.00%       0.000us         0.00%       0.000us       0.000us       5.216us         0.00%       5.216us       0.869us             6  
+void at_cuda_detail::cub::detail::scan::DeviceScanIn...         0.00%       0.000us         0.00%       0.000us       0.000us       4.929us         0.00%       4.929us       0.821us             6  
+void at::native::unrolled_elementwise_kernel<at::nat...         0.00%       0.000us         0.00%       0.000us       0.000us       4.928us         0.00%       4.928us       0.821us             6  
+                            triton_red_fused_rms_norm_0         0.06%      98.385us         0.08%     126.347us      42.116us       4.800us         0.00%       4.800us       1.600us             3  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 162.663ms
+Self CUDA time total: 167.511ms
+
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:23 [wrapper.py:98] Profiler stopped successfully.
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [api_router.py:55] Profiler stopped.
+INFO:     127.0.0.1:56112 - "POST /stop_profile HTTP/1.1" 200 OK
+(MainProcess pid=164451) INFO 12-04 08:22:23 [serve.py:419] Waiting up to 0 seconds for processes to exit
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:23 [core.py:1757] [shutdown] EngineCore: trigger received signal=SIGTERM
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [launcher.py:263] [shutdown] API server: shutdown triggered
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [launcher.py:263] [shutdown] API server: shutdown triggered
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:23 [core.py:1757] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:23 [core.py:1970] [shutdown] EngineCore: start mode=abort timeout=0s
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [launcher.py:276] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [launcher.py:276] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:23 [core.py:2001] [shutdown] EngineCore: request processing complete; starting resource teardown
+(MainProcess pid=164451) INFO 12-04 08:22:23 [utils.py:741] [shutdown] Process manager: send sigterm to process ApiServer_0
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:23 [core.py:1805] [shutdown] EngineCore: exiting busy loop
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:23 [core.py:1970] [shutdown] EngineCore: start mode=abort timeout=0s
+(MainProcess pid=164451) INFO 12-04 08:22:23 [utils.py:741] [shutdown] Process manager: send sigterm to process ApiServer_1
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:761] [shutdown] Process manager: force killing remaining processes count=2
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:23 [core.py:2001] [shutdown] EngineCore: request processing complete; starting resource teardown
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:766] [shutdown] Process manager: force killing remaining process ApiServer_0 pid 164526
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:23 [core.py:1805] [shutdown] EngineCore: exiting busy loop
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [core_client.py:832] [shutdown] MPClient: start timeout=0s
+(Worker_DP0_TP0_EP0 pid=164570) INFO 12-04 08:22:23 [multiproc_executor.py:985] Parent process exited, terminating worker queues
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [core_client.py:832] [shutdown] MPClient: start timeout=0s
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [core_client.py:837] [shutdown] MPClient: cleaning up background resources
+(EngineCore_DP0 pid=164524) INFO 12-04 08:22:23 [multiproc_executor.py:621] [shutdown] Executor: waiting for worker exit count=2
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [core_client.py:837] [shutdown] MPClient: cleaning up background resources
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [core_client.py:839] [shutdown] MPClient: complete
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [core_client.py:839] [shutdown] MPClient: complete
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [launcher.py:285] [shutdown] API server: engine client stopped
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [launcher.py:285] [shutdown] API server: engine client stopped
+(ApiServer_1 pid=164527) INFO 12-04 08:22:23 [launcher.py:288] [shutdown] API server: signalling HTTP server shutdown
+(ApiServer_0 pid=164526) INFO 12-04 08:22:23 [launcher.py:288] [shutdown] API server: signalling HTTP server shutdown
+(EngineCore_DP1 pid=164525) INFO 12-04 08:22:23 [multiproc_executor.py:621] [shutdown] Executor: waiting for worker exit count=2
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:766] [shutdown] Process manager: force killing remaining process ApiServer_1 pid 164527
+(MainProcess pid=164451) INFO 12-04 08:22:23 [utils.py:741] [shutdown] Process manager: send sigterm to process EngineCore_DP0
+(MainProcess pid=164451) INFO 12-04 08:22:23 [utils.py:741] [shutdown] Process manager: send sigterm to process EngineCore_DP1
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:761] [shutdown] Process manager: force killing remaining processes count=2
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:766] [shutdown] Process manager: force killing remaining process EngineCore_DP0 pid 164524
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [system_utils.py:259] [shutdown] force killing sub process VLLM::Worker_DP0_TP1_EP1 pid 164569
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [system_utils.py:259] [shutdown] force killing sub process VLLM::Worker_DP0_TP0_EP0 pid 164570
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [system_utils.py:259] [shutdown] force killing sub process python pid 164871
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [system_utils.py:259] [shutdown] force killing sub process python pid 164865
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:766] [shutdown] Process manager: force killing remaining process EngineCore_DP1 pid 164525
+(MainProcess pid=164451) INFO 12-04 08:22:23 [utils.py:741] [shutdown] Process manager: send sigterm to process VLLM_DP_Coordinator
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:761] [shutdown] Process manager: force killing remaining processes count=1
+(MainProcess pid=164451) WARNING 12-04 08:22:23 [utils.py:766] [shutdown] Process manager: force killing remaining process VLLM_DP_Coordinator pid 164497
+[rank3]:[W1204 08:22:24.568346481 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=73, addr=[::ffff:127.0.0.1]:46082, remote=[::ffff:127.0.0.1]:38951): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/Utils.hpp:790 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7ff11d15e60d in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7ff11d15f5e2 in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7ff11d15faa2 in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6940a7d (0x7ff086274a7d in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x383 (0x7ff08626e273 in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x43d (0x7ff06652de3d in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdc253 (0x7ff0ed8b0253 in /usr/lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x94ac3 (0x7ff11e087ac3 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+frame #8: clone + 0x44 (0x7ff11e118a04 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+
+[rank3]:[W1204 08:22:24.587623627 ProcessGroupNCCL.cpp:1893] [PG ID 0 PG GUID 0 Rank 3] TCPStore check for dump key "exception_dump" failed (store unavailable, not absent key). Cannot detect remote dump signals. A rank exiting outside NCCL without broadcasting is a separate case. Error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+[rank2]:[W1204 08:22:24.570482849 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=73, addr=[::ffff:127.0.0.1]:46098, remote=[::ffff:127.0.0.1]:38951): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /__w/pytorch/pytorch/torch/csrc/distributed/c10d/Utils.hpp:790 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x7f9923f5e60d in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libc10.so)
+frame #1: c10::DistError::DistError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7f9923f5f5e2 in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libc10.so)
+frame #2: c10::DistNetworkError::DistNetworkError(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x72 (0x7f9923f5faa2 in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libc10.so)
+frame #3: <unknown function> + 0x6940a7d (0x7f988d074a7d in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x383 (0x7f988d06e273 in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::HeartbeatMonitor::runLoop() + 0x43d (0x7f986d32de3d in /root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xdc253 (0x7f98f46b0253 in /usr/lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x94ac3 (0x7f9924e55ac3 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+frame #8: clone + 0x44 (0x7f9924ee6a04 in /usr/lib/x86_64-linux-gnu/libc.so.6)
+
+[rank2]:[W1204 08:22:24.665764270 ProcessGroupNCCL.cpp:1893] [PG ID 0 PG GUID 0 Rank 2] TCPStore check for dump key "exception_dump" failed (store unavailable, not absent key). Cannot detect remote dump signals. A rank exiting outside NCCL without broadcasting is a separate case. Error: Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?

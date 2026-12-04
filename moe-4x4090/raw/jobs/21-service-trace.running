@@ -1,0 +1,5 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+export EP_PROFILE=1
+"$P" serve_batch.py trace-A A profile-client.sh >logs/trial-trace-A.log 2>&1
+"$P" trace_summary.py trace-A

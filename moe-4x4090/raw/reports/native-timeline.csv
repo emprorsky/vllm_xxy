@@ -1,0 +1,462 @@
+rank,category,start_ms_relative_to_client,end_ms_relative_to_client,name
+0,NCCL,47.89975,48.33775,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,48.3385,48.35125,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,48.35175,48.366,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Experts,48.3665,48.37,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+0,Experts,48.371,48.3725,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+0,Experts,48.373,48.58875,fused_moe_kernel
+0,Other math,48.58925,48.60275,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+0,Experts,48.6035,48.713,fused_moe_kernel
+0,Experts,48.71375,48.7175,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+0,NCCL,48.718,49.0995,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,49.10025,49.20775,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,49.2085,49.21075,triton_red_fused_fused_add_rms_norm_slice_1
+0,Other math,49.2135,49.238,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+0,Other math,49.2385,49.2405,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+0,Other math,49.24125,49.24325,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+0,Attention,49.24375,49.24575,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+0,Attention,49.24625,49.26175,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+0,Other math,49.2625,49.27875,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+0,NCCL,49.29075,49.4175,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,49.41825,49.4205,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+0,Other math,49.421,49.422,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+0,Other math,49.5225,49.5255,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+0,Other math,49.5295,49.53125,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+0,Experts,49.72225,49.72575,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+0,NCCL,49.9925,50.42,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,50.4205,50.43375,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,50.43425,50.447,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Experts,50.4475,50.451,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+0,Experts,50.45175,50.45325,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+0,Experts,50.45375,50.696,fused_moe_kernel
+0,Other math,50.69675,50.71075,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+0,Experts,50.71125,50.8405,fused_moe_kernel
+0,Experts,50.841,50.84525,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+0,NCCL,50.84575,51.18475,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,51.18575,51.298,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,51.29875,51.3015,triton_red_fused_fused_add_rms_norm_slice_1
+0,Other math,51.3035,51.3275,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+0,Other math,51.32825,51.33025,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+0,Other math,51.331,51.333,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+0,Attention,51.3335,51.3355,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+0,Attention,51.336,51.3515,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+0,Other math,51.35225,51.3685,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+0,NCCL,51.42,51.5425,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,51.54325,51.54525,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+0,Other math,51.54575,51.54675,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+0,Other math,51.64875,51.652,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+0,Other math,51.6555,51.65725,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+0,Experts,51.8485,51.852,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+0,NCCL,52.113,52.506,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,52.5065,52.51925,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,52.51975,52.53275,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Experts,52.53325,52.537,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+0,Experts,52.5375,52.539,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+0,Experts,52.53975,52.7615,fused_moe_kernel
+0,Other math,52.76225,52.7755,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+0,Experts,52.776,52.8895,fused_moe_kernel
+0,Experts,52.89,52.89425,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+0,NCCL,52.895,53.24425,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,53.24525,53.35825,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,53.35875,53.361,triton_red_fused_fused_add_rms_norm_slice_1
+0,Other math,53.36375,53.38825,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+0,Other math,53.389,53.391,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+0,Other math,53.39175,53.39375,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+0,Attention,53.39425,53.39625,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+0,Attention,53.39675,53.412,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+0,Other math,53.49975,53.51625,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+0,NCCL,53.57925,53.71125,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,53.712,53.714,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+0,Other math,53.7145,53.7155,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+0,Other math,53.822,53.825,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+0,Other math,53.82925,53.831,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+0,Experts,54.02175,54.02525,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+0,NCCL,54.29825,54.6475,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,54.648,54.66125,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,54.662,54.67475,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Experts,54.67525,54.679,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+0,Experts,54.67975,54.68125,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+0,Experts,54.68175,54.90275,fused_moe_kernel
+0,Other math,54.9035,54.91675,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+0,Experts,54.9175,55.0285,fused_moe_kernel
+0,Experts,55.029,55.033,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+0,NCCL,55.0335,55.397,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,NCCL,55.398,55.5095,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,55.51,55.51225,triton_red_fused_fused_add_rms_norm_slice_1
+0,Other math,55.513,55.51425,"void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)"
+0,Other math,55.51475,55.85375,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)
+0,NCCL,55.85425,55.96075,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,55.9615,55.964,"void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})"
+0,Other math,55.96475,55.967,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+0,Other math,55.9675,55.9695,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+0,Other math,55.97025,55.9955,_gumbel_sample_kernel
+0,Other math,55.996,55.99725,_gumbel_combine_kernel
+0,Other math,55.998,55.99875,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+0,Other math,56.0105,56.014,_get_num_sampled_and_rejected_kernel
+0,Other math,56.227,56.23,_post_update_kernel
+0,Other math,56.93475,56.939,_apply_write_kernel
+0,Other math,57.03425,57.039,_apply_write_kernel
+0,Other math,57.1895,57.194,_apply_write_kernel
+0,Other math,57.42475,57.429,_apply_write_kernel
+0,Other math,58.06625,58.06725,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)"
+0,Other math,58.20575,58.2065,"void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)"
+0,Other math,58.23075,58.2315,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+0,Other math,58.383,58.38775,_prepare_prefill_inputs_kernel
+0,Other math,58.41625,58.41725,_prepare_pos_seq_lens_kernel
+0,Other math,58.47875,58.4825,_combine_sampled_and_draft_tokens_kernel
+0,Other math,58.55775,58.562,_gather_block_tables_kernel
+0,Other math,58.60875,58.61075,_compute_slot_mappings_kernel
+0,Other math,59.03125,59.0335,"void vllm::vocab_embedding::vocab_parallel_embedding_kernel<int, uint4>(uint4*, int const*, uint4 const*, long, long, long, long, long, long, long)"
+0,NCCL,59.118,59.29525,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+0,Other math,59.296,59.29775,triton_red_fused_rms_norm_0
+0,Other math,59.29825,59.32625,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+0,Other math,59.327,59.3295,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_1
+0,Other math,59.33925,59.34125,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+0,Attention,59.455,59.45675,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+0,Attention,59.65975,59.6795,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+1,NCCL,47.865,48.33975,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,48.3405,48.3535,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,48.354,48.367,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Experts,48.3675,48.371,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+1,Experts,48.37175,48.37325,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+1,Experts,48.37375,48.58475,fused_moe_kernel
+1,Other math,48.5855,48.59875,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+1,Experts,48.5995,48.7155,fused_moe_kernel
+1,Experts,48.716,48.71975,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+1,NCCL,48.7205,49.146,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,49.14675,49.20725,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,49.20825,49.2105,triton_red_fused_fused_add_rms_norm_slice_1
+1,Other math,49.21275,49.2375,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+1,Other math,49.238,49.24025,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+1,Other math,49.24075,49.24275,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+1,Attention,49.2435,49.2455,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+1,Attention,49.24625,49.262,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+1,Other math,49.2625,49.27875,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+1,NCCL,49.27925,49.41875,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,49.4195,49.42175,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+1,Other math,49.42225,49.42325,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+1,Other math,49.45325,49.4565,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+1,Other math,49.461,49.46275,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+1,Experts,49.64725,49.65075,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+1,NCCL,49.916,50.4215,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,50.42225,50.43475,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,50.43525,50.448,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Experts,50.44875,50.4525,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+1,Experts,50.453,50.45475,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+1,Experts,50.4555,50.6665,fused_moe_kernel
+1,Other math,50.667,50.67975,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+1,Experts,50.6805,50.79,fused_moe_kernel
+1,Experts,50.7905,50.7945,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+1,NCCL,50.79525,51.2325,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,51.23325,51.29875,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,51.2995,51.302,triton_red_fused_fused_add_rms_norm_slice_1
+1,Other math,51.30425,51.3295,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+1,Other math,51.33,51.33225,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+1,Other math,51.333,51.335,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+1,Attention,51.3355,51.3375,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+1,Attention,51.33825,51.35375,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+1,Other math,51.3545,51.37075,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+1,NCCL,51.3715,51.5415,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,51.54225,51.54425,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+1,Other math,51.54475,51.54575,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+1,Other math,51.5485,51.55175,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+1,Other math,51.5525,51.55425,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+1,Experts,51.71075,51.71425,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+1,NCCL,51.97425,52.5065,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,52.50725,52.52,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,52.5205,52.5335,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Experts,52.53425,52.538,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+1,Experts,52.5385,52.54,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+1,Experts,52.5405,52.73675,fused_moe_kernel
+1,Other math,52.7375,52.7505,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+1,Experts,52.75125,52.85025,fused_moe_kernel
+1,Experts,52.851,52.8545,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+1,NCCL,52.855,53.2925,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,53.2935,53.3575,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,53.358,53.36025,triton_red_fused_fused_add_rms_norm_slice_1
+1,Other math,53.36325,53.38775,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+1,Other math,53.38825,53.3905,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+1,Other math,53.39125,53.39325,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+1,Attention,53.39375,53.39575,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+1,Attention,53.39625,53.4115,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+1,Other math,53.4125,53.42875,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+1,NCCL,53.42925,53.71025,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,53.711,53.713,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+1,Other math,53.7135,53.7145,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+1,Other math,53.71725,53.72025,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+1,Other math,53.721,53.72275,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+1,Experts,53.8375,53.841,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+1,NCCL,54.10025,54.648,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,54.64875,54.6615,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,54.662,54.67475,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Experts,54.67525,54.67875,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+1,Experts,54.67975,54.68125,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+1,Experts,54.682,54.90575,fused_moe_kernel
+1,Other math,54.9065,54.91925,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+1,Experts,54.91975,55.038,fused_moe_kernel
+1,Experts,55.03875,55.04225,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+1,NCCL,55.043,55.445,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,NCCL,55.44575,55.5085,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,55.50925,55.5115,triton_red_fused_fused_add_rms_norm_slice_1
+1,Other math,55.51225,55.5135,"void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)"
+1,Other math,55.514,55.853,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)
+1,NCCL,55.85375,55.96075,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,55.96125,55.96375,"void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})"
+1,Other math,55.96475,55.96675,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+1,Other math,55.96725,55.96925,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+1,Other math,55.97,55.9955,_gumbel_sample_kernel
+1,Other math,55.996,55.99725,_gumbel_combine_kernel
+1,Other math,55.998,55.99875,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+1,Other math,55.9995,56.00275,_get_num_sampled_and_rejected_kernel
+1,Other math,56.00325,56.006,_post_update_kernel
+1,Other math,56.59375,56.59825,_apply_write_kernel
+1,Other math,56.68525,56.6895,_apply_write_kernel
+1,Other math,56.83,56.8345,_apply_write_kernel
+1,Other math,57.0335,57.038,_apply_write_kernel
+1,Other math,58.0085,58.0095,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)"
+1,Other math,58.14325,58.144,"void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)"
+1,Other math,58.168,58.16875,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+1,Other math,58.31975,58.325,_prepare_prefill_inputs_kernel
+1,Other math,58.3515,58.3525,_prepare_pos_seq_lens_kernel
+1,Other math,58.4135,58.41725,_combine_sampled_and_draft_tokens_kernel
+1,Other math,58.4915,58.49575,_gather_block_tables_kernel
+1,Other math,58.5395,58.5415,_compute_slot_mappings_kernel
+1,Other math,58.951,58.95275,"void vllm::vocab_embedding::vocab_parallel_embedding_kernel<int, uint4>(uint4*, int const*, uint4 const*, long, long, long, long, long, long, long)"
+1,NCCL,59.03225,59.28925,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+1,Other math,59.29025,59.292,triton_red_fused_rms_norm_0
+1,Other math,59.29275,59.32075,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+1,Other math,59.3215,59.324,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_1
+1,Other math,59.32475,59.32675,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+1,Attention,59.361,59.36275,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+1,Attention,59.56525,59.585,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+1,Other math,59.70775,59.73225,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,NCCL,48.0655,48.322,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,48.32275,48.353,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,48.3535,48.36625,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Experts,48.367,48.3705,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+2,Experts,48.37125,48.37275,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+2,Experts,48.42025,48.6385,fused_moe_kernel
+2,Other math,48.63925,48.6525,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+2,Experts,48.65325,48.7635,fused_moe_kernel
+2,Experts,48.76425,48.768,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+2,NCCL,48.7685,49.1545,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,49.15525,49.2775,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,49.27825,49.2805,triton_red_fused_fused_add_rms_norm_slice_1
+2,Other math,49.283,49.30875,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,Other math,49.30925,49.3115,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+2,Other math,49.312,49.314,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+2,Attention,49.31475,49.31675,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+2,Attention,49.3175,49.3265,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+2,Other math,49.4015,49.419,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+2,NCCL,49.47775,49.7015,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,49.702,49.7045,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+2,Other math,49.70525,49.7065,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+2,Other math,49.70925,49.7125,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,Other math,49.71325,49.715,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+2,Experts,49.89425,49.89775,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+2,NCCL,50.16625,50.405,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,50.40575,50.43425,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,50.435,50.44775,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Experts,50.4485,50.45225,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+2,Experts,50.45275,50.45425,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+2,Experts,50.50625,50.71575,fused_moe_kernel
+2,Other math,50.71625,50.72875,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+2,Experts,50.7295,50.837,fused_moe_kernel
+2,Experts,50.8375,50.84125,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+2,NCCL,50.84175,51.241,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,51.2415,51.36825,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,51.36975,51.3725,triton_red_fused_fused_add_rms_norm_slice_1
+2,Other math,51.37475,51.40025,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,Other math,51.40075,51.403,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+2,Other math,51.40375,51.40575,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+2,Attention,51.40625,51.40825,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+2,Attention,51.409,51.418,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+2,Other math,51.4645,51.48175,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+2,NCCL,51.54475,51.79275,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,51.7935,51.79575,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+2,Other math,51.79625,51.7975,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+2,Other math,51.80025,51.8035,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,Other math,51.80425,51.806,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+2,Experts,51.9715,51.975,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+2,NCCL,52.24775,52.49125,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,52.49175,52.51975,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,52.5205,52.5335,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Experts,52.53425,52.53775,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+2,Experts,52.5385,52.54,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+2,Experts,52.6015,52.807,fused_moe_kernel
+2,Other math,52.8075,52.81975,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+2,Experts,52.82025,52.92,fused_moe_kernel
+2,Experts,52.92075,52.92425,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+2,NCCL,52.925,53.3005,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,53.301,53.4245,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,53.4255,53.42775,triton_red_fused_fused_add_rms_norm_slice_1
+2,Other math,53.43,53.455,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,Other math,53.45575,53.458,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+2,Other math,53.45875,53.46075,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+2,Attention,53.4615,53.4635,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+2,Attention,53.46575,53.47475,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+2,Other math,53.572,53.58975,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+2,NCCL,53.695,53.92925,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,53.93,53.93225,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+2,Other math,53.933,53.934,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+2,Other math,53.937,53.94025,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+2,Other math,53.941,53.94275,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+2,Experts,54.13975,54.14325,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+2,NCCL,54.404,54.6325,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,54.63325,54.66125,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,54.662,54.6745,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Experts,54.67525,54.679,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+2,Experts,54.6795,54.681,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+2,Experts,54.75175,54.97275,fused_moe_kernel
+2,Other math,54.9735,54.9865,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+2,Experts,54.987,55.1045,fused_moe_kernel
+2,Experts,55.1055,55.10925,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+2,NCCL,55.10975,55.45375,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,NCCL,55.4545,55.57675,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,55.5775,55.57975,triton_red_fused_fused_add_rms_norm_slice_1
+2,Other math,55.5805,55.58175,"void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)"
+2,Other math,55.5825,55.9185,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)
+2,NCCL,55.91875,56.02475,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,56.02575,56.02825,"void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})"
+2,Other math,56.02875,56.031,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+2,Other math,56.0315,56.03375,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+2,Other math,56.0345,56.04775,_gumbel_sample_kernel
+2,Other math,56.04825,56.0495,_gumbel_combine_kernel
+2,Other math,56.05025,56.051,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+2,Other math,56.08725,56.09025,_get_num_sampled_and_rejected_kernel
+2,Other math,56.2905,56.29375,_post_update_kernel
+2,Other math,56.98875,56.99225,_apply_write_kernel
+2,Other math,57.1765,57.18025,_apply_write_kernel
+2,Other math,57.35225,57.356,_apply_write_kernel
+2,Other math,57.5675,57.57125,_apply_write_kernel
+2,Other math,58.05175,58.05275,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)"
+2,Other math,58.19025,58.191,"void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)"
+2,Other math,58.21375,58.2145,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+2,Other math,58.37,58.374,_prepare_prefill_inputs_kernel
+2,Other math,58.40275,58.40375,_prepare_pos_seq_lens_kernel
+2,Other math,58.466,58.469,_combine_sampled_and_draft_tokens_kernel
+2,Other math,58.5455,58.549,_gather_block_tables_kernel
+2,Other math,58.59575,58.59775,_compute_slot_mappings_kernel
+2,Other math,59.00975,59.012,"void vllm::vocab_embedding::vocab_parallel_embedding_kernel<int, uint4>(uint4*, int const*, uint4 const*, long, long, long, long, long, long, long)"
+2,NCCL,59.0965,59.60275,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+2,Other math,59.6035,59.6055,triton_red_fused_rms_norm_0
+2,Other math,59.60625,59.63475,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+2,Other math,59.63525,59.638,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_1
+2,Other math,59.6385,59.6405,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+2,Attention,59.64125,59.64325,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+2,Attention,59.65275,59.66975,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+3,Experts,47.87425,47.87775,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+3,NCCL,48.18375,48.2915,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,48.29225,48.352,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,48.35275,48.36675,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Experts,48.41575,48.4195,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+3,Experts,48.42175,48.42325,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+3,Experts,48.51825,48.7445,fused_moe_kernel
+3,Other math,48.74525,48.7585,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+3,Experts,48.759,48.877,fused_moe_kernel
+3,Experts,48.8775,48.88125,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+3,NCCL,48.88175,49.2055,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,49.206,49.27675,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,49.2775,49.27975,triton_red_fused_fused_add_rms_norm_slice_1
+3,Other math,49.28275,49.30825,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+3,Other math,49.309,49.31125,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+3,Other math,49.31175,49.31375,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+3,Attention,49.3145,49.3165,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+3,Attention,49.37175,49.38025,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+3,Other math,49.484,49.5015,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+3,NCCL,49.56475,49.7025,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,49.703,49.7055,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+3,Other math,49.70625,49.70725,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+3,Other math,49.79525,49.7985,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+3,Other math,49.80225,49.804,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+3,Experts,49.99075,49.99425,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+3,NCCL,50.266,50.37325,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,50.37375,50.43325,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,50.434,50.448,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Experts,50.501,50.5045,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+3,Experts,50.50675,50.50825,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+3,Experts,50.61425,50.83725,fused_moe_kernel
+3,Other math,50.838,50.851,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+3,Experts,50.8515,50.9645,fused_moe_kernel
+3,Experts,50.965,50.9685,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+3,NCCL,50.96925,51.2935,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,51.294,51.3685,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,51.37,51.37275,triton_red_fused_fused_add_rms_norm_slice_1
+3,Other math,51.37475,51.40025,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+3,Other math,51.40075,51.403,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+3,Other math,51.40375,51.40575,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+3,Attention,51.40625,51.40825,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+3,Attention,51.48075,51.489,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+3,Other math,51.585,51.60225,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+3,NCCL,51.6615,51.79425,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,51.795,51.79725,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+3,Other math,51.79775,51.79875,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+3,Other math,51.89275,51.89625,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+3,Other math,51.89975,51.9015,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+3,Experts,52.08975,52.0935,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+3,NCCL,52.3515,52.458,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,52.45875,52.51875,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,52.5195,52.5335,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Experts,52.5865,52.59025,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+3,Experts,52.59375,52.59525,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+3,Experts,52.70225,52.90575,fused_moe_kernel
+3,Other math,52.90625,52.9185,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+3,Experts,52.919,53.0235,fused_moe_kernel
+3,Experts,53.02425,53.028,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+3,NCCL,53.0285,53.35125,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,53.35175,53.4245,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,53.4255,53.42775,triton_red_fused_fused_add_rms_norm_slice_1
+3,Other math,53.43,53.455,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+3,Other math,53.4555,53.45775,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+3,Other math,53.4585,53.4605,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_3
+3,Attention,53.461,53.463,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"
+3,Attention,53.557,53.5655,"void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<128, 64, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<128, 64, 128, 4, cutlass::bfloat16_t> >, true, false, false, false, true, false, false, false>(flash::Flash_fwd_params)"
+3,Other math,53.662,53.6795,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+3,NCCL,53.78975,53.93025,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,53.931,53.93325,triton_red_fused_fused_add_rms_norm_sequence_parallel_chunk_impl_0
+3,Other math,53.934,53.935,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+3,Other math,54.0195,54.02275,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_32x6_tn_align8::Params)
+3,Other math,54.02625,54.028,"void cublasLt::splitKreduce_kernel<32, 16, int, __nv_bfloat16, __nv_bfloat16, float, __nv_bfloat16, false, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, true, false, false, false>(cublasLt::cublasSplitKParams<float>, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float const*, float const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+3,Experts,54.2305,54.234,"void vllm::moe::topkGating<8, 128, 4, 16, 32, int, __nv_bfloat16, (vllm::moe::ScoringFunc)0, false>(__nv_bfloat16 const*, bool const*, float*, int, int*, int*, int, int, int, bool, float const*, double, bool const*)"
+3,NCCL,54.493,54.6005,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,54.60125,54.6605,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,54.661,54.67475,ncclDevKernel_AllGatherV_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Experts,54.72425,54.728,"void vllm::moe::moe_align_block_size_kernel<int>(int const*, int*, int*, int*, int*, int, int, int, int, unsigned long, int*, int, int, bool)"
+3,Experts,54.73025,54.732,"void vllm::moe::count_and_sort_expert_tokens_kernel<int>(int const*, int*, int*, int*, unsigned long, int, int, int, bool, int*)"
+3,Experts,54.828,55.0385,fused_moe_kernel
+3,Other math,55.039,55.0515,"void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)"
+3,Experts,55.05225,55.16375,fused_moe_kernel
+3,Experts,55.16425,55.168,"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>(c10::BFloat16*, c10::BFloat16 const*, long, int, long, long, int const*, int const*, long, long)"
+3,NCCL,55.1685,55.50375,ncclDevKernel_Reduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,NCCL,55.50425,55.575,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,55.576,55.57825,triton_red_fused_fused_add_rms_norm_slice_1
+3,Other math,55.57875,55.58,"void at::native::vectorized_gather_kernel<16, long>(char*, char*, long*, int, long, long, long, long, bool)"
+3,Other math,55.58075,55.9185,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)
+3,NCCL,55.919,56.02475,ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,56.0255,56.028,"void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})"
+3,Other math,56.02875,56.031,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<8> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+3,Other math,56.0315,56.03375,"void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_kernel_impl<at::native::OpaqueType<4> >(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})"
+3,Other math,56.03425,56.047,_gumbel_sample_kernel
+3,Other math,56.04775,56.049,_gumbel_combine_kernel
+3,Other math,56.074,56.07475,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+3,Other math,56.1195,56.12275,_get_num_sampled_and_rejected_kernel
+3,Other math,56.3155,56.3185,_post_update_kernel
+3,Other math,56.956,56.95975,_apply_write_kernel
+3,Other math,57.14575,57.14925,_apply_write_kernel
+3,Other math,57.30275,57.3065,_apply_write_kernel
+3,Other math,57.51825,57.522,_apply_write_kernel
+3,Other math,58.004,58.005,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<bool>, std::array<char*, 1ul>)"
+3,Other math,58.4245,58.42525,"void (anonymous namespace)::elementwise_kernel_with_index<int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>(int, at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}, function_traits<at::native::arange_cuda_out(c10::Scalar const&, c10::Scalar const&, c10::Scalar const&, at::Tensor&)::{lambda()#1}::operator()() const::{lambda()#3}::operator()() const::{lambda(long)#1}>::result_type*)"
+3,Other math,58.453,58.45375,"void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<int>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<int>, std::array<char*, 1ul>)"
+3,Other math,58.66025,58.66425,_prepare_prefill_inputs_kernel
+3,Other math,58.69525,58.69625,_prepare_pos_seq_lens_kernel
+3,Other math,58.7575,58.7605,_combine_sampled_and_draft_tokens_kernel
+3,Other math,58.8425,58.846,_gather_block_tables_kernel
+3,Other math,58.89375,58.89575,_compute_slot_mappings_kernel
+3,Other math,59.32425,59.32625,"void vllm::vocab_embedding::vocab_parallel_embedding_kernel<int, uint4>(uint4*, int const*, uint4 const*, long, long, long, long, long, long, long)"
+3,NCCL,59.41,59.604,ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)
+3,Other math,59.6045,59.6065,triton_red_fused_rms_norm_0
+3,Other math,59.60725,59.6355,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+3,Other math,59.63625,59.639,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_1
+3,Other math,59.6595,59.6615,triton_per_fused_rms_norm_rotary_embedding_split_with_sizes_view_2
+3,Attention,59.7785,59.7795,"void vllm::reshape_and_cache_flash_kernel<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long const*, long, long, long, long, long, int, int, int, float const*, float const*, int)"

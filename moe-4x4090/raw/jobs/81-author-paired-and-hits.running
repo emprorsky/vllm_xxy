@@ -1,0 +1,8 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+(
+ exec 9>gpu.lock;flock 9
+ EP_OBS_PATH="$PWD/source-capacity" timeout -k 5 220 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 author_layer_pairs.py
+)
+"$p" score_author_layer_pairs.py
+"$p" sourcecap_observe.py

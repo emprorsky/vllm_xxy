@@ -1,0 +1,161 @@
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 27, in <module>
+    call();exact=True;err=0
+    ^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 26, in call
+    else:fused_gate_up.apply(x,w,y,sorted_ids,ex,total,cfg,k)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fused_gate_up.py", line 30, in apply
+    gate_up_swiglu[(triton.cdiv(em,bm)*triton.cdiv(d,bn),)](x,w,y,sorted_ids,experts,total,m,h,d,8,x.stride(0),bm,bn,bk,1,num_warps=4,num_stages=3)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 374, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 778, in run
+    launch_metadata = kernel.launch_metadata(grid, stream, *bound_args.values())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 496, in launch_metadata
+    self._init_handles()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 468, in _init_handles
+    raise_(OutOfResources(self.metadata.shared, max_shared, "shared memory"))
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 460, in raise_
+    raise err
+triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 139264, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 27, in <module>
+    call();exact=True;err=0
+    ^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 26, in call
+    else:fused_gate_up.apply(x,w,y,sorted_ids,ex,total,cfg,k)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fused_gate_up.py", line 30, in apply
+    gate_up_swiglu[(triton.cdiv(em,bm)*triton.cdiv(d,bn),)](x,w,y,sorted_ids,experts,total,m,h,d,8,x.stride(0),bm,bn,bk,1,num_warps=4,num_stages=3)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 374, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 778, in run
+    launch_metadata = kernel.launch_metadata(grid, stream, *bound_args.values())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 496, in launch_metadata
+    self._init_handles()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 468, in _init_handles
+    raise_(OutOfResources(self.metadata.shared, max_shared, "shared memory"))
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 460, in raise_
+    raise err
+triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 139264, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 27, in <module>
+    call();exact=True;err=0
+    ^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 26, in call
+    else:fused_gate_up.apply(x,w,y,sorted_ids,ex,total,cfg,k)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fused_gate_up.py", line 30, in apply
+    gate_up_swiglu[(triton.cdiv(em,bm)*triton.cdiv(d,bn),)](x,w,y,sorted_ids,experts,total,m,h,d,8,x.stride(0),bm,bn,bk,1,num_warps=4,num_stages=3)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 374, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 778, in run
+    launch_metadata = kernel.launch_metadata(grid, stream, *bound_args.values())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 496, in launch_metadata
+    self._init_handles()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 468, in _init_handles
+    raise_(OutOfResources(self.metadata.shared, max_shared, "shared memory"))
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 460, in raise_
+    raise err
+triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 139264, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 27, in <module>
+    call();exact=True;err=0
+    ^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fusion_bench.py", line 26, in call
+    else:fused_gate_up.apply(x,w,y,sorted_ids,ex,total,cfg,k)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/fused_gate_up.py", line 30, in apply
+    gate_up_swiglu[(triton.cdiv(em,bm)*triton.cdiv(d,bn),)](x,w,y,sorted_ids,experts,total,m,h,d,8,x.stride(0),bm,bn,bk,1,num_warps=4,num_stages=3)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 374, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/runtime/jit.py", line 778, in run
+    launch_metadata = kernel.launch_metadata(grid, stream, *bound_args.values())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 496, in launch_metadata
+    self._init_handles()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 468, in _init_handles
+    raise_(OutOfResources(self.metadata.shared, max_shared, "shared memory"))
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/triton/compiler/compiler.py", line 460, in raise_
+    raise err
+triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 139264, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.
+W1204 07:02:31.770000 95675 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 95685 closing signal SIGTERM
+W1204 07:02:31.772000 95675 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 95687 closing signal SIGTERM
+W1204 07:02:31.772000 95675 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 95688 closing signal SIGTERM
+E1204 07:02:32.050000 95675 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 1 (pid: 95686) of binary: /root/miniconda3/envs/vllm-dev/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+fusion_bench.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-04_07:02:32
+  host      : localhost
+  rank      : 0 (local_rank: 0)
+  exitcode  : -15 (pid: 95685)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 95685
+[2]:
+  time      : 2026-12-04_07:02:32
+  host      : localhost
+  rank      : 2 (local_rank: 2)
+  exitcode  : -15 (pid: 95687)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 95687
+[3]:
+  time      : 2026-12-04_07:02:32
+  host      : localhost
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 95688)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 95688
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-04_07:02:31
+  host      : localhost
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 95686) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

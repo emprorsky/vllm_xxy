@@ -1,0 +1,3 @@
+set -eu -o pipefail
+exec 9>gpu.lock;flock 9
+timeout -k 5 200 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 layer_numerics.py

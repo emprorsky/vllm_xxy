@@ -1,0 +1,5 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-dynamic-kernels.py
+"$p" kernel_cache_info.py pre-dynamic
+for tag in graph-fusion-rt16-64-512 graph-fusion-rt32-16-512 graph-small-rt128;do "$p" launch-graph-tag.py "$tag" || true;"$p" kernel_cache_info.py "$tag";done

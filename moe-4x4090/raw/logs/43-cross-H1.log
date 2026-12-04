@@ -1,0 +1,2 @@
+H1 {'main-code': {'A': 20301, 'B': 14759, 'W': 20313}, 'main-math': {'A': 10896, 'B': 8673, 'W': 10980}, 'main-shuffled': {'A': 19452, 'B': 14594, 'W': 19384}, 'decode-mixed': {'A': 5236, 'B': 4064, 'W': 5254}}
+[('dp1_pp0_tp0_pcp0_dcp0_ep2_rank0', 58.6, 69.1), ('dp1_pp0_tp1_pcp0_dcp0_ep3_rank1', 70.1, 96.4), ('dp0_pp0_tp0_pcp0_dcp0_ep0_rank0', 51.8, 58.7), ('dp0_pp0_tp1_pcp0_dcp0_ep1_rank1', 70.9, 97.9)]

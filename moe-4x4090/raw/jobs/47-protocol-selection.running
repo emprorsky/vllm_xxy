@@ -1,0 +1,16 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" register_protocols.py
+(
+ exec 9>gpu.lock
+ while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 4;done
+ for tag in base ll channels2 tree ring simple channels4 repeat;do
+   (
+    export EP_PROTO_TAG=$tag
+    case $tag in ll) export NCCL_PROTO=LL;;simple) export NCCL_PROTO=Simple;;ring) export NCCL_ALGO=Ring;;tree) export NCCL_ALGO=Tree;;channels2) export NCCL_MAX_NCHANNELS=2;;channels4) export NCCL_MAX_NCHANNELS=4;;esac
+    timeout -k 5 110 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 ar-proto-calibrate.py >"logs/protocol-$tag.log" 2>&1
+   ) || true
+ done
+)
+"$p" select_proto.py
+for tag in $("$p" -c "import json;print(' '.join(json.load(open('data/protocol-selection.json'))['shortlist']))");do "$p" launch-graph-tag.py graph-nccl-$tag || continue;done

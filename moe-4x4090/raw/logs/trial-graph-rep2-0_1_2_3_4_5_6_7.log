@@ -1,0 +1,16 @@
+ready graph-rep2-0_1_2_3_4_5_6_7 44.27447748184204
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-fit-warm-mixed-0.json 6453.395215280006 51.09294592402875 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dp0-correct-correct-mixed-0.json 2884.505736959495 None 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dp1-correct-correct-mixed-0.json 2537.78514775245 None 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-0.json 25436.177441465476 58.66943751461804 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-1.json 22777.256105625573 67.82420123927294 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-2.json 23930.092657334822 48.34984387271106 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-3.json 27051.296266168938 36.22909104451537 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-4.json 25020.55457296328 42.25222459062933 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-5.json 27694.14317397597 40.247590001672506 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-6.json 25719.15942560063 47.34742711298168 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-decode-mixed-0.json 6215.558045473922 66.38092612847684 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-decode-mixed-1.json 6816.926758753119 44.59784678183496 0
+data/replay-graph-rep2-0_1_2_3_4_5_6_7-dev-decode-mixed-2.json 6643.140492630348 55.33095644786954 0
+{'ref': 'graph-A-dp0', 'candidate': 'graph-rep2-0_1_2_3_4_5_6_7-dp0', 'exact_requests': 0, 'requests': 16, 'equal_positions': 6, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 2.619448661804199}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-rep2-0_1_2_3_4_5_6_7-dp1', 'exact_requests': 0, 'requests': 16, 'equal_positions': 6, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 2.5611374378204346}

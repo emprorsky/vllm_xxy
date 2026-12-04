@@ -1,0 +1,14 @@
+ready graph-B 84.28076028823853
+data/replay-graph-B-fit-warm-mixed-0.json 1043.5088501550813 1118.2595922611654 0
+data/replay-graph-B-dp0-correct-correct-mixed-0.json 1950.2638823178158 None 0
+data/replay-graph-B-dp1-correct-correct-mixed-0.json 2044.805622879415 None 0
+data/replay-graph-B-dev-main-mixed-0.json 17979.770206734316 74.28875993937254 0
+data/replay-graph-B-dev-main-mixed-1.json 12637.268363246727 92.36714700236917 0
+data/replay-graph-B-dev-main-mixed-2.json 13438.386164307085 90.1588570792228 0
+data/replay-graph-B-dev-main-mixed-3.json 16758.372666933737 72.25553411990404 0
+data/replay-graph-B-dev-main-mixed-4.json 18394.571570239554 66.56300756148994 0
+data/replay-graph-B-dev-main-mixed-5.json 13283.625556333342 102.09677098318934 0
+data/replay-graph-B-dev-main-mixed-6.json 15496.94321171335 88.93933091312647 0
+data/replay-graph-B-dev-decode-mixed-0.json 3880.9327224406265 95.07570010609922 0
+data/replay-graph-B-dev-decode-mixed-1.json 4425.639789527688 71.37143444269896 0
+data/replay-graph-B-dev-decode-mixed-2.json 4153.255558358592 117.60425218380988 0

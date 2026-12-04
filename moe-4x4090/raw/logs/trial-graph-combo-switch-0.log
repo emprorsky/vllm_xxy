@@ -1,0 +1,14 @@
+ready graph-combo-switch-0 38.26283526420593
+data/replay-graph-combo-switch-0-fit-warm-mixed-0.json 5458.687850013093 63.69924456812441 0
+data/replay-graph-combo-switch-0-dp0-correct-correct-mixed-0.json 2627.3243211791328 None 0
+data/replay-graph-combo-switch-0-dp1-correct-correct-mixed-0.json 2976.406744465745 None 0
+data/replay-graph-combo-switch-0-dev-main-mixed-0.json 18650.53064996053 65.23352526128292 0
+data/replay-graph-combo-switch-0-dev-main-mixed-1.json 19592.56476104853 70.03821111284196 0
+data/replay-graph-combo-switch-0-dev-main-mixed-2.json 19481.355512486898 63.340529380366206 0
+data/replay-graph-combo-switch-0-dev-main-mixed-3.json 17915.01349844788 69.73425424657762 0
+data/replay-graph-combo-switch-0-dev-main-mixed-4.json 19306.071220665886 62.97603044658899 0
+data/replay-graph-combo-switch-0-dev-main-mixed-5.json 19138.187513141238 61.3985744304955 0
+data/replay-graph-combo-switch-0-dev-main-mixed-6.json 20058.478076219588 59.27271037362516 0
+data/replay-graph-combo-switch-0-dev-decode-mixed-0.json 5329.156080898391 66.92262035794556 0
+data/replay-graph-combo-switch-0-dev-decode-mixed-1.json 5197.846207970892 56.8391889333725 0
+data/replay-graph-combo-switch-0-dev-decode-mixed-2.json 5541.208955183199 53.86487124487758 0

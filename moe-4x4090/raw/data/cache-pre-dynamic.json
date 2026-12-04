@@ -1,0 +1,14 @@
+{
+  "time": 1796340376.2436507,
+  "cache": "/root/.triton/cache",
+  "compiled_objects": {
+    "count_and_prefix": 53,
+    "compact_rows": 53,
+    "gate_up_swiglu": 165
+  },
+  "bytes": {
+    "count_and_prefix": 602784,
+    "compact_rows": 1199720,
+    "gate_up_swiglu": 6558448
+  }
+}

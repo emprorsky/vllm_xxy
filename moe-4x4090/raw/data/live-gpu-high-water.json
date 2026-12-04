@@ -1,0 +1,1067 @@
+{
+  "course-eager-caps-1-cap": {
+    "full_service_observed": false,
+    "service": {
+      "0": {
+        "observations": 147,
+        "max_used_mib": 4838,
+        "median_busy_percent": 2.0
+      },
+      "1": {
+        "observations": 147,
+        "max_used_mib": 4842,
+        "median_busy_percent": 8.0
+      },
+      "2": {
+        "observations": 147,
+        "max_used_mib": 4842,
+        "median_busy_percent": 8.0
+      },
+      "3": {
+        "observations": 147,
+        "max_used_mib": 4842,
+        "median_busy_percent": 1.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 51,
+        "max_used_mib": 4838,
+        "median_busy_percent": 54.0
+      },
+      "1": {
+        "observations": 51,
+        "max_used_mib": 4842,
+        "median_busy_percent": 43.0
+      },
+      "2": {
+        "observations": 51,
+        "max_used_mib": 4842,
+        "median_busy_percent": 44.0
+      },
+      "3": {
+        "observations": 51,
+        "max_used_mib": 4842,
+        "median_busy_percent": 45.0
+      }
+    }
+  },
+  "cost-layout-CostCount": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 112,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 112,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 112,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 112,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 12,
+        "max_used_mib": 4594,
+        "median_busy_percent": 78.0
+      },
+      "1": {
+        "observations": 12,
+        "max_used_mib": 4594,
+        "median_busy_percent": 82.0
+      },
+      "2": {
+        "observations": 12,
+        "max_used_mib": 4594,
+        "median_busy_percent": 87.0
+      },
+      "3": {
+        "observations": 12,
+        "max_used_mib": 4594,
+        "median_busy_percent": 88.0
+      }
+    }
+  },
+  "native-bgt-2-4": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 137,
+        "max_used_mib": 5006,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 137,
+        "max_used_mib": 5006,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 137,
+        "max_used_mib": 5006,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 137,
+        "max_used_mib": 5006,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 83.0
+      },
+      "1": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 79.5
+      },
+      "2": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 77.5
+      },
+      "3": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 77.5
+      }
+    }
+  },
+  "xval-H2-1-B": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 108,
+        "max_used_mib": 4936,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 108,
+        "max_used_mib": 4936,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 108,
+        "max_used_mib": 4936,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 108,
+        "max_used_mib": 4936,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 14,
+        "max_used_mib": 4936,
+        "median_busy_percent": 94.5
+      },
+      "1": {
+        "observations": 14,
+        "max_used_mib": 4936,
+        "median_busy_percent": 73.0
+      },
+      "2": {
+        "observations": 14,
+        "max_used_mib": 4936,
+        "median_busy_percent": 88.0
+      },
+      "3": {
+        "observations": 14,
+        "max_used_mib": 4936,
+        "median_busy_percent": 76.0
+      }
+    }
+  },
+  "xval-H2-1-W": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 99,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 99,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 99,
+        "max_used_mib": 11328,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 99,
+        "max_used_mib": 11328,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 11,
+        "max_used_mib": 11308,
+        "median_busy_percent": 67.0
+      },
+      "1": {
+        "observations": 11,
+        "max_used_mib": 11308,
+        "median_busy_percent": 83.0
+      },
+      "2": {
+        "observations": 11,
+        "max_used_mib": 11328,
+        "median_busy_percent": 71.0
+      },
+      "3": {
+        "observations": 11,
+        "max_used_mib": 11328,
+        "median_busy_percent": 84.0
+      }
+    }
+  },
+  "source-skew-1-cap": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 112,
+        "max_used_mib": 4838,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 112,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 112,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 112,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 17,
+        "max_used_mib": 4838,
+        "median_busy_percent": 36.0
+      },
+      "1": {
+        "observations": 17,
+        "max_used_mib": 4842,
+        "median_busy_percent": 50.0
+      },
+      "2": {
+        "observations": 17,
+        "max_used_mib": 4842,
+        "median_busy_percent": 41.0
+      },
+      "3": {
+        "observations": 17,
+        "max_used_mib": 4842,
+        "median_busy_percent": 65.0
+      }
+    }
+  },
+  "trace-graph-D": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 101,
+        "max_used_mib": 4606,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 101,
+        "max_used_mib": 4606,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 101,
+        "max_used_mib": 4582,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 101,
+        "max_used_mib": 4582,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {}
+  },
+  "native-dep-0-tp4": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 202,
+        "max_used_mib": 4090,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 202,
+        "max_used_mib": 4090,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 202,
+        "max_used_mib": 4090,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 202,
+        "max_used_mib": 4090,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 9,
+        "max_used_mib": 4066,
+        "median_busy_percent": 46.0
+      },
+      "1": {
+        "observations": 9,
+        "max_used_mib": 4066,
+        "median_busy_percent": 62.0
+      },
+      "2": {
+        "observations": 9,
+        "max_used_mib": 4066,
+        "median_busy_percent": 46.0
+      },
+      "3": {
+        "observations": 9,
+        "max_used_mib": 4066,
+        "median_busy_percent": 65.0
+      }
+    }
+  },
+  "course-eager-caps-3-base": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 159,
+        "max_used_mib": 4838,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 159,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 159,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 159,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 47,
+        "max_used_mib": 4838,
+        "median_busy_percent": 48.0
+      },
+      "1": {
+        "observations": 47,
+        "max_used_mib": 4842,
+        "median_busy_percent": 44.0
+      },
+      "2": {
+        "observations": 47,
+        "max_used_mib": 4842,
+        "median_busy_percent": 40.0
+      },
+      "3": {
+        "observations": 47,
+        "max_used_mib": 4842,
+        "median_busy_percent": 34.0
+      }
+    }
+  },
+  "course-eager-caps-2-cap": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 156,
+        "max_used_mib": 4838,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 156,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 156,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 156,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 47,
+        "max_used_mib": 4838,
+        "median_busy_percent": 48.0
+      },
+      "1": {
+        "observations": 47,
+        "max_used_mib": 4842,
+        "median_busy_percent": 34.0
+      },
+      "2": {
+        "observations": 47,
+        "max_used_mib": 4842,
+        "median_busy_percent": 34.0
+      },
+      "3": {
+        "observations": 47,
+        "max_used_mib": 4842,
+        "median_busy_percent": 45.0
+      }
+    }
+  },
+  "cost-layout-CostTime": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 113,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 113,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 113,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 113,
+        "max_used_mib": 4594,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 13,
+        "max_used_mib": 4594,
+        "median_busy_percent": 82.0
+      },
+      "1": {
+        "observations": 13,
+        "max_used_mib": 4594,
+        "median_busy_percent": 79.0
+      },
+      "2": {
+        "observations": 13,
+        "max_used_mib": 4594,
+        "median_busy_percent": 84.0
+      },
+      "3": {
+        "observations": 13,
+        "max_used_mib": 4594,
+        "median_busy_percent": 78.0
+      }
+    }
+  },
+  "tree-tiles-3-default": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 104,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 104,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 104,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 104,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 73.5
+      },
+      "1": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 73.5
+      },
+      "2": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 74.0
+      },
+      "3": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 78.0
+      }
+    }
+  },
+  "native-bgt-1-0": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 117,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 117,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 117,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 117,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 18,
+        "max_used_mib": 4916,
+        "median_busy_percent": 72.5
+      },
+      "1": {
+        "observations": 18,
+        "max_used_mib": 4916,
+        "median_busy_percent": 77.5
+      },
+      "2": {
+        "observations": 18,
+        "max_used_mib": 4916,
+        "median_busy_percent": 71.0
+      },
+      "3": {
+        "observations": 18,
+        "max_used_mib": 4916,
+        "median_busy_percent": 72.0
+      }
+    }
+  },
+  "xval-H2-0-W": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 112,
+        "max_used_mib": 11328,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 112,
+        "max_used_mib": 11328,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 112,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 112,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 12,
+        "max_used_mib": 11328,
+        "median_busy_percent": 74.0
+      },
+      "1": {
+        "observations": 12,
+        "max_used_mib": 11328,
+        "median_busy_percent": 76.5
+      },
+      "2": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 75.5
+      },
+      "3": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 77.5
+      }
+    }
+  },
+  "eplb-roi-1.48": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 112,
+        "max_used_mib": 4914,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 112,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 112,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 112,
+        "max_used_mib": 4916,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 13,
+        "max_used_mib": 4914,
+        "median_busy_percent": 87.0
+      },
+      "1": {
+        "observations": 13,
+        "max_used_mib": 4916,
+        "median_busy_percent": 85.0
+      },
+      "2": {
+        "observations": 13,
+        "max_used_mib": 4916,
+        "median_busy_percent": 80.0
+      },
+      "3": {
+        "observations": 13,
+        "max_used_mib": 4916,
+        "median_busy_percent": 77.0
+      }
+    }
+  },
+  "source-skew-0-base": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 112,
+        "max_used_mib": 4838,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 112,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 112,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 112,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 16,
+        "max_used_mib": 4838,
+        "median_busy_percent": 73.0
+      },
+      "1": {
+        "observations": 16,
+        "max_used_mib": 4842,
+        "median_busy_percent": 37.0
+      },
+      "2": {
+        "observations": 16,
+        "max_used_mib": 4842,
+        "median_busy_percent": 43.5
+      },
+      "3": {
+        "observations": 16,
+        "max_used_mib": 4842,
+        "median_busy_percent": 54.0
+      }
+    }
+  },
+  "trace-graph-C": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 98,
+        "max_used_mib": 4586,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 98,
+        "max_used_mib": 4586,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 98,
+        "max_used_mib": 4586,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 98,
+        "max_used_mib": 4586,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 1,
+        "max_used_mib": 4586,
+        "median_busy_percent": 44.0
+      },
+      "1": {
+        "observations": 1,
+        "max_used_mib": 4586,
+        "median_busy_percent": 69.0
+      },
+      "2": {
+        "observations": 1,
+        "max_used_mib": 4586,
+        "median_busy_percent": 43.0
+      },
+      "3": {
+        "observations": 1,
+        "max_used_mib": 4586,
+        "median_busy_percent": 17.0
+      }
+    }
+  },
+  "native-dep-0-dp4ep": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 201,
+        "max_used_mib": 5606,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 201,
+        "max_used_mib": 5606,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 201,
+        "max_used_mib": 5606,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 201,
+        "max_used_mib": 5606,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 11,
+        "max_used_mib": 5606,
+        "median_busy_percent": 74.0
+      },
+      "1": {
+        "observations": 11,
+        "max_used_mib": 5606,
+        "median_busy_percent": 76.0
+      },
+      "2": {
+        "observations": 11,
+        "max_used_mib": 5606,
+        "median_busy_percent": 76.0
+      },
+      "3": {
+        "observations": 11,
+        "max_used_mib": 5606,
+        "median_busy_percent": 80.0
+      }
+    }
+  },
+  "offered-1-graph-A": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 107,
+        "max_used_mib": 4574,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 107,
+        "max_used_mib": 4574,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 107,
+        "max_used_mib": 4574,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 107,
+        "max_used_mib": 4574,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {}
+  },
+  "tree-tiles-2-tuned": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 102,
+        "max_used_mib": 11308,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 102,
+        "max_used_mib": 11310,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 102,
+        "max_used_mib": 11310,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 102,
+        "max_used_mib": 11310,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 79.5
+      },
+      "1": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 79.0
+      },
+      "2": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 79.0
+      },
+      "3": {
+        "observations": 12,
+        "max_used_mib": 11308,
+        "median_busy_percent": 80.5
+      }
+    }
+  },
+  "native-bgt-diag4": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 212,
+        "max_used_mib": 5042,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 212,
+        "max_used_mib": 5042,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 212,
+        "max_used_mib": 5042,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 212,
+        "max_used_mib": 5042,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 77.0
+      },
+      "1": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 79.0
+      },
+      "2": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 75.5
+      },
+      "3": {
+        "observations": 16,
+        "max_used_mib": 5006,
+        "median_busy_percent": 83.5
+      }
+    }
+  },
+  "graph-repfix-tree-1": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 102,
+        "max_used_mib": 5458,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 102,
+        "max_used_mib": 5458,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 102,
+        "max_used_mib": 5458,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 102,
+        "max_used_mib": 5458,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 12,
+        "max_used_mib": 5458,
+        "median_busy_percent": 72.0
+      },
+      "1": {
+        "observations": 12,
+        "max_used_mib": 5458,
+        "median_busy_percent": 83.5
+      },
+      "2": {
+        "observations": 12,
+        "max_used_mib": 5458,
+        "median_busy_percent": 75.0
+      },
+      "3": {
+        "observations": 12,
+        "max_used_mib": 5458,
+        "median_busy_percent": 92.0
+      }
+    }
+  },
+  "teacher-A2": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 88,
+        "max_used_mib": 4584,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 88,
+        "max_used_mib": 4584,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 88,
+        "max_used_mib": 4584,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 88,
+        "max_used_mib": 4584,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {}
+  },
+  "course-cap-window": {
+    "full_service_observed": true,
+    "service": {
+      "0": {
+        "observations": 95,
+        "max_used_mib": 4838,
+        "median_busy_percent": 0.0
+      },
+      "1": {
+        "observations": 95,
+        "max_used_mib": 4842,
+        "median_busy_percent": 0.0
+      },
+      "2": {
+        "observations": 95,
+        "max_used_mib": 4840,
+        "median_busy_percent": 0.0
+      },
+      "3": {
+        "observations": 95,
+        "max_used_mib": 4840,
+        "median_busy_percent": 0.0
+      }
+    },
+    "inside_replay": {
+      "0": {
+        "observations": 2,
+        "max_used_mib": 4838,
+        "median_busy_percent": 26.0
+      },
+      "1": {
+        "observations": 2,
+        "max_used_mib": 4842,
+        "median_busy_percent": 39.5
+      },
+      "2": {
+        "observations": 2,
+        "max_used_mib": 4840,
+        "median_busy_percent": 56.0
+      },
+      "3": {
+        "observations": 2,
+        "max_used_mib": 4840,
+        "median_busy_percent": 22.5
+      }
+    }
+  }
+}

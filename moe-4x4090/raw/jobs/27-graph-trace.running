@@ -1,0 +1,6 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+export EP_PROFILE=1 EP_GRAPHS=default
+"$P" serve_batch.py trace-graph-A A profile-client.sh --timeout 450 >logs/trial-trace-graph-A.log 2>&1
+"$P" trace_summary.py trace-graph-A
+"$P" clip_trace.py trace-graph-A

@@ -1,0 +1,24 @@
+--- distributed/device_communicators/all2all.py
++++ distributed/device_communicators/all2all.py
+@@ -167,6 +167,10 @@
+             hidden_states.shape[0] // dist_group.world_size,
+             dist_group,
+         )
++        import os
++        from vllm.distributed.device_communicators import padded_reduce
++        if padded_reduce.eligible(hidden_states,sizes,int(os.environ.get('EP_RS_LIMIT','512'))):
++            return padded_reduce.combine(dist_group,hidden_states,sizes)
+         hidden_states = dist_group.reduce_scatterv(hidden_states, dim=0, sizes=sizes)
+         return hidden_states
+ 
+@@ -199,6 +203,10 @@
+             hidden_states.shape[0] // dist_group.world_size,
+             dist_group,
+         )
++        import os
++        from vllm.distributed.device_communicators import padded_reduce
++        if padded_reduce.eligible(hidden_states,sizes,int(os.environ.get('EP_RS_LIMIT','512'))):
++            return padded_reduce.combine(dist_group,hidden_states,sizes,output)
+         return dist_group.reduce_scatterv_into_output(
+             hidden_states,
+             output,

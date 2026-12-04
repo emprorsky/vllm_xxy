@@ -1,0 +1,80 @@
+--- model_executor/layers/fused_moe/layer.py
++++ model_executor/layers/fused_moe/layer.py
+@@ -300,19 +300,28 @@
+     # Create ExpertMapManager to handle expert mapping and placement for EP.
+     # See ExpertMapManager for a detailed description of what it does and when
+     # it is required.
++    from dataclasses import replace
++    assert moe_parallel_config.is_sequence_parallel and moe_parallel_config.ep_size == 4 and num_experts==128 and top_k==8
++    local_parallel=replace(moe_parallel_config,ep_size=2,ep_rank=moe_parallel_config.ep_rank%2)
+     expert_map_manager = ExpertMapManager(
+         max_num_batched_tokens=max_num_batched_tokens,
+         top_k=top_k,
+         global_num_experts=global_num_experts,
+         num_redundant_experts=num_redundant_experts,
+         num_expert_group=num_expert_group,
+-        moe_parallel_config=moe_parallel_config,
++        moe_parallel_config=local_parallel,
+         placement_strategy=vllm_config.parallel_config.expert_placement_strategy,
+         enable_eplb=eplb_state is not None,
+         num_fused_shared_experts=num_fused_shared_experts,
+         rocm_aiter_enabled=rocm_aiter_ops.is_fused_moe_enabled() and is_act_and_mul,
+     )
+ 
++    owned=[e for e in range(128) if (e//32)%2==local_parallel.ep_rank]
++    mapping=[-1]*128
++    for slot,e in enumerate(owned):mapping[e]=slot
++    target=expert_map_manager.expert_map
++    assert target is not None and expert_map_manager.local_num_experts==64
++    target.copy_(torch.tensor(mapping,device=target.device,dtype=target.dtype))
+     # TODO(bnell): we should not have to create a router if the kernel is
+     # monolithic.
+     if router is None:
+
+--- distributed/device_communicators/all2all.py
++++ distributed/device_communicators/all2all.py
+@@ -131,6 +131,17 @@
+         sizes = self._get_sizes(hidden_states.shape[0], dist_group)
+         assert sizes[dist_group.rank_in_group] == hidden_states.shape[0]
+ 
++        from vllm.distributed import get_tp_group
++        import os
++        assert is_sequence_parallel and dist_group.world_size==4 and extra_tensors is None
++        pair=get_tp_group(); own=[hidden_states.shape[0]]*2
++        if not getattr(self,'_hier_seen',False):
++            self._hier_seen=True
++            logger.info("EP4 paired replica dispatch sizes=%s local=%s",sizes,own)
++        if os.environ['EP_HIER_PACKET']=='1':
++            from vllm.distributed.device_communicators import packed_dispatch
++            return packed_dispatch.dispatch(pair,own,hidden_states,topk_weights,topk_ids)
++        return tuple(pair.all_gatherv([hidden_states,topk_weights,topk_ids],dim=0,sizes=own))
+         tensors_to_gather = [hidden_states, topk_weights, topk_ids]
+         if extra_tensors is not None:
+             tensors_to_gather.extend(extra_tensors)
+@@ -191,6 +202,9 @@
+             hidden_states.shape[0] // dist_group.world_size,
+             dist_group,
+         )
++        from vllm.distributed import get_tp_group
++        local=output.shape[0];assert is_sequence_parallel and hidden_states.shape[0]==2*local
++        return output.copy_(hidden_states.narrow(0,get_tp_group().rank_in_group*local,local))
+         return dist_group.reduce_scatterv_into_output(
+             hidden_states,
+             output,
+
+--- model_executor/layers/fused_moe/experts/triton_moe.py
++++ model_executor/layers/fused_moe/experts/triton_moe.py
+@@ -816,9 +816,10 @@
+                 return routed
+             self._run_post_gemm2_hook(routed, output)
+         else:
+-            self._finalize_expert_output(
+-                intermediate_cache3, output, topk_ids, expert_map
+-            )
++            assert w1.shape[0]==64 and top_k_num==8 and not apply_router_weight_on_input
++            from vllm.model_executor.layers.fused_moe.experts import hier_reduce
++            hier_reduce.apply(intermediate_cache3,output,topk_ids)
++
+         return None
+ 
+     def moe_sum(

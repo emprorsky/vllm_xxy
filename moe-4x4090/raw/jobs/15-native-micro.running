@@ -1,0 +1,8 @@
+set -eu -o pipefail
+while ! test -f logs/trial-dev01-B.rc;do if test -f logs/10-first-dev.rc;then break;fi;sleep 3;done
+exec 9>gpu.lock;flock 9
+for phase in screen repeat;do
+ pids=()
+ for r in 0 1 2 3;do CUDA_VISIBLE_DEVICES=$r bash native-env.sh native_micro.py "$r" --phase "$phase" --seed "$([[ $phase == screen ]] && echo 17 || echo 71)" >"logs/micro-$phase-$r.log" 2>&1 & pids+=($!);done
+ for pid in "${pids[@]}";do wait "$pid" || true;done
+done

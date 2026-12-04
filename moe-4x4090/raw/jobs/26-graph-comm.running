@@ -1,0 +1,15 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+export EP_GRAPHS=default
+for opt in packet-32 packet-256 packet-8192 pad-32 pad-8192 tiles-all topology;do
+ unset EP_OBS_PATH EP_PACKET_LIMIT VLLM_TUNED_CONFIG_FOLDER CUDA_VISIBLE_DEVICES
+ case $opt in
+ packet-*) export EP_OBS_PATH="$PWD/pack-overlay" EP_PACKET_LIMIT="${opt#*-}";;
+ pad-*) export EP_OBS_PATH="$PWD/pad-overlay" EP_PACKET_LIMIT="${opt#*-}";;
+ tiles-all) export VLLM_TUNED_CONFIG_FOLDER="$PWD/data/tiles-all";;
+ topology) export CUDA_VISIBLE_DEVICES=0,2,1,3;;
+ esac
+ tag=graph-$opt
+ "$P" serve_batch.py "$tag" A tune-client.sh --timeout 420 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$P" check_accuracy.py graph-A-dp$r "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

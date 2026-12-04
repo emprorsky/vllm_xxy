@@ -1,0 +1,13 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-pad.py
+export EP_OBS_PATH="$PWD/pad-overlay"
+(
+ exec 9>gpu.lock;flock 9
+ timeout -k 5 110 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 pad_check.py >logs/pad-bits.log 2>&1
+)
+for n in 32 256 8192;do
+ export EP_PACKET_LIMIT=$n;tag=pad-$n
+ "$p" serve_batch.py "$tag" A tune-client.sh >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py "pin-A-dp$r" "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

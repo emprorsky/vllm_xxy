@@ -1,0 +1,11 @@
+ready H2dev-3-graph-sparse-0 36.28480529785156
+data/replay-H2dev-3-graph-sparse-0-fit-warm-mixed-0.json 5998.585428931468 54.90750642493366 0
+data/replay-H2dev-3-graph-sparse-0-dp0-correct-correct-mixed-0.json 2516.4791338868754 None 0
+data/replay-H2dev-3-graph-sparse-0-dp1-correct-correct-mixed-0.json 3128.8835127158895 None 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-0.json 15721.899294322879 89.52639270573854 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-1.json 14677.512567498825 99.79581949301064 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-2.json 14637.510982317217 74.85021292231976 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-3.json 17931.681972293794 62.94319634325802 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-4.json 20520.124502392795 58.33306033164263 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-5.json 19346.81862323028 64.51408723369241 0
+data/replay-H2dev-3-graph-sparse-0-dev-main-mixed-6.json 19504.292441333695 67.88795008324087 0

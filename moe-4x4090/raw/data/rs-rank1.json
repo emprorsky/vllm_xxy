@@ -1,0 +1,1 @@
+[{"sizes": [1, 1], "fast": false}, {"sizes": [1, 2], "fast": true}, {"sizes": [2, 1], "fast": true}, {"sizes": [4, 32], "fast": true}, {"sizes": [128, 127], "fast": true}, {"sizes": [511, 1], "fast": true}, {"sizes": [0, 4], "fast": false}]

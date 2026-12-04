@@ -1,0 +1,7 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" generate-rep-tree.py
+"$p" build-full-rep.py
+"$p" launch-graph-tag.py graph-repfix-plain-8 || true
+while [[ ! -f data/nccl-trees.json ]];do if [[ -f logs/54-nccl-tree-reference.rc ]];then test -f data/nccl-trees.json || exit 4;fi;sleep 3;done
+for g in tree-8 treecfg-8 treecfg-1 treecfg-2 treecfg-4;do "$p" launch-graph-tag.py graph-repfix-$g || continue;done

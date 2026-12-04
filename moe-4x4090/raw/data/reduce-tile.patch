@@ -1,0 +1,17 @@
+--- 
++++ 
+@@ -55,8 +55,13 @@
+     elif CODE==68490:out=(((v0+v3).to(tl.bfloat16).to(tl.float32)+v2).to(tl.bfloat16).to(tl.float32)+v1).to(tl.bfloat16).to(tl.float32)
+     else:out=v0+v1+v2+v3
+     tl.store(Y+m*H+c,out,mask=c<H)
++@lru_cache(512)
++def _choice(m):
++    from math import log2
++    policy={1: (128, 2), 2: (256, 4), 4: (256, 4), 8: (256, 4), 16: (256, 4), 32: (256, 4), 64: (256, 4), 128: (256, 4), 256: (256, 4), 512: (256, 4)}
++    return policy[min(policy,key=lambda k:abs(log2(max(1,m)/k)))]
+ def apply(x,y,ids):
+     from vllm.distributed import get_ep_group
+     s=sizes();rank=get_ep_group().rank_in_group
+     code=99999 if s is None else select(rank,*s)
+-    reduce_parts[(x.size(0),triton.cdiv(x.size(2),256))](x,ids,y,x.size(2),code,256,num_warps=4)
++    b,w=_choice(x.size(0));reduce_parts[(x.size(0),triton.cdiv(x.size(2),b))](x,ids,y,x.size(2),code,b,num_warps=w)

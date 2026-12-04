@@ -1,0 +1,16 @@
+ready tune-decode 34.2894241809845
+data/replay-tune-decode-fit-warm-mixed-0.json 2670.607917251063 74.012690084055 0
+data/replay-tune-decode-dp0-correct-correct-mixed-0.json 1069.0152411226215 None 0
+data/replay-tune-decode-dp1-correct-correct-mixed-0.json 986.2128417652996 None 0
+data/replay-tune-decode-dev-main-mixed-0.json 9612.925012605647 85.85032736882567 0
+data/replay-tune-decode-dev-main-mixed-1.json 9741.530782010885 74.6883631683886 0
+data/replay-tune-decode-dev-main-mixed-2.json 10355.477894067195 67.71119590848684 0
+data/replay-tune-decode-dev-main-mixed-3.json 10216.53218434532 68.62253309227526 0
+data/replay-tune-decode-dev-main-mixed-4.json 9845.945897942947 66.26402442343533 0
+data/replay-tune-decode-dev-main-mixed-5.json 10372.750160397009 67.02618300914764 0
+data/replay-tune-decode-dev-main-mixed-6.json 10746.968210976627 60.18872577697037 0
+data/replay-tune-decode-dev-decode-mixed-0.json 1218.179278982459 58.15853709354996 0
+data/replay-tune-decode-dev-decode-mixed-1.json 1218.1851960479544 64.54299865290523 0
+data/replay-tune-decode-dev-decode-mixed-2.json 1156.475760028759 59.73595851100981 0
+{'ref': 'pin-A-dp0', 'candidate': 'tune-decode-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'pin-A-dp1', 'candidate': 'tune-decode-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

@@ -1,0 +1,4 @@
+original 1 [(16383, True, True, None), (16384, True, True, None), (16385, False, None, 'OutOfResources'), (18432, False, None, 'OutOfResources')]
+original 3 [(16383, True, True, None), (16384, True, True, None), (16385, False, None, 'OutOfResources'), (18432, False, None, 'OutOfResources')]
+original 2 [(16383, True, True, None), (16384, True, True, None), (16385, False, None, 'OutOfResources'), (18432, False, None, 'OutOfResources')]
+original 0 [(16383, True, True, None), (16384, True, True, None), (16385, False, None, 'OutOfResources'), (18432, False, None, 'OutOfResources')]

@@ -1,0 +1,17 @@
+--- distributed/device_communicators/all2all.py
++++ distributed/device_communicators/all2all.py
+@@ -130,6 +130,14 @@
+         dist_group = self._get_comm_group(is_sequence_parallel)
+         sizes = self._get_sizes(hidden_states.shape[0], dist_group)
+         assert sizes[dist_group.rank_in_group] == hidden_states.shape[0]
++
++        import os
++        from vllm.distributed.device_communicators import ep4_packet
++        if ep4_packet.eligible(hidden_states, topk_weights, topk_ids, extra_tensors, sizes, int(os.environ.get('EP_PACKET_LIMIT','256'))):
++            if not getattr(self,'_packet_hit',False):
++                self._packet_hit=True
++                logger.info("EP4 packet fast path, actual sizes=%s rank=%s mode=%s", sizes, dist_group.rank_in_group, os.environ.get('EP_PACKET_MODE','variable'))
++            return ep4_packet.dispatch(dist_group,sizes,hidden_states,topk_weights,topk_ids,os.environ.get('EP_PACKET_MODE','variable'))
+ 
+         tensors_to_gather = [hidden_states, topk_weights, topk_ids]
+         if extra_tensors is not None:

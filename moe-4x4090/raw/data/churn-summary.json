@@ -1,0 +1,44 @@
+{
+  "groups": {
+    "static": [
+      {
+        "run": "0",
+        "cold_16_total_ms": 4310.800006613135,
+        "warm_median_ms": 0.28500379994511604,
+        "cubin": 16,
+        "bytes": 473856
+      },
+      {
+        "run": "3",
+        "cold_16_total_ms": 4299.985998310149,
+        "warm_median_ms": 0.28976937755942345,
+        "cubin": 16,
+        "bytes": 473856
+      }
+    ],
+    "dynamic": [
+      {
+        "run": "1",
+        "cold_16_total_ms": 262.004591524601,
+        "warm_median_ms": 0.2821376547217369,
+        "cubin": 1,
+        "bytes": 30128
+      },
+      {
+        "run": "2",
+        "cold_16_total_ms": 257.8432187438011,
+        "warm_median_ms": 0.2833702601492405,
+        "cubin": 1,
+        "bytes": 30128
+      }
+    ]
+  },
+  "exact_shapes": 16,
+  "paired_order": [
+    "static",
+    "dynamic",
+    "dynamic",
+    "static"
+  ],
+  "prior_common_warmup": true
+}

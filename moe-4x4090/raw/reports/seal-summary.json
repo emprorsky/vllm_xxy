@@ -1,0 +1,9 @@
+{
+  "files": 4245,
+  "bytes": 100918022,
+  "raw_manifest_sha256": "da199936b2b26ad801cef61ea14033bfc07e2088a89e4a7a0b9b6d71f3416505",
+  "diagnostic_model": "8 original Qwen3-30B-A3B blocks",
+  "big_model_weights": "remote data/qwen3-8layer; per-shard digests in model audit",
+  "author_tar_sha256": "b9adaf4983385abf3495454231685a9b784795ac26d180ad92ce579356b0f42a",
+  "stop_probe": 1796345537.1249995
+}

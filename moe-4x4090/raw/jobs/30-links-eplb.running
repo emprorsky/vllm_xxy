@@ -1,0 +1,10 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+nvidia-smi topo -p2p r > data/p2p-read.txt
+nvidia-smi topo -p2p w > data/p2p-write.txt
+(
+ exec 9>gpu.lock;flock 9
+ NCCL_DEBUG=INFO NCCL_DEBUG_SUBSYS=INIT,GRAPH timeout -k 5 110 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 link_bench.py >logs/links.log 2>&1
+)
+export EP_GRAPHS=default EP_OBS_PATH="$PWD/eplb-observation"
+"$p" serve_batch.py graph-Bdiag B bdiag.sh --timeout 460 >logs/trial-graph-Bdiag.log 2>&1

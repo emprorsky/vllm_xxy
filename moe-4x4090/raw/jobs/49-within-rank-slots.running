@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" local_slots.py
+for v in hot pair;do "$p" launch-graph-tag.py graph-slot-$v || continue;done

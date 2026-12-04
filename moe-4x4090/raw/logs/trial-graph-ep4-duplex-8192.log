@@ -1,0 +1,16 @@
+ready graph-ep4-duplex-8192 36.256083488464355
+data/replay-graph-ep4-duplex-8192-fit-warm-mixed-0.json 5368.618686072454 82.06236618570983 0
+data/replay-graph-ep4-duplex-8192-dp0-correct-correct-mixed-0.json 2549.7759764043094 None 0
+data/replay-graph-ep4-duplex-8192-dp1-correct-correct-mixed-0.json 2402.193511477954 None 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-0.json 20681.52176370335 69.49332291260362 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-1.json 21213.433132389153 53.159245289862156 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-2.json 20556.74213842277 66.49431730620563 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-3.json 21758.108120149067 54.17882362380624 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-4.json 22116.400193059442 51.801197696477175 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-5.json 18553.226837102353 77.81668244861066 0
+data/replay-graph-ep4-duplex-8192-dev-main-mixed-6.json 21207.213520651105 53.50538743659854 0
+data/replay-graph-ep4-duplex-8192-dev-decode-mixed-0.json 4469.296796064202 297.2742698621005 0
+data/replay-graph-ep4-duplex-8192-dev-decode-mixed-1.json 5303.789330508908 65.1337645947933 0
+data/replay-graph-ep4-duplex-8192-dev-decode-mixed-2.json 4826.775445339998 220.57167938910425 0
+{'ref': 'graph-A-dp0', 'candidate': 'graph-ep4-duplex-8192-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-ep4-duplex-8192-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

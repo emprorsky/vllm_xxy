@@ -1,0 +1,16 @@
+--- distributed/device_communicators/all2all.py
++++ distributed/device_communicators/all2all.py
+@@ -191,6 +191,13 @@
+             hidden_states.shape[0] // dist_group.world_size,
+             dist_group,
+         )
++        import os
++        from vllm.distributed.device_communicators import ep4_return
++        if ep4_return.eligible(hidden_states,sizes,int(os.environ.get('EP_RS_LIMIT','512'))):
++            if not getattr(self,'_rs_hit',False):
++                self._rs_hit=True
++                logger.info("EP4 RS fast path sizes=%s rank=%s",sizes,dist_group.rank_in_group)
++            return ep4_return.combine(dist_group,hidden_states,output,sizes)
+         return dist_group.reduce_scatterv_into_output(
+             hidden_states,
+             output,

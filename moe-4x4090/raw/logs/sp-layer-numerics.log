@@ -1,0 +1,45 @@
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+Using default MoE config. Performance might be sub-optimal! Config file not found at /root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/model_executor/layers/fused_moe/configs/E=32,N=768,device_name=NVIDIA_GeForce_RTX_4090.json
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.reduce_scatter_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.reduce_scatter_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.reduce_scatter_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.reduce_scatter_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+  return func(*args, **kwargs)
+031 2   0000
+
+
+
+1032   3 333
+
+
+
+1302   7 77
+
+
+7

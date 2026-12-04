@@ -1,0 +1,58 @@
+{
+  "command": [
+    "bash",
+    "native-env.sh",
+    "-m",
+    "vllm.entrypoints.cli.main",
+    "serve",
+    "/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8137",
+    "--served-model-name",
+    "epstudy",
+    "--tensor-parallel-size",
+    "1",
+    "--data-parallel-size",
+    "4",
+    "--dtype",
+    "bfloat16",
+    "--max-model-len",
+    "1024",
+    "--max-num-seqs",
+    "8",
+    "--no-enable-prefix-caching",
+    "--gpu-memory-utilization",
+    "0.66",
+    "--kv-cache-memory-bytes",
+    "536870912",
+    "--seed",
+    "42",
+    "--disable-log-requests"
+  ],
+  "start": 1796343746.467009,
+  "config": "A",
+  "gpu_before": [
+    "0, 2520 MHz, 37, P2, 0 %, 5600 MiB",
+    "1, 2520 MHz, 39, P2, 0 %, 5600 MiB",
+    "2, 2520 MHz, 35, P2, 0 %, 5600 MiB",
+    "3, 2520 MHz, 38, P2, 0 %, 5600 MiB"
+  ],
+  "processes_before": [
+    "GPU-id-redacted, 165270, VLLM::Worker_DP0",
+    "GPU-id-redacted, 165268, VLLM::Worker_DP1",
+    "GPU-id-redacted, 165269, VLLM::Worker_DP2",
+    "GPU-id-redacted, 165267, VLLM::Worker_DP3"
+  ],
+  "ready_s": 85.25974893569946,
+  "client_ok": true,
+  "gpu_after": [
+    "0, 2790 MHz, 42, P2, 40 %, 5606 MiB",
+    "1, 2775 MHz, 44, P2, 0 %, 5606 MiB",
+    "2, 2745 MHz, 39, P2, 0 %, 5606 MiB",
+    "3, 2760 MHz, 42, P2, 2 %, 5606 MiB"
+  ],
+  "end": 1796343848.411013,
+  "remaining": []
+}

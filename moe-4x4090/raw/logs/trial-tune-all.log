@@ -1,0 +1,16 @@
+ready tune-all 35.273756980895996
+data/replay-tune-all-fit-warm-mixed-0.json 1905.0658700832043 394.38711195252836 0
+data/replay-tune-all-dp0-correct-correct-mixed-0.json 772.1277656238485 None 0
+data/replay-tune-all-dp1-correct-correct-mixed-0.json 1045.211024075994 None 0
+data/replay-tune-all-dev-main-mixed-0.json 9954.0007166239 69.12016528658569 0
+data/replay-tune-all-dev-main-mixed-1.json 6094.936663275553 171.61443196237087 0
+data/replay-tune-all-dev-main-mixed-2.json 10487.964351011182 66.04000353254378 0
+data/replay-tune-all-dev-main-mixed-3.json 9710.04327211457 71.01717619225383 0
+data/replay-tune-all-dev-main-mixed-4.json 10127.919069235188 64.89920425228775 0
+data/replay-tune-all-dev-main-mixed-5.json 8946.508237442285 67.8263243753463 0
+data/replay-tune-all-dev-main-mixed-6.json 8152.621611702108 71.49173230864108 0
+data/replay-tune-all-dev-decode-mixed-0.json 1232.069665102501 41.44000066444278 0
+data/replay-tune-all-dev-decode-mixed-1.json 1221.3739033172326 59.43744583055377 0
+data/replay-tune-all-dev-decode-mixed-2.json 1257.41783703195 59.17034740559757 0
+{'ref': 'pin-A-dp0', 'candidate': 'tune-all-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'pin-A-dp1', 'candidate': 'tune-all-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

@@ -1,0 +1,8 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" select_comm.py;"$p" build-adaptive.py
+export EP_OBS_PATH="$PWD/adaptive-overlay" EP_GRAPHS=default
+for policy in adaptive metadata;do export EP_COMM_POLICY=$policy;tag=graph-$policy
+ "$p" serve_batch.py "$tag" A tune-client.sh --timeout 450 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

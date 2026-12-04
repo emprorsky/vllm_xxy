@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "course-eager-caps-0-base",
+    "group": "base",
+    "ready_path_hit": false,
+    "tok": 8878.472085752624,
+    "p95": 64.74612727761269,
+    "errors": 0,
+    "correct": [
+      16,
+      16
+    ]
+  },
+  {
+    "tag": "course-eager-caps-1-cap",
+    "group": "cap",
+    "ready_path_hit": true,
+    "tok": 8439.233441838336,
+    "p95": 63.84014296345413,
+    "errors": 0,
+    "correct": [
+      16,
+      16
+    ]
+  },
+  {
+    "tag": "course-eager-caps-2-cap",
+    "group": "cap",
+    "ready_path_hit": true,
+    "tok": 8895.105275087515,
+    "p95": 63.498192373663194,
+    "errors": 0,
+    "correct": [
+      16,
+      16
+    ]
+  },
+  {
+    "tag": "course-eager-caps-3-base",
+    "group": "base",
+    "ready_path_hit": false,
+    "tok": 8539.147524196787,
+    "p95": 68.17616024054587,
+    "errors": 0,
+    "correct": [
+      16,
+      16
+    ]
+  }
+]

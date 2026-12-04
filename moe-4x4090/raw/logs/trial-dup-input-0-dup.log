@@ -1,0 +1,14 @@
+ready dup-input-0-dup 93.30216765403748
+data/replay-dup-input-0-dup-fit-warm-mixed-0.json 354.80651544409824 2296.10329940915 0
+data/replay-dup-input-0-dup-dp0-correct-correct-mixed-0.json 2376.891175776057 None 0
+data/replay-dup-input-0-dup-dp1-correct-correct-mixed-0.json 2683.516474454797 None 0
+data/replay-dup-input-0-dup-dev-main-mixed-0.json 3551.632917519786 1186.1595574766397 0
+data/replay-dup-input-0-dup-dev-main-mixed-1.json 3449.3354269228994 1241.321885632351 0
+data/replay-dup-input-0-dup-dev-main-mixed-2.json 19326.942977006405 62.72145523689687 0
+data/replay-dup-input-0-dup-dev-main-mixed-3.json 18779.27715550051 57.829879084602 0
+data/replay-dup-input-0-dup-dev-main-mixed-4.json 18231.75013032327 59.714217809960246 0
+data/replay-dup-input-0-dup-dev-main-mixed-5.json 18664.082804790945 58.231507148593664 0
+data/replay-dup-input-0-dup-dev-main-mixed-6.json 19138.537470014777 57.91190508753061 0
+data/replay-dup-input-0-dup-dev-decode-mixed-0.json 4558.862139237575 66.78150300867856 0
+data/replay-dup-input-0-dup-dev-decode-mixed-1.json 4463.74973572056 72.59662449359894 0
+data/replay-dup-input-0-dup-dev-decode-mixed-2.json 4577.806352196638 51.112400088459246 0

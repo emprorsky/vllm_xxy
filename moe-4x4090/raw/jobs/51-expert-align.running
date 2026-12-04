@@ -1,0 +1,9 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-local-align.py
+(
+ exec 9>gpu.lock
+ while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 4;done
+ EP_OBS_PATH="$PWD/local-align" timeout -k 6 220 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 align_bench.py
+)
+for n in 8 32 128;do "$p" launch-graph-tag.py graph-small-$n || continue;done

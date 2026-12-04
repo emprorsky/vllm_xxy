@@ -1,0 +1,38 @@
+--- model_executor/layers/fused_moe/experts/triton_moe.py
++++ model_executor/layers/fused_moe/experts/triton_moe.py
+@@ -547,7 +547,24 @@
+             and self.router_weight_application() == mk.RouterWeightApplication.GEMM1
+         )
+ 
++        import os
++        use_fused_gate = (
++            lora_context is None and not use_sorted_a and not weight_in_gemm1
++            and skip_invalid and sorted_token_ids is not None and self.quant_dtype is None
++            and self.w1_bias is None and self.activation_config.clamp_limit is None
++            and activation == MoEActivation.SILU and hidden_states.dtype == w1.dtype == torch.bfloat16
++            and w1.is_contiguous() and tuple(w1.shape[1:]) == (1536,2048) and top_k_num==8
++            and int(os.environ['EP_FUSE_MIN']) <= num_tokens <= int(os.environ['EP_FUSE_MAX'])
++        )
+         def _base_w13_fn():
++            if use_fused_gate:
++                from vllm.model_executor.layers.fused_moe.experts import fused_gate_up
++                from vllm.logger import init_logger
++                if not getattr(self,'_fused_gate_seen',False):
++                    self._fused_gate_seen=True
++                    init_logger(__name__).info("EP4 fused gate/up SwiGLU hit M=%s",num_tokens)
++                fused_gate_up.apply(hidden_states,w1,intermediate_cache2,sorted_token_ids,expert_ids,num_tokens_post_padded,config,int(os.environ['EP_FUSE_BN']))
++                return
+             invoke_fused_moe_triton_kernel(
+                 hidden_states,
+                 w1,
+@@ -638,7 +655,9 @@
+         # group_size=128, no LoRA requiring the BF16 intermediate).
+         # The fused kernel has no clamp parameter, so a configured
+         # SwiGLU clamp limit falls through to the unfused path.
+-        if use_sorted_a:
++        if use_fused_gate:
++            qintermediate_cache2=intermediate_cache2
++        elif use_sorted_a:
+             qintermediate_cache2 = intermediate_cache1.new_empty(
+                 (num_sorted_rows, cache2_dim),
+                 dtype=current_platform.fp8_dtype(),

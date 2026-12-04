@@ -1,0 +1,48 @@
+--- v1/engine/core_client.py
++++ v1/engine/core_client.py
+@@ -1816,6 +1816,10 @@
+ 
+         # Exact per-engine count of this client's unfinished requests.
+         self.engine_inflight: Counter[EngineIdentity] = Counter()
++        import os
++        from vllm.v1.engine.prefill_debt import PrefillDebt
++        self.prefill_debt=PrefillDebt(int(os.environ.get('EP_DEBT_UNIT','96')))
++        self.record_debt=bool(os.environ.get('EP_DEBT_AUDIT'))
+ 
+         super().__init__(
+             vllm_config,
+@@ -1870,6 +1874,7 @@
+                 # when other clients or stale requests load the engine.
+                 inflight = self.engine_inflight[self.core_engines[idx]]
+                 score: float = max(self.client_count * inflight, waiting + running)
++                score += self.prefill_debt.score(self.core_engines[idx],self.client_count)
+                 if waiting:
+                     # Waiting requests are penalized in proportion to KV cache
+                     # pressure: a queue on a KV-bound engine drains slowly, so
+@@ -1895,6 +1900,14 @@
+         # Record which engine is chosen for this request, to handle aborts.
+         self.reqs_in_flight[request.request_id] = chosen_engine
+         self.engine_inflight[chosen_engine] += 1
++        length=len(request.prompt_token_ids) if request.prompt_token_ids is not None else 0
++        self.prefill_debt.add(request.request_id,chosen_engine,length)
++        if self.record_debt:
++            import os,json,time
++            from pathlib import Path
++            with (Path(os.environ['EP_RESULT_DIR'])/'data'/('dp-decisions-'+os.environ['EP_TRIAL_TAG']+'-'+str(os.getpid())+'.jsonl')).open('a') as f:
++                print(json.dumps(dict(ts=time.time(),engine=eng_index,length=length,debts=[self.prefill_debt.engines[x] for x in self.core_engines])),file=f)
++
+         return chosen_engine
+ 
+     async def call_utility_async(self, method: str, *args) -> Any:
+@@ -1920,6 +1933,11 @@
+     async def process_engine_outputs(
+         self: "DPLBAsyncMPClient", outputs: EngineCoreOutputs
+     ):
++        for item in outputs.outputs:
++            if item.new_token_ids:
++                self.prefill_debt.retire(item.request_id)
++        for rid in outputs.finished_requests or ():
++            self.prefill_debt.retire(rid)
+         if outputs.finished_requests and self.reqs_in_flight:
+             for req_id in outputs.finished_requests:
+                 if (engine := self.reqs_in_flight.pop(req_id, None)) is not None:

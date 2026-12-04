@@ -1,0 +1,56 @@
+{
+  "split": "H1",
+  "time": 1796337562.929551,
+  "beijing": "2026-12-04T06:39:22.929569+08:00",
+  "candidate": "graph-ep4-variable-8192",
+  "correct": true,
+  "correctness": "Each fixed DP rank matched all 16 requests x 8 tokens in initial test and two independent development restarts.",
+  "B_active": true,
+  "groups": {
+    "A": {
+      "config": "A",
+      "env": {
+        "EP_GRAPHS": "default"
+      },
+      "code": []
+    },
+    "B": {
+      "config": "B",
+      "env": {
+        "EP_GRAPHS": "default"
+      },
+      "code": []
+    },
+    "W": {
+      "config": "A",
+      "env": {
+        "EP_GRAPHS": "default",
+        "EP_OBS_PATH": "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ep4-packet",
+        "EP_PACKET_MODE": "variable",
+        "EP_PACKET_LIMIT": "8192"
+      },
+      "code": [
+        "ep4_packet.py",
+        "packed_dispatch.py",
+        "build-ep4.py"
+      ]
+    }
+  },
+  "requests": 96,
+  "tokens_per_cycle": 9594,
+  "input_sha256": "50eaa1a5a6f2a111c0cc044ca4b2ba6b5d65ff15dd369dea416de0ad05be320b",
+  "model_revision": "ad44e777bcd18fa416d9da3bd8f70d33ebb85d39",
+  "source": "d7964f956acf9e871cd763fcac22d269647f820f",
+  "script_sha": {
+    "build-ep4.py": "2eaaeda554cdb4553a6156a80b689244efe09cacdc09abc24e69e0eb95e71f62",
+    "confirm-client.sh": "1abf5348135c33bad357cfaf8a962d80441ea6b540841aae0b1370e92b782d90",
+    "confirm.py": "fa3f2624aacac4b2c3f10182e89137a6539c8e3d159a408c797d297a9a3676fe",
+    "ep4_packet.py": "4011b6c4b6be70cadcbce04fd16495bb590a2923993acf42e9cbb1b6a7c79408",
+    "native-env.sh": "de21c2af1c9b372ad15eefd1c1f1d67d739df41ec538c9dd2bf2309924d5c5f3",
+    "packed_dispatch.py": "a126db9f10fb5fead2e6460769d4844c771c2d22f161ee9f4bc329fabe6594d3",
+    "replay.py": "2358329355ed9dc3f1a6ec112623c693703c5bf1076543eb60fba9e597390fc1",
+    "score_confirm.py": "6bed76ecceb5adc5d8737203c8ad027b144eade53f9eaecf7f951b7f4ff3e787",
+    "serve_batch.py": "5f46cb60af659298859549469102078f44e5f0f43ff93c7e2d49d01996f356d8"
+  },
+  "evaluation": "5 balanced reboot blocks, 3 complete cycles per group and block; median aggregate tps, median pooled P95 per block."
+}

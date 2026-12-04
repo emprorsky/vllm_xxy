@@ -1,0 +1,114 @@
+{
+  "windows": 8,
+  "physical_slots": 132,
+  "branches": 496128,
+  "branches_on_replicated_experts": 52975,
+  "replicated_expert_windows": 241,
+  "both_slots_active": 212,
+  "examples": [
+    {
+      "window": 0,
+      "layer": 0,
+      "logical": 0,
+      "physical": [
+        0,
+        128
+      ],
+      "load": [
+        13,
+        12
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 0,
+      "logical": 1,
+      "physical": [
+        1,
+        129
+      ],
+      "load": [
+        36,
+        28
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 0,
+      "logical": 2,
+      "physical": [
+        2,
+        130
+      ],
+      "load": [
+        7,
+        10
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 0,
+      "logical": 3,
+      "physical": [
+        3,
+        131
+      ],
+      "load": [
+        16,
+        17
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 1,
+      "logical": 0,
+      "physical": [
+        0,
+        128
+      ],
+      "load": [
+        1,
+        2
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 1,
+      "logical": 1,
+      "physical": [
+        1,
+        129
+      ],
+      "load": [
+        11,
+        16
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 1,
+      "logical": 2,
+      "physical": [
+        2,
+        130
+      ],
+      "load": [
+        3,
+        2
+      ]
+    },
+    {
+      "window": 0,
+      "layer": 1,
+      "logical": 3,
+      "physical": [
+        3,
+        131
+      ],
+      "load": [
+        14,
+        13
+      ]
+    }
+  ]
+}

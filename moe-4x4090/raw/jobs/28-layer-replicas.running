@@ -1,0 +1,9 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+export EP_OBS_PATH="$PWD/replica-overlay"
+for levels in 7 6,7 4,5,6,7 0,1,2,3,4,5,6,7;do
+ export EP_REPLICA_LAYERS=$levels
+ tag=replica-${levels//,/_}
+ "$p" serve_batch.py "$tag" A tune-client.sh >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py "pin-A-dp$r" "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

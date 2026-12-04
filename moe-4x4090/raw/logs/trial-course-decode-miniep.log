@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/serve_author.py", line 42, in <module>
+    if proc.poll() is not None:raise RuntimeError('server exit '+str(proc.returncode))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: server exit 1

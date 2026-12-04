@@ -1,0 +1,8 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" replica-sp-adapter.py;export EP_OBS_PATH="$PWD/replica2-overlay" EP_GRAPHS=default
+for layers in 7 6,7 4,5,6,7 0,1,2,3,4,5,6,7;do
+ export EP_REPLICA_LAYERS=$layers;tag=graph-rep2-${layers//,/_}
+ "$p" serve_batch.py "$tag" A tune-client.sh --timeout 440 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

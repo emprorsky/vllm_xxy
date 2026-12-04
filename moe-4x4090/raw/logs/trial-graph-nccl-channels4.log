@@ -1,0 +1,14 @@
+ready graph-nccl-channels4 43.27558088302612
+data/replay-graph-nccl-channels4-fit-warm-mixed-0.json 5854.4675301315 54.47059278376399 0
+data/replay-graph-nccl-channels4-dp0-correct-correct-mixed-0.json 2378.166867800557 None 0
+data/replay-graph-nccl-channels4-dp1-correct-correct-mixed-0.json 2372.0868543783445 None 0
+data/replay-graph-nccl-channels4-dev-main-mixed-0.json 20041.345596247364 76.56364762224257 0
+data/replay-graph-nccl-channels4-dev-main-mixed-1.json 20111.87193716767 60.08880250155926 0
+data/replay-graph-nccl-channels4-dev-main-mixed-2.json 20212.229267987037 66.29601391032338 0
+data/replay-graph-nccl-channels4-dev-main-mixed-3.json 18515.711290319745 75.1021386589855 0
+data/replay-graph-nccl-channels4-dev-main-mixed-4.json 20758.18505252524 60.612269677221775 0
+data/replay-graph-nccl-channels4-dev-main-mixed-5.json 20276.92528400294 62.58923267014324 0
+data/replay-graph-nccl-channels4-dev-main-mixed-6.json 21479.74191287434 53.3481502905488 0
+data/replay-graph-nccl-channels4-dev-decode-mixed-0.json 5595.402354508598 52.73662437684834 0
+data/replay-graph-nccl-channels4-dev-decode-mixed-1.json 5248.462671072919 53.54305962100625 0
+data/replay-graph-nccl-channels4-dev-decode-mixed-2.json 5602.612485563538 55.298605700954795 0

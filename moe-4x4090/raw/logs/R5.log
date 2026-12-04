@@ -1,0 +1,1 @@
+{"tokens_per_rank": 32, "ms_per_layer_median": 1.5182080268859863, "ms_per_layer_min": 1.4458880424499512, "ms_per_layer_max": 2.168328046798706, "host_ms_per_layer_rank0": 1.521750702522695, "send_rows": 117, "recv_rows": 117, "received_branches": null, "stages_ms": {"A2A_FORWARD": 0.4196, "A2A_RETURN": 0.1229, "COMBINE": 0.0041, "DISPATCH": 0.4918, "EXPERT": 0.6728}}

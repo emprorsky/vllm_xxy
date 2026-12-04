@@ -1,0 +1,10 @@
+ready dev01-A 34.03338670730591
+data/replay-dev01-A-fit-warm-mixed-0.json 1862.583932657723 86.90364593639966 0
+data/replay-dev01-A-correct-correct-mixed-0.json 1039.9078747411788 None 0
+data/replay-dev01-A-dev-main-mixed-0.json 10165.09162707446 65.19567044451833 0
+data/replay-dev01-A-dev-main-mixed-1.json 10479.817872982296 69.12246160209179 0
+data/replay-dev01-A-dev-main-mixed-2.json 10269.363900877313 71.64771631360054 0
+data/replay-dev01-A-dev-main-mixed-3.json 10349.863942376827 71.27783223986626 0
+data/replay-dev01-A-dev-main-mixed-4.json 10169.815674124298 62.87339818663895 0
+data/replay-dev01-A-dev-decode-mixed-0.json 1235.731013433749 73.93262884579596 0
+data/replay-dev01-A-dev-decode-mixed-1.json 1218.187960561657 69.01014377363023 0

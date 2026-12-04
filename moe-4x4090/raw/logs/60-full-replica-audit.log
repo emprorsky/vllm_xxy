@@ -1,0 +1,3 @@
+{'projections': 8192, 'unique': 2048, 'missing': 0, 'wrong': 0, 'first_bad': [], 'four_copies': 2048}
+{'ref': 'graph-A-dp0', 'candidate': 'full-weights-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'full-weights-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

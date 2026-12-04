@@ -1,0 +1,14 @@
+ready graph-hier-packet 37.272940158843994
+data/replay-graph-hier-packet-fit-warm-mixed-0.json 5293.348430608373 63.74358329921956 0
+data/replay-graph-hier-packet-dp0-correct-correct-mixed-0.json 2703.473802754564 None 0
+data/replay-graph-hier-packet-dp1-correct-correct-mixed-0.json 2419.5775086314534 None 0
+data/replay-graph-hier-packet-dev-main-mixed-0.json 18723.191877052624 69.12541179917753 0
+data/replay-graph-hier-packet-dev-main-mixed-1.json 19037.731550916174 63.04246932268143 0
+data/replay-graph-hier-packet-dev-main-mixed-2.json 18375.524467741478 76.14316930994391 0
+data/replay-graph-hier-packet-dev-main-mixed-3.json 20157.969871578633 64.59744591265917 0
+data/replay-graph-hier-packet-dev-main-mixed-4.json 21647.2828955218 53.012281470000744 0
+data/replay-graph-hier-packet-dev-main-mixed-5.json 17489.045523686218 78.87591100297868 0
+data/replay-graph-hier-packet-dev-main-mixed-6.json 18559.109079133512 61.43326535820961 0
+data/replay-graph-hier-packet-dev-decode-mixed-0.json 5340.089932293979 58.377966703847044 0
+data/replay-graph-hier-packet-dev-decode-mixed-1.json 5550.366676447838 54.181855311617255 0
+data/replay-graph-hier-packet-dev-decode-mixed-2.json 5549.995017948167 66.30935468710958 0

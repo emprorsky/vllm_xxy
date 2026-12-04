@@ -1,0 +1,3 @@
+set -eu -o pipefail
+sed -e 's/--fixed --tokens/--tokens/' -e 's/r6-/r6var-/g' jobs/11-author-diagnosis.running > author-diagnosis-variable.sh
+bash author-diagnosis-variable.sh

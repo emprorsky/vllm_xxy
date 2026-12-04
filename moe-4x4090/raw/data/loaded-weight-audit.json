@@ -1,0 +1,23 @@
+{
+  "weights-A": {
+    "expected": 2048,
+    "seen": 2048,
+    "missing": 0,
+    "mismatched": 0,
+    "first_bad": []
+  },
+  "weights-C": {
+    "expected": 2048,
+    "seen": 2048,
+    "missing": 0,
+    "mismatched": 0,
+    "first_bad": []
+  },
+  "weights-D": {
+    "expected": 2048,
+    "seen": 2048,
+    "missing": 0,
+    "mismatched": 0,
+    "first_bad": []
+  }
+}

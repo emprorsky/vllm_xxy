@@ -1,0 +1,3 @@
+Reusable: same-instance topology, mount, Python runtime, functional CUDA environment, source and SHA.
+Background only: LMCache and LoRA token checks and historical DiffKV kernel timings. No four-rank RouteEP baseline or native MoE throughput derived from stage one.
+Required: R1-R6, active native backend and EPLB rearrangement, held-out service comparison.

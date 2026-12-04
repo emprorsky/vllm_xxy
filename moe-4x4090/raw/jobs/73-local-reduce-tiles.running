@@ -1,0 +1,11 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" hot_replica_fit.py
+while [[ ! -s data/confirmed-H2.json ]];do sleep 3;done
+(
+ exec 9>gpu.lock
+ flock 9
+ timeout -k 6 220 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 reduce_tile_bench.py
+)
+"$p" reduce_tile_fit.py
+"$p" tile_abba.py

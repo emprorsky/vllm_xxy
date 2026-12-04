@@ -1,0 +1,200 @@
+{
+  "revision": "ad44e777bcd18fa416d9da3bd8f70d33ebb85d39",
+  "total_tensors": 3147,
+  "local_sha256": {
+    "base-00.safetensors": "eb918fd14fe77bb16b59c243dda2d2f6e6a2a044e17b1569dc3fa2617c33df20",
+    "base-01.safetensors": "20892ecc93845e9ce5089ebb31c18707e8e66f80e6f35e62bd95b91c37eaef28",
+    "base-02.safetensors": "50c84bb764b8e46423b4a9ac5b3468065be83080f733ba3e4840bd3a14d341d3",
+    "base-03.safetensors": "262b0336f6118e9a75c45b2ded72d2e1c51f4d6e650c0066ffaf60e626d77ae3"
+  },
+  "shards": [
+    {
+      "file": "base-00.safetensors",
+      "source": "model-00001-of-00016.safetensors",
+      "keys": 1063,
+      "original_reconstructed_sha256": "454e77b346a61bfb201d54df60e15158838cf930617ee135113556204f2802b5",
+      "independent_samples": [
+        {
+          "key": "model.layers.0.mlp.experts.34.gate_proj.weight",
+          "source_start": 1155164579,
+          "bytes": 65536,
+          "sha256": "364bce2ee931700bf843877f44d011aaa7a8b00cd9ac711f2ac8a231d5d3d555"
+        },
+        {
+          "key": "model.layers.0.mlp.experts.9.down_proj.weight",
+          "source_start": 1727637238,
+          "bytes": 65536,
+          "sha256": "5506b0106c1007b4a76814b39593039e8adcf761b47d3b62840ad14c6c9c06b6"
+        },
+        {
+          "key": "model.layers.0.mlp.experts.82.gate_proj.weight",
+          "source_start": 1655051550,
+          "bytes": 65536,
+          "sha256": "acd6e08b70a2ee4448db1e9f58eb4f2b8a4742b7c7de891a0581d6fe937218d0"
+        },
+        {
+          "key": "model.layers.2.mlp.experts.2.down_proj.weight",
+          "source_start": 3230719748,
+          "bytes": 65536,
+          "sha256": "a11c1101c0af0c96eeedbc4dccc9dcbc7a96abd87ad02e7b06bde16624a51103"
+        },
+        {
+          "key": "model.layers.2.mlp.experts.54.up_proj.weight",
+          "source_start": 3594648078,
+          "bytes": 65536,
+          "sha256": "e2c4a10d957aff455d4f0b6afede4d519727a1ce01797cfae5be4f997564dfdd"
+        },
+        {
+          "key": "model.layers.2.mlp.experts.43.down_proj.weight",
+          "source_start": 3475613154,
+          "bytes": 65536,
+          "sha256": "fdcc214d3780642b01e402a84aa4618f371210b5dcbdc8b80981bf8356b56ccd"
+        },
+        {
+          "key": "model.layers.2.mlp.experts.59.gate_proj.weight",
+          "source_start": 3638047305,
+          "bytes": 65536,
+          "sha256": "79931921bf4722a5a6067fc4279c8b8f1a29be54a154c2c91401d366cd29430d"
+        },
+        {
+          "key": "model.layers.2.mlp.experts.54.gate_proj.weight",
+          "source_start": 3590856713,
+          "bytes": 65536,
+          "sha256": "e43690e84d4fcdcaf86e39497e507a6702654155ecfc3b75c94cbcf0d2401501"
+        }
+      ]
+    },
+    {
+      "file": "base-01.safetensors",
+      "source": "model-00002-of-00016.safetensors",
+      "keys": 1262,
+      "original_reconstructed_sha256": "47f015d6e5bb1782a834d75c06113c5e8c77ddca1cb7daf89686a4ec0deda19e",
+      "independent_samples": [
+        {
+          "key": "model.layers.4.mlp.experts.68.gate_proj.weight",
+          "source_start": 2490435089,
+          "bytes": 65536,
+          "sha256": "55a1974f2c725145ae4f8f36f500069517998386207c4d4f855d90cf685cef4f"
+        },
+        {
+          "key": "model.layers.3.mlp.experts.118.gate_proj.weight",
+          "source_start": 574266074,
+          "bytes": 65536,
+          "sha256": "0927aeab63fe6d85057117968b27c8faeace7ccd237004d58ba3968f3d164f85"
+        },
+        {
+          "key": "model.layers.3.mlp.experts.116.gate_proj.weight",
+          "source_start": 556889832,
+          "bytes": 65536,
+          "sha256": "b3a01f865ccb3f66be958ae9cf3ec1d87374c87a64188b377c623b6ef32c63ce"
+        },
+        {
+          "key": "model.layers.5.mlp.experts.102.down_proj.weight",
+          "source_start": 2904328532,
+          "bytes": 65536,
+          "sha256": "cd22fb9cd5594d41e764f6bb13cf22a8d84273019b48d0b4cfe3e74b4cf9f81c"
+        },
+        {
+          "key": "model.layers.5.mlp.experts.56.up_proj.weight",
+          "source_start": 3517905211,
+          "bytes": 65536,
+          "sha256": "e2e1b7e9f8f56c5b932a2ec50c9538569f023804613852942ef05cfbeeb8a998"
+        },
+        {
+          "key": "model.layers.4.mlp.experts.15.up_proj.weight",
+          "source_start": 1947055158,
+          "bytes": 65536,
+          "sha256": "8e38972459c8701ab24a72dc80053ad07153d8184c77757c039b3791ba844975"
+        },
+        {
+          "key": "model.layers.4.mlp.experts.68.down_proj.weight",
+          "source_start": 2487637083,
+          "bytes": 65536,
+          "sha256": "cf140bc856fa37c806b69e3705987fd60cd09268cbd094a06c5471342133cf88"
+        },
+        {
+          "key": "model.layers.5.mlp.experts.65.down_proj.weight",
+          "source_start": 3603815021,
+          "bytes": 65536,
+          "sha256": "49186f3dcd26ea6ad233ebea7b0a400876f2bdd02ab5979e4bfd363a4cd0f327"
+        }
+      ]
+    },
+    {
+      "file": "base-02.safetensors",
+      "source": "model-00003-of-00016.safetensors",
+      "keys": 820,
+      "original_reconstructed_sha256": null,
+      "independent_samples": [
+        {
+          "key": "model.layers.6.mlp.experts.78.down_proj.weight",
+          "source_start": 1083408990,
+          "bytes": 65536,
+          "sha256": "ac74a6acad23fbc60bb4d086801115de6f647a62e7a5cf2cc3ec23ec8a64ca01"
+        },
+        {
+          "key": "model.layers.6.mlp.experts.28.gate_proj.weight",
+          "source_start": 566582915,
+          "bytes": 65536,
+          "sha256": "22cf41694db2318ed073284c54acf8958cabf2c6f795123959a9f047fdff8bc5"
+        },
+        {
+          "key": "model.layers.6.mlp.experts.91.gate_proj.weight",
+          "source_start": 1229191409,
+          "bytes": 65536,
+          "sha256": "9f1394d53d98607f8ec6751f0b3379d8c2d21255be69b47b2cecc5179325dcbb"
+        },
+        {
+          "key": "model.layers.7.mlp.experts.61.down_proj.weight",
+          "source_start": 2158917664,
+          "bytes": 65536,
+          "sha256": "611cd414e42b10b2881fe428c5d1acc418fe5bc205d4e5022bf261f7734bd155"
+        },
+        {
+          "key": "model.layers.6.mlp.experts.88.up_proj.weight",
+          "source_start": 1194037205,
+          "bytes": 65536,
+          "sha256": "a0b4c6f7ff14dd2dd802accdc86af7d981eb1f051626f6e423b4670cef328f6c"
+        },
+        {
+          "key": "model.layers.7.mlp.experts.82.gate_proj.weight",
+          "source_start": 2380660951,
+          "bytes": 65536,
+          "sha256": "0a5890fd4af758484d1db55fb4fe73020dfc45f69e0781ffdb6e42281c75f0a2"
+        },
+        {
+          "key": "model.layers.7.mlp.experts.28.down_proj.weight",
+          "source_start": 1810263534,
+          "bytes": 65536,
+          "sha256": "a9b9dac91f51ec934e67b96431cd9e811582de31cc14004030176f996bbdcf1d"
+        },
+        {
+          "key": "model.layers.6.mlp.experts.39.gate_proj.weight",
+          "source_start": 681896964,
+          "bytes": 65536,
+          "sha256": "229721081a8a473a71c8b4d7236b3350f1a98539e2596e14c84a628555eafc1c"
+        }
+      ]
+    },
+    {
+      "file": "base-03.safetensors",
+      "source": "model-00016-of-00016.safetensors",
+      "keys": 2,
+      "original_reconstructed_sha256": null,
+      "independent_samples": [
+        {
+          "key": "lm_head.weight",
+          "source_start": 580236270,
+          "bytes": 65536,
+          "sha256": "d7f8e73f314ecc2a6a1690eb05b1e62441772a7a82274c4bcb00a6fb0271c5ea"
+        },
+        {
+          "key": "model.norm.weight",
+          "source_start": 1087924488,
+          "bytes": 4096,
+          "sha256": "531f09a85ce8037aa89c0343aee8c833aea952c276190792d8c754906aff5d29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+export EP_GRAPHS=default VLLM_TUNED_CONFIG_FOLDER="$PWD/data/tiles-all"
+"$p" serve_batch.py graph-tiles-verified A tune-client.sh --timeout 440 >logs/trial-graph-tiles-verified.log 2>&1
+for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r graph-tiles-verified-dp$r;done

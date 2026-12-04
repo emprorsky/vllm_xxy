@@ -1,0 +1,14 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-rs-policy.py
+"$p" register-rsp.py
+(
+ exec 9>gpu.lock
+ while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 4;done
+ EP_OBS_PATH="$PWD/rsp-overlay" timeout -k 6 360 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 rs_screen.py
+)
+"$p" select_rs.py
+export EP_OBS_PATH="$PWD/rsp-overlay" EP_RS_TABLE="$PWD/data/rs-policy.json" EP_GRAPHS=default
+tag=graph-calibrated-rs
+"$p" serve_batch.py "$tag" A tune-client.sh --timeout 440 >"logs/trial-$tag.log" 2>&1
+for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r "$tag-dp$r";done

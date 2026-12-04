@@ -1,0 +1,7 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" setup_full_audit.py
+export EP_GRAPHS=default EP_TREE_FILE="$PWD/data/nccl-trees.json" EP_FULL_MODE=treecfg EP_REPLICA_LAYERS=0,1,2,3,4,5,6,7 EP_OBS_PATH="$PWD/full-audit"
+"$p" serve_batch.py full-weights A pinned-client.sh --timeout 430 >logs/trial-full-weights.log 2>&1
+"$p" score_full_audit.py full-weights
+for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r full-weights-dp$r;done

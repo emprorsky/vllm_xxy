@@ -1,0 +1,9 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-sparse.py
+(
+ exec 9>gpu.lock
+ while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 4;done
+ EP_OBS_PATH="$PWD/sparse-act" timeout -k 5 180 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 swiglu_bench.py
+)
+for n in 0 32 128;do "$p" launch-graph-tag.py graph-sparse-$n || continue;done

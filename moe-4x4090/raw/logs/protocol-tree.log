@@ -1,0 +1,117 @@
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 26, in <module>
+[rank3]:     for _ in range(3):call()
+[rank3]:                       ^^^^^^
+[rank3]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 22, in call
+[rank3]:     nc.group_end()
+[rank3]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl.py", line 645, in group_end
+[rank3]:     self.nccl.ncclGroupEnd()
+[rank3]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 646, in ncclGroupEnd
+[rank3]:     self.NCCL_CHECK(self._funcs["ncclGroupEnd"]())
+[rank3]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 464, in NCCL_CHECK
+[rank3]:     raise RuntimeError(f"NCCL error: {error_str}")
+[rank3]: RuntimeError: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details)
+[rank3]: Last error:
+[rank3]: No algorithm/protocol available for function AllGather with datatype ncclInt8. NCCL_ALGO was set to Tree.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 26, in <module>
+[rank2]:     for _ in range(3):call()
+[rank2]:                       ^^^^^^
+[rank2]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 22, in call
+[rank2]:     nc.group_end()
+[rank2]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl.py", line 645, in group_end
+[rank2]:     self.nccl.ncclGroupEnd()
+[rank2]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 646, in ncclGroupEnd
+[rank2]:     self.NCCL_CHECK(self._funcs["ncclGroupEnd"]())
+[rank2]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 464, in NCCL_CHECK
+[rank2]:     raise RuntimeError(f"NCCL error: {error_str}")
+[rank2]: RuntimeError: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details)
+[rank2]: Last error:
+[rank2]: No algorithm/protocol available for function AllGather with datatype ncclInt8. NCCL_ALGO was set to Tree.
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 26, in <module>
+[rank1]:     for _ in range(3):call()
+[rank1]:                       ^^^^^^
+[rank1]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 22, in call
+[rank1]:     nc.group_end()
+[rank1]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl.py", line 645, in group_end
+[rank1]:     self.nccl.ncclGroupEnd()
+[rank1]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 646, in ncclGroupEnd
+[rank1]:     self.NCCL_CHECK(self._funcs["ncclGroupEnd"]())
+[rank1]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 464, in NCCL_CHECK
+[rank1]:     raise RuntimeError(f"NCCL error: {error_str}")
+[rank1]: RuntimeError: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details)
+[rank1]: Last error:
+[rank1]: No algorithm/protocol available for function AllGather with datatype ncclInt8. NCCL_ALGO was set to Tree.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 26, in <module>
+[rank0]:     for _ in range(3):call()
+[rank0]:                       ^^^^^^
+[rank0]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/ar-proto-calibrate.py", line 22, in call
+[rank0]:     nc.group_end()
+[rank0]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl.py", line 645, in group_end
+[rank0]:     self.nccl.ncclGroupEnd()
+[rank0]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 646, in ncclGroupEnd
+[rank0]:     self.NCCL_CHECK(self._funcs["ncclGroupEnd"]())
+[rank0]:   File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/distributed/device_communicators/pynccl_wrapper.py", line 464, in NCCL_CHECK
+[rank0]:     raise RuntimeError(f"NCCL error: {error_str}")
+[rank0]: RuntimeError: NCCL error: invalid usage (run with NCCL_DEBUG=WARN for details)
+[rank0]: Last error:
+[rank0]: No algorithm/protocol available for function AllGather with datatype ncclInt8. NCCL_ALGO was set to Tree.
+W1204 06:52:36.595000 86478 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 86484 closing signal SIGTERM
+W1204 06:52:36.597000 86478 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 86485 closing signal SIGTERM
+W1204 06:52:36.597000 86478 torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 86487 closing signal SIGTERM
+E1204 06:52:36.825000 86478 torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 2 (pid: 86486) of binary: /root/miniconda3/envs/vllm-dev/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/run.py", line 1142, in <module>
+    main()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 380, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/run.py", line 1138, in main
+    run(args)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/run.py", line 1129, in run
+    elastic_launch(
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/launcher/api.py", line 197, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torch/distributed/launcher/api.py", line 386, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+ar-proto-calibrate.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-04_06:52:36
+  host      : localhost
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 86484) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-12-04_06:52:36
+  host      : localhost
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 86485) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-12-04_06:52:36
+  host      : localhost
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 86487) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-04_06:52:36
+  host      : localhost
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 86486) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

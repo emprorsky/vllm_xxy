@@ -1,0 +1,11 @@
+ready dev01-B 40.27675008773804
+data/replay-dev01-B-fit-warm-mixed-0.json 1956.509571565627 259.4701555091877 0
+data/replay-dev01-B-correct-correct-mixed-0.json 826.2004980297089 None 0
+data/replay-dev01-B-dev-main-mixed-0.json 6335.568564556496 103.83307412266731 0
+data/replay-dev01-B-dev-main-mixed-1.json 9520.00740937879 64.62857578881085 0
+data/replay-dev01-B-dev-main-mixed-2.json 8030.911807804633 76.50832873769104 0
+data/replay-dev01-B-dev-main-mixed-3.json 8524.53000241337 73.21605049073696 0
+data/replay-dev01-B-dev-main-mixed-4.json 8015.359507319698 103.6496224347502 0
+data/replay-dev01-B-dev-decode-mixed-0.json 997.6744877988801 69.51356153003871 0
+data/replay-dev01-B-dev-decode-mixed-1.json 1014.128156358226 64.71831905655563 0
+{'ref': 'dev01-A', 'candidate': 'dev01-B', 'exact_requests': 9, 'requests': 16, 'equal_positions': 94, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.5124925374984741}

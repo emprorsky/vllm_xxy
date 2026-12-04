@@ -1,0 +1,5 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+sed -i "s/\['winner'\]/['candidate']/" flow_sweep.py
+"$p" build-roi.py
+"$p" roi_trials.py

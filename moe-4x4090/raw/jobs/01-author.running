@@ -1,0 +1,19 @@
+set -eu -o pipefail
+root=$PWD
+for i in $(seq 1 90);do gzip -t author-routeep.tgz 2>/dev/null && break;sleep 2;done
+tar -xzf author-routeep.tgz
+printf '%s\n' ce31a5770131e932eadd23da48381e4c522f5692 >author.sha
+sha256sum author-routeep.tgz >author-tar.sha256
+nvidia-smi topo -m >topology.txt
+nvidia-smi --query-gpu=name,uuid,driver_version,memory.total --format=csv >gpus.csv
+env1=/root/miniconda3/envs/vllm-dev
+export PATH=$env1/bin:$PATH OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1
+export PYTHONPATH="$root/routeep"
+py=$env1/bin/python
+cd routeep
+run(){ local tag=$1;shift;set +e;timeout -k 8 240 "$py" -m torch.distributed.run --standalone --nproc-per-node=4 "$@" >"$root/logs/$tag.log" 2>&1; rc=$?;set -e;echo "$rc" >"$root/logs/$tag.rc";return $rc; }
+run R1 checks/nccl_dedup.py --output "$root/data/r1" || { tail -15 "$root/logs/R1.log";exit 1; }
+for s in 0 4;do for m in variable fixed;do opts=(); [[ $m == fixed ]] && opts+=(--fixed); run "R23-$s-$m" benchmarks/dedup_layer_bench.py --transport nccl --tokens 4 32 128 --skew "$s" "${opts[@]}" --layers 4 --warmup 5 --repeats 15 --output "$root/data/r23-$s-$m.json" || true;done;done
+run R4 checks/graph_capture_probe.py || true
+run R5 benchmarks/dedup_layer_bench.py --transport nccl --tokens 32 --layers 4 --warmup 5 --repeats 10 --stages --output "$root/data/r5.json" || true
+

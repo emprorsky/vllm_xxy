@@ -1,0 +1,4 @@
+{"sp": true, "world": 4, "rank": 2, "sizes": [1024, 1024, 1024, 1024], "shape": [1024, 2048], "dtype": "torch.bfloat16", "weight_dtype": "torch.float32", "ids_dtype": "torch.int32", "extra": false}
+{"sp": true, "world": 4, "rank": 2, "sizes": [4, 4, 4, 4], "shape": [4, 2048], "dtype": "torch.bfloat16", "weight_dtype": "torch.float32", "ids_dtype": "torch.int32", "extra": false}
+{"sp": true, "world": 4, "rank": 2, "sizes": [1, 1, 2, 2], "shape": [2, 2048], "dtype": "torch.bfloat16", "weight_dtype": "torch.float32", "ids_dtype": "torch.int32", "extra": false}
+{"sp": true, "world": 4, "rank": 2, "sizes": [1, 1, 1, 1], "shape": [1, 2048], "dtype": "torch.bfloat16", "weight_dtype": "torch.float32", "ids_dtype": "torch.int32", "extra": false}

@@ -1,0 +1,119 @@
+{
+  "cases": 160,
+  "wrong": 0,
+  "elements": 32808960,
+  "per_shape": [
+    {
+      "shape": [
+        1,
+        256
+      ],
+      "skew": 0,
+      "old_ms": 1.4127787351608276,
+      "new_ms": 1.18340265750885,
+      "throughput_ratio": 1.1938275837024324,
+      "latency_change": -0.16235810459439415,
+      "paired_wins": 5,
+      "blocks": 5,
+      "payload_row_reduction": 0.498046875
+    },
+    {
+      "shape": [
+        1,
+        256
+      ],
+      "skew": 4,
+      "old_ms": 1.136639952659607,
+      "new_ms": 1.010975956916809,
+      "throughput_ratio": 1.1242996877255493,
+      "latency_change": -0.11055743329165801,
+      "paired_wins": 5,
+      "blocks": 5,
+      "payload_row_reduction": 0.498046875
+    },
+    {
+      "shape": [
+        64,
+        192
+      ],
+      "skew": 0,
+      "old_ms": 1.218559980392456,
+      "new_ms": 1.0867840051651,
+      "throughput_ratio": 1.1212531419316731,
+      "latency_change": -0.10814073771314525,
+      "paired_wins": 5,
+      "blocks": 5,
+      "payload_row_reduction": 0.33333333333333337
+    },
+    {
+      "shape": [
+        64,
+        192
+      ],
+      "skew": 4,
+      "old_ms": 1.0274133682250977,
+      "new_ms": 0.9584639668464661,
+      "throughput_ratio": 1.071937395419766,
+      "latency_change": -0.06710969850211779,
+      "paired_wins": 5,
+      "blocks": 5,
+      "payload_row_reduction": 0.33333333333333337
+    },
+    {
+      "shape": [
+        128,
+        128
+      ],
+      "skew": 0,
+      "old_ms": 1.010698676109314,
+      "new_ms": 1.0117119550704956,
+      "throughput_ratio": 0.9989984511341362,
+      "latency_change": 0.0010025529716555237,
+      "paired_wins": 3,
+      "blocks": 5,
+      "payload_row_reduction": 0.0
+    },
+    {
+      "shape": [
+        128,
+        128
+      ],
+      "skew": 4,
+      "old_ms": 0.93422931432724,
+      "new_ms": 0.9328640103340149,
+      "throughput_ratio": 1.0014635616532535,
+      "latency_change": -0.0014614227709267569,
+      "paired_wins": 3,
+      "blocks": 5,
+      "payload_row_reduction": 0.0
+    },
+    {
+      "shape": [
+        0,
+        32
+      ],
+      "skew": 0,
+      "old_ms": 0.9386666417121887,
+      "new_ms": 0.9492480158805847,
+      "throughput_ratio": 0.9888528877686618,
+      "latency_change": 0.011272771075677035,
+      "paired_wins": 3,
+      "blocks": 5,
+      "payload_row_reduction": 0.484375
+    },
+    {
+      "shape": [
+        0,
+        32
+      ],
+      "skew": 4,
+      "old_ms": 0.8863893151283264,
+      "new_ms": 0.8915627002716064,
+      "throughput_ratio": 0.9941973961655147,
+      "latency_change": 0.005836470560941942,
+      "paired_wins": 1,
+      "blocks": 5,
+      "payload_row_reduction": 0.484375
+    }
+  ]
+}

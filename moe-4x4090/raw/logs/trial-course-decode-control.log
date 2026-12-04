@@ -1,0 +1,12 @@
+ready course-decode-control 42.276124000549316
+data/replay-course-decode-control-fit-warm-mixed-0.json 5546.18959710769 57.81298014335326 0
+data/replay-course-decode-control-dp0-correct-correct-mixed-0.json 2277.769702602584 None 0
+data/replay-course-decode-control-dp1-correct-correct-mixed-0.json 2146.1528961959098 None 0
+data/replay-course-decode-control-dev-main-mixed-0.json 17249.827390252918 75.16726846806705 0
+data/replay-course-decode-control-dev-main-mixed-1.json 15567.6868693659 102.70196814090012 0
+data/replay-course-decode-control-dev-main-mixed-2.json 17276.024599518558 73.17983382381499 0
+data/replay-course-decode-control-dev-main-mixed-3.json 18758.733625617322 56.86368113383651 0
+data/replay-course-decode-control-dev-main-mixed-4.json 18258.844657821435 53.4031521063298 0
+data/replay-course-decode-control-dev-decode-mixed-0.json 4312.617665478359 44.675985630601645 0
+data/replay-course-decode-control-dev-decode-mixed-1.json 4293.7808373209955 46.941602416336536 0
+data/replay-course-decode-control-dev-decode-mixed-2.json 4286.878217544927 47.65599248930812 0

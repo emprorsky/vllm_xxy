@@ -1,0 +1,51 @@
+--- model_executor/layers/fused_moe/experts/triton_moe.py
++++ model_executor/layers/fused_moe/experts/triton_moe.py
+@@ -436,21 +436,33 @@
+ 
+         # Include fused shared-expert rows while preserving EP remapping.
+         num_align_experts = w1.shape[0] if expert_map is None else global_num_experts
+-        sorted_token_ids, expert_ids, num_tokens_post_padded = (
+-            _prepare_expert_assignment(
+-                topk_ids,
+-                config,
+-                num_tokens,
+-                top_k_num,
+-                num_align_experts,
+-                expert_map,
+-                use_int8_w8a16=self.quant_config.use_int8_w8a16,
+-                use_int4_w4a16=self.quant_config.use_int4_w4a16,
+-                block_shape=self.block_shape,
+-                ignore_invalid_experts=skip_invalid,
+-                weights_host_resident=_weights_host_resident(w1, w2),
+-            )
+-        )
++        import os
++        if (skip_invalid and 0 < num_tokens <= int(os.environ['EP_ALIGN_MAX'])
++            and hidden_states.dtype == torch.bfloat16 and self.quant_dtype is None
++            and num_align_experts == 128 and w1.shape[0] == 32 and top_k_num == 8
++            and topk_ids.is_contiguous()):
++            from vllm.model_executor.layers.fused_moe.experts import local_align
++            if not getattr(self,'_align_seen',False):
++                self._align_seen=True
++                from vllm.logger import init_logger
++                init_logger(__name__).info("EP4 local assignment hit M=%s BM=%s",num_tokens,config['BLOCK_SIZE_M'])
++            sorted_token_ids, expert_ids, num_tokens_post_padded = local_align.assign(topk_ids,expert_map,config['BLOCK_SIZE_M'])
++        else:
++            sorted_token_ids, expert_ids, num_tokens_post_padded = (
++                _prepare_expert_assignment(
++                    topk_ids,
++                    config,
++                    num_tokens,
++                    top_k_num,
++                    num_align_experts,
++                    expert_map,
++                    use_int8_w8a16=self.quant_config.use_int8_w8a16,
++                    use_int4_w4a16=self.quant_config.use_int4_w4a16,
++                    block_shape=self.block_shape,
++                    ignore_invalid_experts=skip_invalid,
++                    weights_host_resident=_weights_host_resident(w1, w2),
++                )
++            )
+ 
+         from vllm.model_executor.layers.fused_moe import get_config
+ 

@@ -1,0 +1,5 @@
+0.009360881562432644 [('channels4', 0.007860669971618828), ('channels2', 0.00406261494100868), ('ring', 0.001626559293923746), ('simple', -0.07062697715731603), ('ll', -0.08880477823953054)]
+{'ref': 'graph-A-dp0', 'candidate': 'graph-nccl-channels4-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-nccl-channels4-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp0', 'candidate': 'graph-nccl-channels2-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-nccl-channels2-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

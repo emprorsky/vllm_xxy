@@ -1,0 +1,14 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-ep4-return.py;"$p" make_sp_numerics.py
+(
+ exec 9>gpu.lock;flock 9
+ timeout -k 5 180 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 sp_layer_numerics.py >logs/sp-layer-numerics.log 2>&1
+ EP_OBS_PATH="$PWD/ep4-rs" timeout -k 5 110 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 rs4_check.py >logs/rs4-bits.log 2>&1
+)
+export EP_GRAPHS=default
+for spec in rs-32 rs-256 rs-8192 duplex-256 duplex-8192;do
+ family=${spec%-*};export EP_OBS_PATH="$PWD/ep4-$family" EP_RS_LIMIT=${spec##*-} EP_PACKET_LIMIT=${spec##*-} EP_PACKET_MODE=pad;tag=graph-ep4-$spec
+ "$p" serve_batch.py "$tag" A tune-client.sh --timeout 440 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

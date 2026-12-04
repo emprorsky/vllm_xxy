@@ -1,0 +1,14 @@
+ready xval-H2-0-A 37.30007600784302
+data/replay-xval-H2-0-A-fit-warm-mixed-0.json 5434.735703526756 58.78360127098858 0
+data/replay-xval-H2-0-A-dev-main-code-0.json 22314.336221108417 61.44802221097052 0
+data/replay-xval-H2-0-A-dev-main-code-1.json 20573.065836637736 63.737637642771006 0
+data/replay-xval-H2-0-A-dev-main-code-2.json 22254.78421684691 58.39666132815182 0
+data/replay-xval-H2-0-A-dev-main-math-0.json 9012.121735886623 74.39337237738073 0
+data/replay-xval-H2-0-A-dev-main-math-1.json 11727.776537760165 56.65987832471728 0
+data/replay-xval-H2-0-A-dev-main-math-2.json 11605.690062438933 61.22004864737391 0
+data/replay-xval-H2-0-A-dev-main-shuffled-0.json 15684.602414232955 92.60360454209149 0
+data/replay-xval-H2-0-A-dev-main-shuffled-1.json 20133.217759466606 59.7556987311691 0
+data/replay-xval-H2-0-A-dev-main-shuffled-2.json 17692.173411392534 70.53738720715046 0
+data/replay-xval-H2-0-A-dev-decode-mixed-0.json 5118.434761171921 72.39487362094222 0
+data/replay-xval-H2-0-A-dev-decode-mixed-1.json 4610.522805245098 67.14966064319015 0
+data/replay-xval-H2-0-A-dev-decode-mixed-2.json 4577.302900211362 90.11495201848447 0

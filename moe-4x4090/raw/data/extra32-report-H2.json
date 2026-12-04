@@ -1,0 +1,96 @@
+[
+  {
+    "rank": 0,
+    "batch": 1,
+    "stable": 32,
+    "total": 32,
+    "exact_stable": 32,
+    "equal_tokens": 512,
+    "compared_tokens": 512,
+    "failures": []
+  },
+  {
+    "rank": 0,
+    "batch": 4,
+    "stable": 18,
+    "total": 32,
+    "exact_stable": 8,
+    "equal_tokens": 186,
+    "compared_tokens": 288,
+    "failures": [
+      {
+        "id": "HumanEval/104",
+        "first_mismatch": 1
+      },
+      {
+        "id": "HumanEval/124",
+        "first_mismatch": 0
+      },
+      {
+        "id": "HumanEval/45",
+        "first_mismatch": 0
+      },
+      {
+        "id": "HumanEval/54",
+        "first_mismatch": 5
+      },
+      {
+        "id": "HumanEval/135",
+        "first_mismatch": 11
+      },
+      {
+        "id": "math/819",
+        "first_mismatch": 7
+      },
+      {
+        "id": "math/205",
+        "first_mismatch": 1
+      },
+      {
+        "id": "math/1286",
+        "first_mismatch": 6
+      },
+      {
+        "id": "math/1204",
+        "first_mismatch": 3
+      },
+      {
+        "id": "math/223",
+        "first_mismatch": 14
+      }
+    ]
+  },
+  {
+    "rank": 1,
+    "batch": 1,
+    "stable": 32,
+    "total": 32,
+    "exact_stable": 32,
+    "equal_tokens": 512,
+    "compared_tokens": 512,
+    "failures": []
+  },
+  {
+    "rank": 1,
+    "batch": 4,
+    "stable": 16,
+    "total": 32,
+    "exact_stable": 13,
+    "equal_tokens": 227,
+    "compared_tokens": 256,
+    "failures": [
+      {
+        "id": "math/1055",
+        "first_mismatch": 5
+      },
+      {
+        "id": "math/1272",
+        "first_mismatch": 8
+      },
+      {
+        "id": "math/990",
+        "first_mismatch": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+while (( $(date +%s) < EP_STOP_EPOCH - 35 ));do "$p" abcd_diagnostics.py; "$p" extended_report.py; sleep 40;done
+"$p" abcd_diagnostics.py; "$p" extended_report.py

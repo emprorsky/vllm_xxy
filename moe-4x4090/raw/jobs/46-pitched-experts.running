@@ -1,0 +1,9 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-stride.py
+(
+ exec 9>gpu.lock
+ while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 3;done
+ EP_OBS_PATH="$PWD/stride-overlay" timeout -k 6 140 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 test_stride.py
+)
+for n in 8192 256 32;do "$p" launch-graph-tag.py graph-stride-$n || continue;done

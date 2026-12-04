@@ -1,0 +1,16 @@
+rank0 N=1: replay bit-exact
+rank1 N=1: replay bit-exact
+rank2 N=1: replay bit-exact
+rank3 N=1: replay bit-exact
+rank0 N=4: replay bit-exactrank1 N=4: replay bit-exactrank3 N=4: replay bit-exactrank2 N=4: replay bit-exact
+
+
+
+rank0 N=32: replay bit-exact
+rank3 N=32: replay bit-exactrank2 N=32: replay bit-exactrank1 N=32: replay bit-exact
+
+
+rank0 PASSrank2 PASS
+rank3 PASSrank1 PASS
+
+

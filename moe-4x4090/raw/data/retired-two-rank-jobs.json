@@ -1,0 +1,33 @@
+{
+  "time": 1796335391.5974886,
+  "jobs": [
+    "23-pad",
+    "26-graph-comm",
+    "28-layer-replicas",
+    "29-return-path",
+    "31-fold"
+  ],
+  "stopped": [
+    [
+      "28-layer-replicas",
+      33259
+    ],
+    [
+      "29-return-path",
+      34738
+    ],
+    [
+      "31-fold",
+      38345
+    ],
+    [
+      "23-pad",
+      28234
+    ],
+    [
+      "26-graph-comm",
+      31538
+    ]
+  ],
+  "reason": "Default Qwen uses sequence parallel EP4; pair-only dispatch assumption is unsupported. Preserve all old results."
+}

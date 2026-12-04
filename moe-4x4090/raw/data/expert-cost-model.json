@@ -1,0 +1,164 @@
+{
+  "quality": {
+    "128": {
+      "fit": 144,
+      "dev": 80,
+      "coeff": [
+        54.90482674721322,
+        0.0,
+        9.786703755218612,
+        0.0,
+        0.2794861439483692,
+        0.0,
+        0.0
+      ],
+      "median_dev_us": 312.3199939727783,
+      "mae": 9.210048838992682,
+      "r2": 0.9628403346447668,
+      "count_only_mae": 41.15631004450957
+    },
+    "256": {
+      "fit": 144,
+      "dev": 80,
+      "coeff": [
+        81.03333253666172,
+        0.0,
+        9.54642188139659,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "median_dev_us": 355.0719916820526,
+      "mae": 4.2027103167901245,
+      "r2": 0.9690979232280442,
+      "count_only_mae": 27.37023873998474
+    }
+  },
+  "features": [
+    "intercept",
+    "branch_count",
+    "active_experts",
+    "ceil_8",
+    "ceil_16",
+    "ceil_32",
+    "ceil_64"
+  ],
+  "fit_windows": 44,
+  "dev_windows": 36,
+  "scores": [
+    {
+      "layout": "CostCount",
+      "layer": 0,
+      "dev_count": 379.02777777777777,
+      "estimated_us_varying_part": 301.3248805397739,
+      "swaps": 17
+    },
+    {
+      "layout": "CostTime",
+      "layer": 0,
+      "dev_count": 386.47222222222223,
+      "estimated_us_varying_part": 300.208593010429,
+      "swaps": 23
+    },
+    {
+      "layout": "CostCount",
+      "layer": 1,
+      "dev_count": 385.02777777777777,
+      "estimated_us_varying_part": 296.8043070962354,
+      "swaps": 23
+    },
+    {
+      "layout": "CostTime",
+      "layer": 1,
+      "dev_count": 391.5833333333333,
+      "estimated_us_varying_part": 295.0023927157304,
+      "swaps": 32
+    },
+    {
+      "layout": "CostCount",
+      "layer": 2,
+      "dev_count": 382.1666666666667,
+      "estimated_us_varying_part": 270.1600194348589,
+      "swaps": 21
+    },
+    {
+      "layout": "CostTime",
+      "layer": 2,
+      "dev_count": 422.1666666666667,
+      "estimated_us_varying_part": 266.7448332362958,
+      "swaps": 32
+    },
+    {
+      "layout": "CostCount",
+      "layer": 3,
+      "dev_count": 394.5,
+      "estimated_us_varying_part": 277.1338028622232,
+      "swaps": 24
+    },
+    {
+      "layout": "CostTime",
+      "layer": 3,
+      "dev_count": 430.02777777777777,
+      "estimated_us_varying_part": 273.15584617535995,
+      "swaps": 32
+    },
+    {
+      "layout": "CostCount",
+      "layer": 4,
+      "dev_count": 394.0,
+      "estimated_us_varying_part": 255.58130049909994,
+      "swaps": 20
+    },
+    {
+      "layout": "CostTime",
+      "layer": 4,
+      "dev_count": 453.3888888888889,
+      "estimated_us_varying_part": 254.18771505014814,
+      "swaps": 32
+    },
+    {
+      "layout": "CostCount",
+      "layer": 5,
+      "dev_count": 399.1388888888889,
+      "estimated_us_varying_part": 262.9067600728807,
+      "swaps": 21
+    },
+    {
+      "layout": "CostTime",
+      "layer": 5,
+      "dev_count": 422.1111111111111,
+      "estimated_us_varying_part": 255.51361718745432,
+      "swaps": 32
+    },
+    {
+      "layout": "CostCount",
+      "layer": 6,
+      "dev_count": 426.1666666666667,
+      "estimated_us_varying_part": 217.30101578278766,
+      "swaps": 27
+    },
+    {
+      "layout": "CostTime",
+      "layer": 6,
+      "dev_count": 434.05555555555554,
+      "estimated_us_varying_part": 216.06719689529518,
+      "swaps": 22
+    },
+    {
+      "layout": "CostCount",
+      "layer": 7,
+      "dev_count": 416.8888888888889,
+      "estimated_us_varying_part": 215.3659127939984,
+      "swaps": 32
+    },
+    {
+      "layout": "CostTime",
+      "layer": 7,
+      "dev_count": 412.8611111111111,
+      "estimated_us_varying_part": 208.92820186895403,
+      "swaps": 26
+    }
+  ],
+  "layout_equal": false
+}

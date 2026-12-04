@@ -1,0 +1,14 @@
+ready graph-fusion-rt16-64-512 36.234941244125366
+data/replay-graph-fusion-rt16-64-512-fit-warm-mixed-0.json 3740.2582545587866 348.58078458346426 0
+data/replay-graph-fusion-rt16-64-512-dp0-correct-correct-mixed-0.json 2485.5141682794133 None 0
+data/replay-graph-fusion-rt16-64-512-dp1-correct-correct-mixed-0.json 2402.6679119282285 None 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-0.json 19559.96910328067 69.17666420340538 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-1.json 20125.545353891866 71.83789438568056 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-2.json 21277.7783389564 57.13564925827086 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-3.json 20335.62937612459 60.17107940278947 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-4.json 21067.283262708683 54.23998739570379 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-5.json 20898.23186882517 51.536051044240594 0
+data/replay-graph-fusion-rt16-64-512-dev-main-mixed-6.json 19858.77027362018 61.00581162609159 0
+data/replay-graph-fusion-rt16-64-512-dev-decode-mixed-0.json 5540.801105939246 51.9233260769397 0
+data/replay-graph-fusion-rt16-64-512-dev-decode-mixed-1.json 5443.802397707152 64.72933464683592 0
+data/replay-graph-fusion-rt16-64-512-dev-decode-mixed-2.json 5536.01846153708 55.176834808662534 0

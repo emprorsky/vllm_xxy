@@ -1,0 +1,14 @@
+ready eplb-roi-1.12 41.28316617012024
+data/replay-eplb-roi-1.12-fit-warm-mixed-0.json 3472.1332445814714 86.35241924785076 0
+data/replay-eplb-roi-1.12-dp0-correct-correct-mixed-0.json 2398.5565379160657 None 0
+data/replay-eplb-roi-1.12-dp1-correct-correct-mixed-0.json 1754.1934979702537 None 0
+data/replay-eplb-roi-1.12-dev-main-mixed-0.json 14355.818612873034 133.37335637770593 0
+data/replay-eplb-roi-1.12-dev-main-mixed-1.json 19478.390070880574 63.97349522449076 0
+data/replay-eplb-roi-1.12-dev-main-mixed-2.json 18625.251698462846 68.66586138494313 0
+data/replay-eplb-roi-1.12-dev-main-mixed-3.json 18042.10289358795 69.10173702053726 0
+data/replay-eplb-roi-1.12-dev-main-mixed-4.json 21576.138112076744 54.06743250787258 0
+data/replay-eplb-roi-1.12-dev-main-mixed-5.json 20453.270816409018 55.50044202245772 0
+data/replay-eplb-roi-1.12-dev-main-mixed-6.json 20034.810436518317 56.130497297272086 0
+data/replay-eplb-roi-1.12-dev-decode-mixed-0.json 3816.6090462089155 95.43674141168594 0
+data/replay-eplb-roi-1.12-dev-decode-mixed-1.json 4321.2767170323505 80.29266544617712 0
+data/replay-eplb-roi-1.12-dev-decode-mixed-2.json 4229.774416873855 70.12136755511165 0

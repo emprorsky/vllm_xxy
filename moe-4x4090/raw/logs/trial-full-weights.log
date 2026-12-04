@@ -1,0 +1,4 @@
+ready full-weights 47.294150829315186
+data/replay-full-weights-fit-warm-mixed-0.json 895.0859474822319 1114.3797778058788 0
+data/replay-full-weights-dp0-correct-correct-mixed-0.json 2500.362886176731 None 0
+data/replay-full-weights-dp1-correct-correct-mixed-0.json 1328.6974418363773 None 0

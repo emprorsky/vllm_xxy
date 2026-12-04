@@ -1,0 +1,14 @@
+ready graph-fusion-32-16-512 36.29155874252319
+data/replay-graph-fusion-32-16-512-fit-warm-mixed-0.json 483.6916061840621 1057.0959813427164 0
+data/replay-graph-fusion-32-16-512-dp0-correct-correct-mixed-0.json 535.0784130034028 None 0
+data/replay-graph-fusion-32-16-512-dp1-correct-correct-mixed-0.json 2492.1558553698883 None 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-0.json 2328.2328174589716 827.0342730917037 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-1.json 3698.876796446491 828.4001414198428 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-2.json 5039.961456874853 426.5200716909021 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-3.json 8470.499609686149 398.01930617541075 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-4.json 21657.295210079967 59.10048931837082 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-5.json 8006.856165309276 439.51319232583046 0
+data/replay-graph-fusion-32-16-512-dev-main-mixed-6.json 21787.754729047036 53.68466842919588 0
+data/replay-graph-fusion-32-16-512-dev-decode-mixed-0.json 1521.5799975697016 1178.1771315261722 0
+data/replay-graph-fusion-32-16-512-dev-decode-mixed-1.json 1836.0818977867564 1021.936931740492 0
+data/replay-graph-fusion-32-16-512-dev-decode-mixed-2.json 2567.3736785845576 777.5314009282738 0

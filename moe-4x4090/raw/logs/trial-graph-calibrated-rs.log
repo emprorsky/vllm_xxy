@@ -1,0 +1,14 @@
+ready graph-calibrated-rs 36.234620809555054
+data/replay-graph-calibrated-rs-fit-warm-mixed-0.json 5298.360355809319 94.4150517228989 0
+data/replay-graph-calibrated-rs-dp0-correct-correct-mixed-0.json 2482.509086762147 None 0
+data/replay-graph-calibrated-rs-dp1-correct-correct-mixed-0.json 3198.734594218935 None 0
+data/replay-graph-calibrated-rs-dev-main-mixed-0.json 18621.503291812554 76.10872103832662 0
+data/replay-graph-calibrated-rs-dev-main-mixed-1.json 20524.291378201255 58.269789814949036 0
+data/replay-graph-calibrated-rs-dev-main-mixed-2.json 16933.198612964523 99.60042592138052 0
+data/replay-graph-calibrated-rs-dev-main-mixed-3.json 20077.76828146002 63.87030966579914 0
+data/replay-graph-calibrated-rs-dev-main-mixed-4.json 19413.729488832196 65.66782807931304 0
+data/replay-graph-calibrated-rs-dev-main-mixed-5.json 19361.787460935062 64.60148394107819 0
+data/replay-graph-calibrated-rs-dev-main-mixed-6.json 20940.092831790033 63.11894836835563 0
+data/replay-graph-calibrated-rs-dev-decode-mixed-0.json 5273.725650392989 55.67792421206832 0
+data/replay-graph-calibrated-rs-dev-decode-mixed-1.json 4717.357833277632 66.98091346770525 0
+data/replay-graph-calibrated-rs-dev-decode-mixed-2.json 4454.071925647035 116.13090168684721 0

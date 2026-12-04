@@ -1,0 +1,16 @@
+ready pad-32 34.25297784805298
+data/replay-pad-32-fit-warm-mixed-0.json 2634.4177848647323 73.65430803038171 0
+data/replay-pad-32-dp0-correct-correct-mixed-0.json 974.1047708555566 None 0
+data/replay-pad-32-dp1-correct-correct-mixed-0.json 960.256059328041 None 0
+data/replay-pad-32-dev-main-mixed-0.json 9338.864269243579 72.23535566590726 0
+data/replay-pad-32-dev-main-mixed-1.json 10257.05471492389 71.69985403306782 0
+data/replay-pad-32-dev-main-mixed-2.json 10578.38048771663 61.79129923693834 0
+data/replay-pad-32-dev-main-mixed-3.json 10946.972908948486 67.86366933956742 0
+data/replay-pad-32-dev-main-mixed-4.json 7243.600120312623 173.156908294186 0
+data/replay-pad-32-dev-main-mixed-5.json 9150.058941527883 56.836657505482435 0
+data/replay-pad-32-dev-main-mixed-6.json 10713.089466181249 70.42107414454222 0
+data/replay-pad-32-dev-decode-mixed-0.json 1292.9749005211754 57.69314747303724 0
+data/replay-pad-32-dev-decode-mixed-1.json 1297.5688399823575 55.55904065258801 0
+data/replay-pad-32-dev-decode-mixed-2.json 1285.4428401074636 104.5705090276897 0
+{'ref': 'pin-A-dp0', 'candidate': 'pad-32-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'pin-A-dp1', 'candidate': 'pad-32-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

@@ -1,0 +1,2 @@
+set -eu -o pipefail
+/root/miniconda3/envs/vllm-dev/bin/python skip_waiting_topology.py

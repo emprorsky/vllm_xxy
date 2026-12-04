@@ -1,0 +1,12 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+bash native-env.sh select_tiles.py
+for regime in control all prefill decode topology;do
+ unset VLLM_TUNED_CONFIG_FOLDER CUDA_VISIBLE_DEVICES
+ if [[ $regime == topology ]];then export CUDA_VISIBLE_DEVICES=0,2,1,3;elif [[ $regime != control ]];then export VLLM_TUNED_CONFIG_FOLDER="$PWD/data/tiles-$regime";fi
+ tag=tune-$regime
+ "$P" serve_batch.py "$tag" A tune-client.sh >"logs/trial-$tag.log" 2>&1 || continue
+ if test -f data/replay-pin-A-dp0-correct-correct-mixed-0.json;then
+  for r in 0 1;do "$P" check_accuracy.py "pin-A-dp$r" "$tag-dp$r" >>"logs/trial-$tag.log";done
+ fi
+done

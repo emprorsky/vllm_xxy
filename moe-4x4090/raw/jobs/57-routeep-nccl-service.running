@@ -1,0 +1,11 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-author-nccl-port.py
+export VLLM_MOE_SKIP_PADDING=0 MINIEP_TRANSPORT=nccl MINIEP_OWNER_FIXED=auto MINIEP_MODEL_FAMILY=qwen3_moe MINIEP_BACKEND=miniep EP_OBS_PATH="$PWD/author-miniep:$PWD/author-sm89"
+for g in eager decode;do
+ if [[ "$g" == decode ]];then export EP_GRAPHS=decode;else unset EP_GRAPHS;fi
+ tag=course-$g-port
+ "$p" serve_author.py "$tag" A author-compat-client.sh --timeout 315 >"logs/trial-$tag.log" 2>&1 || continue
+ while [[ ! -f data/service-course-$g-control.json ]];do sleep 4;done
+ for r in 0 1;do "$p" check_accuracy.py course-$g-control-dp$r "$tag-dp$r";done
+done

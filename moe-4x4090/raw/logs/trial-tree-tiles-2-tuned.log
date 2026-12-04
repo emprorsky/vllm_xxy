@@ -1,0 +1,14 @@
+ready tree-tiles-2-tuned 38.23542594909668
+data/replay-tree-tiles-2-tuned-fit-warm-mixed-0.json 6311.650129595957 57.96783920377492 0
+data/replay-tree-tiles-2-tuned-dp0-correct-correct-mixed-0.json 2769.079255864527 None 0
+data/replay-tree-tiles-2-tuned-dp1-correct-correct-mixed-0.json 3522.603475872717 None 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-0.json 18983.137344757666 57.547033578157425 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-1.json 20071.75137521229 66.57713437452912 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-2.json 22809.96516283219 44.699257519096136 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-3.json 22522.255384623233 49.87615379504858 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-4.json 22640.877008310006 43.54314529336989 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-5.json 19964.430968032364 57.43523673154414 0
+data/replay-tree-tiles-2-tuned-dev-main-mixed-6.json 20032.427037459882 54.03554728254676 0
+data/replay-tree-tiles-2-tuned-dev-decode-mixed-0.json 5816.305132324843 57.149600237607956 0
+data/replay-tree-tiles-2-tuned-dev-decode-mixed-1.json 5361.478918277969 72.86986000835896 0
+data/replay-tree-tiles-2-tuned-dev-decode-mixed-2.json 5701.973904177762 47.26720885373652 0

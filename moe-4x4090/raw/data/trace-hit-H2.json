@@ -1,0 +1,38 @@
+{
+  "dp0_pp0_tp1_pcp0_dcp0_ep1_rank1.1796342371196838154.pt.trace.json.gz": {
+    "sha256": "5815b44013aba62e475dd5474585bf6d780877d022c5e9c6de6a9c02b0f258ce",
+    "window_kernels": {
+      "ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 115,
+      "void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)": 101,
+      "reduce_parts": 101,
+      "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 111
+    }
+  },
+  "dp1_pp0_tp1_pcp0_dcp0_ep3_rank1.1796342371196837969.pt.trace.json.gz": {
+    "sha256": "bce32bb4463ae5724be984803ffc8df6f93d94f75de891e860c4f92bd502eb0f",
+    "window_kernels": {
+      "ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 115,
+      "void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)": 101,
+      "reduce_parts": 101,
+      "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 111
+    }
+  },
+  "dp1_pp0_tp0_pcp0_dcp0_ep2_rank0.1796342371197740329.pt.trace.json.gz": {
+    "sha256": "b49e64c9ff2d8292484653ecc3f432c54c58ab227fceaa3362ea09db9c7b7669",
+    "window_kernels": {
+      "ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 115,
+      "void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)": 101,
+      "reduce_parts": 101,
+      "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 111
+    }
+  },
+  "dp0_pp0_tp0_pcp0_dcp0_ep0_rank0.1796342371196953763.pt.trace.json.gz": {
+    "sha256": "e0d9bbd24982e6e12531fb76284fff35a453165be800eeb383ae5346fa20cdf0",
+    "window_kernels": {
+      "ncclDevKernel_AllReduce_Sum_bf16_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 115,
+      "void vllm::act_and_mul_kernel<c10::BFloat16, __nv_bfloat162, &(c10::BFloat16 vllm::silu_kernel<c10::BFloat16>(c10::BFloat16 const&, float)), &(__nv_bfloat162 vllm::packed_silu_kernel<__nv_bfloat162>(__nv_bfloat162 const&, float)), true, true, false, false>(c10::BFloat16*, c10::BFloat16 const*, int, float, float, float)": 101,
+      "reduce_parts": 101,
+      "ncclDevKernel_AllGather_RING_LL(ncclDevKernelArgsStorage<4096ul>)": 111
+    }
+  }
+}

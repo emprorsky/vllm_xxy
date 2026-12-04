@@ -1,0 +1,14 @@
+ready native-bgt-1-0 41.27110314369202
+data/replay-native-bgt-1-0-fit-warm-mixed-0.json 3395.515525061164 85.11781236156817 0
+data/replay-native-bgt-1-0-dp0-correct-correct-mixed-0.json 1726.0764231854503 None 0
+data/replay-native-bgt-1-0-dp1-correct-correct-mixed-0.json 1908.170341918124 None 0
+data/replay-native-bgt-1-0-dev-main-mixed-0.json 14298.545368468189 105.09432475082576 0
+data/replay-native-bgt-1-0-dev-main-mixed-1.json 10444.251929060752 85.53653736598788 0
+data/replay-native-bgt-1-0-dev-main-mixed-2.json 10497.309632397833 113.3904841262847 0
+data/replay-native-bgt-1-0-dev-main-mixed-3.json 10535.103491404083 102.7579658664763 0
+data/replay-native-bgt-1-0-dev-main-mixed-4.json 11245.25304490125 98.65253777243194 0
+data/replay-native-bgt-1-0-dev-main-mixed-5.json 8644.695886219723 149.2871556431055 0
+data/replay-native-bgt-1-0-dev-main-mixed-6.json 9927.333081429584 133.6295443587005 0
+data/replay-native-bgt-1-0-dev-decode-mixed-0.json 3614.3781020880824 113.22236680425704 0
+data/replay-native-bgt-1-0-dev-decode-mixed-1.json 4282.735896129061 77.79979933984578 0
+data/replay-native-bgt-1-0-dev-decode-mixed-2.json 4068.8507426057317 94.39887944608925 0

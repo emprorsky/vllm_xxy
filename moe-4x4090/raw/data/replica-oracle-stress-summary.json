@@ -1,0 +1,26 @@
+{
+  "shapes": {
+    "comparisons": 354545664,
+    "cases": 540,
+    "wrong_elements": 0,
+    "bad_cases": 0,
+    "maxerr": 0.0,
+    "example": []
+  },
+  "simple": {
+    "comparisons": 30203904,
+    "cases": 144,
+    "wrong_elements": 0,
+    "bad_cases": 0,
+    "maxerr": 0.0,
+    "example": []
+  },
+  "channels4": {
+    "comparisons": 30203904,
+    "cases": 144,
+    "wrong_elements": 0,
+    "bad_cases": 0,
+    "maxerr": 0.0,
+    "example": []
+  }
+}

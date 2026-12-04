@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" capacity_skew_replay.py
+"$p" sourcecap_skew_serve.py

@@ -1,0 +1,4 @@
+{'ref': 'dev01-A', 'candidate': 'weights-A', 'exact_requests': 7, 'requests': 16, 'equal_positions': 82, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.8209520578384399}
+{'ref': 'dev01-A', 'candidate': 'weights-C', 'exact_requests': 10, 'requests': 16, 'equal_positions': 100, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.9224258661270142}
+{'ref': 'dev01-A', 'candidate': 'weights-D', 'exact_requests': 7, 'requests': 16, 'equal_positions': 85, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.6292603015899658}
+{'weights-A': {'expected': 2048, 'seen': 2048, 'missing': 0, 'mismatched': 0, 'first_bad': []}, 'weights-C': {'expected': 2048, 'seen': 2048, 'missing': 0, 'mismatched': 0, 'first_bad': []}, 'weights-D': {'expected': 2048, 'seen': 2048, 'missing': 0, 'mismatched': 0, 'first_bad': []}}

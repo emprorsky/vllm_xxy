@@ -1,0 +1,4 @@
+PASS rank=0 backend=nccl cases=216
+PASS rank=2 backend=nccl cases=216
+PASS rank=1 backend=nccl cases=216
+PASS rank=3 backend=nccl cases=216

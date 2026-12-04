@@ -1,0 +1,21 @@
+{
+  "epoch": 1796345537.1249995,
+  "reachable": true,
+  "hostname": "autodl-container-redacted",
+  "task_members": [],
+  "nvidia_smi_rc": 0,
+  "compute_apps": [],
+  "compute_errors": [],
+  "gpu": [
+    "0, NVIDIA GeForce RTX 4090, 1 MiB, 0 %",
+    "1, NVIDIA GeForce RTX 4090, 1 MiB, 0 %",
+    "2, NVIDIA GeForce RTX 4090, 1 MiB, 0 %",
+    "3, NVIDIA GeForce RTX 4090, 1 MiB, 0 %"
+  ],
+  "billing": "unverified",
+  "watchdog": {
+    "time": 1796345530.1908655,
+    "remaining": [],
+    "truncated": []
+  }
+}

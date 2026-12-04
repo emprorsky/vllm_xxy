@@ -1,0 +1,13 @@
+--- model_executor/models/qwen3_moe.py
++++ model_executor/models/qwen3_moe.py
+@@ -204,7 +204,10 @@
+             self.shared_expert_gate = None
+             self.shared_expert = None
+ 
++        torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction = False
++        from mini_ep.integration.runner import MiniEPRunner
+         self.experts = FusedMoEFactory(
++            runner_cls=MiniEPRunner,
+             shared_experts=self.shared_expert,
+             gate=self.gate,
+             num_experts=self.n_routed_experts,

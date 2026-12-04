@@ -1,0 +1,7 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+for n in 1 2 3;do test -f data/extra32-manifest.json || "$p" extra_corpus.py && break;sleep 2;done
+"$p" extra_eval.py base
+"$p" extra_eval.py H1
+while [[ ! -f data/frozen-H2.json ]];do if [[ -f logs/50-h2-if-needed.rc ]];then exit 0;fi;sleep 8;done
+"$p" extra_eval.py H2

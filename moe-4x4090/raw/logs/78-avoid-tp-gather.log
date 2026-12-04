@@ -1,0 +1,2 @@
+{'ref': 'graph-A-dp0', 'candidate': 'dup-input-0-dup-dp0', 'exact_requests': 14, 'requests': 16, 'equal_positions': 116, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.6022872924804688}
+{'ref': 'graph-A-dp1', 'candidate': 'dup-input-0-dup-dp1', 'exact_requests': 12, 'requests': 16, 'equal_positions': 114, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.3806403875350952}

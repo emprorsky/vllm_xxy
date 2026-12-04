@@ -1,0 +1,14 @@
+ready graph-repfix-treecfg-4 37.319823026657104
+data/replay-graph-repfix-treecfg-4-fit-warm-mixed-0.json 5111.6911196917235 64.97774664312601 0
+data/replay-graph-repfix-treecfg-4-dp0-correct-correct-mixed-0.json 2574.463220332466 None 0
+data/replay-graph-repfix-treecfg-4-dp1-correct-correct-mixed-0.json 2832.2301539793025 None 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-0.json 18914.186627587882 75.64099789597094 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-1.json 18495.320123075413 75.63610849902034 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-2.json 19416.848055951326 67.09425156004727 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-3.json 15196.172824995068 89.16278770193456 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-4.json 4073.2713727141645 84.14733512327072 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-5.json 21527.958782562484 51.750297704711556 0
+data/replay-graph-repfix-treecfg-4-dev-main-mixed-6.json 19403.855050968014 60.770633071660995 0
+data/replay-graph-repfix-treecfg-4-dev-decode-mixed-0.json 5459.318765598815 50.43436614796519 0
+data/replay-graph-repfix-treecfg-4-dev-decode-mixed-1.json 3349.818634414817 54.80471062473952 0
+data/replay-graph-repfix-treecfg-4-dev-decode-mixed-2.json 4887.848380831334 60.77654911205172 0

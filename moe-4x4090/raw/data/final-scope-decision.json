@@ -1,0 +1,15 @@
+{
+  "epoch": 1796344798.9639916,
+  "reason": "recent boots need 44\u2013107 seconds, primary H1/H2 and kernel replication completed; protect source capacity, paired comparison and actual workload profiling",
+  "ancillary_skips": {
+    "serve_native_layout.py": [
+      "native-dep-0-tp4",
+      "native-dep-1-dp4noep",
+      "native-dep-1-original"
+    ],
+    "serve_native_budget.py": [
+      "native-bgt-3-4",
+      "native-bgt-4-0"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "A1-dp0-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "A1-dp0-b4": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "A1-dp1-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "A1-dp1-b4": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "W1-dp0-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "W1-dp0-b4": {
+    "positions": 48,
+    "top1_agree": 47,
+    "mean_top5_overlap": 0.9583333333333334,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.04231735349943241,
+    "max_abs_target_logp": 0.30240488052368164,
+    "disagreement_baseline_margins": [
+      0.0
+    ]
+  },
+  "W1-dp1-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "W1-dp1-b4": {
+    "positions": 48,
+    "top1_agree": 46,
+    "mean_top5_overlap": 0.9791666666666666,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.023471420630812645,
+    "max_abs_target_logp": 0.23260998725891113,
+    "disagreement_baseline_margins": [
+      0.125,
+      0.0625
+    ]
+  },
+  "W2-dp0-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "W2-dp0-b4": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 0.9791666666666666,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.03253508452326059,
+    "max_abs_target_logp": 0.23879528045654297,
+    "disagreement_baseline_margins": []
+  },
+  "W2-dp1-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "W2-dp1-b4": {
+    "positions": 48,
+    "top1_agree": 47,
+    "mean_top5_overlap": 0.975,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.027140607126057148,
+    "max_abs_target_logp": 0.23260998725891113,
+    "disagreement_baseline_margins": [
+      0.0625
+    ]
+  },
+  "A2-dp0-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "A2-dp0-b4": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 0.9666666666666667,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.028035077266395092,
+    "max_abs_target_logp": 0.16509860754013062,
+    "disagreement_baseline_margins": []
+  },
+  "A2-dp1-b1": {
+    "positions": 48,
+    "top1_agree": 48,
+    "mean_top5_overlap": 1.0,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.0,
+    "max_abs_target_logp": 0.0,
+    "disagreement_baseline_margins": []
+  },
+  "A2-dp1-b4": {
+    "positions": 48,
+    "top1_agree": 47,
+    "mean_top5_overlap": 0.9625,
+    "shared_target_logp": 48,
+    "outside_top5": 0,
+    "mean_abs_target_logp": 0.040860733638207115,
+    "max_abs_target_logp": 0.37338364124298096,
+    "disagreement_baseline_margins": [
+      0.0625
+    ]
+  }
+}

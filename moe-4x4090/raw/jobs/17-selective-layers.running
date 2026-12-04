@@ -1,0 +1,9 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+"$P" layer_masks.py
+while ! test -f logs/16-audit-model-load.rc;do sleep 3;done
+for g in L7 L6 L5 L4 L3 L2 L1 L0 S2 S4;do
+ tag=mask-$g
+ "$P" serve_batch.py "$tag" "$g" shortdev.sh >"logs/trial-$tag.log" 2>&1 || continue
+ "$P" check_accuracy.py dev01-A "$tag" >>"logs/trial-$tag.log"
+done

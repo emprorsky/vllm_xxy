@@ -1,0 +1,18 @@
+--- distributed/device_communicators/all2all.py
++++ distributed/device_communicators/all2all.py
+@@ -131,6 +131,15 @@
+         sizes = self._get_sizes(hidden_states.shape[0], dist_group)
+         assert sizes[dist_group.rank_in_group] == hidden_states.shape[0]
+ 
++        import os
++        from vllm.distributed.device_communicators import adaptive,ep4_packet
++        if ep4_packet.eligible(hidden_states,topk_weights,topk_ids,extra_tensors,sizes,8192) and sizes[0]==sizes[1] and sizes[2]==sizes[3]:
++            mode=adaptive.select(sizes[0],sizes[2],os.environ.get('EP_COMM_POLICY','adaptive'))
++            if mode!='native':
++                if not getattr(self,'_ep4_hit_'+mode,False):
++                    setattr(self,'_ep4_hit_'+mode,True)
++                    logger.info("EP4 measured-policy fast path: mode=%s sizes=%s rank=%s",mode,sizes,dist_group.rank_in_group)
++                return adaptive.apply(dist_group,sizes,hidden_states,topk_weights,topk_ids,mode)
+         tensors_to_gather = [hidden_states, topk_weights, topk_ids]
+         if extra_tensors is not None:
+             tensors_to_gather.extend(extra_tensors)

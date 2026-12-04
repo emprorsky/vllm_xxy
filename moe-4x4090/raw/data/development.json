@@ -1,0 +1,4630 @@
+[
+  {
+    "tag": "dev01-A",
+    "start": 1796333101.8265338,
+    "ready_s": 34.03338670730591,
+    "variable": "默认连续分配",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 5,
+    "tps": 10269.363900877313,
+    "p95": 69.12246160209179,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-dev01-A-dev-main-mixed-0.json",
+      "replay-dev01-A-dev-main-mixed-1.json",
+      "replay-dev01-A-dev-main-mixed-2.json",
+      "replay-dev01-A-dev-main-mixed-3.json",
+      "replay-dev01-A-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      10165.09162707446,
+      10479.817872982296,
+      10269.363900877313,
+      10349.863942376827,
+      10169.815674124298
+    ],
+    "decode_tps": 1226.9594869977032,
+    "gain": 0.0
+  },
+  {
+    "tag": "dev01-C",
+    "start": 1796333205.5579255,
+    "ready_s": 35.033488512039185,
+    "variable": "总热度贪心",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "C",
+    "n": 5,
+    "tps": 9738.143811119391,
+    "p95": 68.39476125314832,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-dev01-C-dev-main-mixed-0.json",
+      "replay-dev01-C-dev-main-mixed-1.json",
+      "replay-dev01-C-dev-main-mixed-2.json",
+      "replay-dev01-C-dev-main-mixed-3.json",
+      "replay-dev01-C-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9867.378543537563,
+      8625.16175799534,
+      9738.143811119391,
+      9385.427287800427,
+      10542.251669144445
+    ],
+    "decode_tps": 1220.8940535731713,
+    "gain": -0.05172862651332666
+  },
+  {
+    "tag": "dev01-D",
+    "start": 1796333263.7630148,
+    "ready_s": 34.033262729644775,
+    "variable": "同批交换",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "D",
+    "n": 5,
+    "tps": 10338.869024885644,
+    "p95": 65.78678539954126,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-dev01-D-dev-main-mixed-0.json",
+      "replay-dev01-D-dev-main-mixed-1.json",
+      "replay-dev01-D-dev-main-mixed-2.json",
+      "replay-dev01-D-dev-main-mixed-3.json",
+      "replay-dev01-D-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9819.544278817506,
+      7462.450728125514,
+      10854.628245496406,
+      10906.146021936242,
+      10338.869024885644
+    ],
+    "decode_tps": 1259.812851337982,
+    "gain": 0.006768201485429115
+  },
+  {
+    "tag": "dev01-B",
+    "start": 1796333320.6655536,
+    "ready_s": 40.27675008773804,
+    "variable": "原生 EPLB",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "B",
+    "n": 5,
+    "tps": 8030.911807804633,
+    "p95": 76.50832873769104,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-dev01-B-dev-main-mixed-0.json",
+      "replay-dev01-B-dev-main-mixed-1.json",
+      "replay-dev01-B-dev-main-mixed-2.json",
+      "replay-dev01-B-dev-main-mixed-3.json",
+      "replay-dev01-B-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      6335.568564556496,
+      9520.00740937879,
+      8030.911807804633,
+      8524.53000241337,
+      8015.359507319698
+    ],
+    "decode_tps": 1005.901322078553,
+    "gain": -0.21797378247365928
+  },
+  {
+    "tag": "mask-L7",
+    "start": 1796333580.3285575,
+    "ready_s": 35.2754967212677,
+    "variable": "只重排 L7 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L7",
+    "n": 5,
+    "tps": 8696.339787060313,
+    "p95": 71.86150760389864,
+    "errors": 0,
+    "pinned": [
+      15,
+      16
+    ],
+    "files": [
+      "replay-mask-L7-dev-main-mixed-0.json",
+      "replay-mask-L7-dev-main-mixed-1.json",
+      "replay-mask-L7-dev-main-mixed-2.json",
+      "replay-mask-L7-dev-main-mixed-3.json",
+      "replay-mask-L7-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      10058.170386529937,
+      8338.884433987816,
+      10853.156706517564,
+      5048.484252915707,
+      8696.339787060313
+    ],
+    "gain": -0.1531763923257814
+  },
+  {
+    "tag": "mask-L6",
+    "start": 1796333677.1214457,
+    "ready_s": 35.25488066673279,
+    "variable": "只重排 L6 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L6",
+    "n": 5,
+    "tps": 10359.358292657425,
+    "p95": 69.83876014128327,
+    "errors": 0,
+    "pinned": [
+      13,
+      14
+    ],
+    "files": [
+      "replay-mask-L6-dev-main-mixed-0.json",
+      "replay-mask-L6-dev-main-mixed-1.json",
+      "replay-mask-L6-dev-main-mixed-2.json",
+      "replay-mask-L6-dev-main-mixed-3.json",
+      "replay-mask-L6-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      10456.710553435574,
+      8439.806263624025,
+      10359.358292657425,
+      10206.717674259768,
+      10553.410657648257
+    ],
+    "gain": 0.008763385215361241
+  },
+  {
+    "tag": "tune-control",
+    "start": 1796333774.2821915,
+    "ready_s": 34.24607706069946,
+    "variable": "形状分块表 control",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 9610.65690149235,
+    "p95": 68.11569314450026,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tune-control-dev-main-mixed-0.json",
+      "replay-tune-control-dev-main-mixed-1.json",
+      "replay-tune-control-dev-main-mixed-2.json",
+      "replay-tune-control-dev-main-mixed-3.json",
+      "replay-tune-control-dev-main-mixed-4.json",
+      "replay-tune-control-dev-main-mixed-5.json",
+      "replay-tune-control-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      8568.349871769056,
+      11394.87602567128,
+      11447.609607583583,
+      10287.59934516147,
+      9610.65690149235,
+      7289.5475520271175,
+      7127.9853679976
+    ],
+    "decode_tps": 1242.9845645393295,
+    "gain": -0.06414292119190457
+  },
+  {
+    "tag": "mask-L5",
+    "start": 1796333840.96556,
+    "ready_s": 35.31201672554016,
+    "variable": "只重排 L5 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L5",
+    "n": 5,
+    "tps": 9856.775864187315,
+    "p95": 70.05430827848613,
+    "errors": 0,
+    "pinned": [
+      13,
+      12
+    ],
+    "files": [
+      "replay-mask-L5-dev-main-mixed-0.json",
+      "replay-mask-L5-dev-main-mixed-1.json",
+      "replay-mask-L5-dev-main-mixed-2.json",
+      "replay-mask-L5-dev-main-mixed-3.json",
+      "replay-mask-L5-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9856.775864187315,
+      10471.865943037481,
+      10407.4594700607,
+      9284.910026730506,
+      7083.834624661028
+    ],
+    "gain": -0.04017659133247298
+  },
+  {
+    "tag": "tune-all",
+    "start": 1796333944.7623653,
+    "ready_s": 35.273756980895996,
+    "variable": "形状分块表 all",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 9710.04327211457,
+    "p95": 69.12016528658569,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tune-all-dev-main-mixed-0.json",
+      "replay-tune-all-dev-main-mixed-1.json",
+      "replay-tune-all-dev-main-mixed-2.json",
+      "replay-tune-all-dev-main-mixed-3.json",
+      "replay-tune-all-dev-main-mixed-4.json",
+      "replay-tune-all-dev-main-mixed-5.json",
+      "replay-tune-all-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      9954.0007166239,
+      6094.936663275553,
+      10487.964351011182,
+      9710.04327211457,
+      10127.919069235188,
+      8946.508237442285,
+      8152.621611702108
+    ],
+    "decode_tps": 1232.069665102501,
+    "gain": -0.0544649731143485
+  },
+  {
+    "tag": "mask-L4",
+    "start": 1796334014.3234494,
+    "ready_s": 34.276026248931885,
+    "variable": "只重排 L4 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L4",
+    "n": 5,
+    "tps": 10143.166492626842,
+    "p95": 69.04227305203676,
+    "errors": 0,
+    "pinned": [
+      13,
+      13
+    ],
+    "files": [
+      "replay-mask-L4-dev-main-mixed-0.json",
+      "replay-mask-L4-dev-main-mixed-1.json",
+      "replay-mask-L4-dev-main-mixed-2.json",
+      "replay-mask-L4-dev-main-mixed-3.json",
+      "replay-mask-L4-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      10108.526571716518,
+      10557.074561341937,
+      10863.6662630644,
+      10143.166492626842,
+      9432.725677989569
+    ],
+    "gain": -0.012288726884017609
+  },
+  {
+    "tag": "packet-32",
+    "start": 1796334109.292487,
+    "ready_s": 34.268049001693726,
+    "variable": "激活与路由位打包，Token 上限 32",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10428.734823165209,
+    "p95": 64.63971454650164,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-packet-32-dev-main-mixed-0.json",
+      "replay-packet-32-dev-main-mixed-1.json",
+      "replay-packet-32-dev-main-mixed-2.json",
+      "replay-packet-32-dev-main-mixed-3.json",
+      "replay-packet-32-dev-main-mixed-4.json",
+      "replay-packet-32-dev-main-mixed-5.json",
+      "replay-packet-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      10058.840711801982,
+      11526.182211578303,
+      10428.734823165209,
+      9743.22536086619,
+      9514.651910699744,
+      10455.436039541417,
+      11232.892744260816
+    ],
+    "decode_tps": 1248.7557346507983,
+    "gain": 0.015519064649591297
+  },
+  {
+    "tag": "tune-prefill",
+    "start": 1796334223.3594437,
+    "ready_s": 34.29421424865723,
+    "variable": "形状分块表 prefill",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10460.496228701246,
+    "p95": 65.65142725594342,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tune-prefill-dev-main-mixed-0.json",
+      "replay-tune-prefill-dev-main-mixed-1.json",
+      "replay-tune-prefill-dev-main-mixed-2.json",
+      "replay-tune-prefill-dev-main-mixed-3.json",
+      "replay-tune-prefill-dev-main-mixed-4.json",
+      "replay-tune-prefill-dev-main-mixed-5.json",
+      "replay-tune-prefill-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      9903.189061106756,
+      10453.559418907034,
+      10429.619927668107,
+      10602.784654822966,
+      10460.496228701246,
+      10482.216534191037,
+      10496.817425435524
+    ],
+    "decode_tps": 1253.3618804085095,
+    "gain": 0.0186118955048038
+  },
+  {
+    "tag": "graph-A",
+    "start": 1796334289.096906,
+    "ready_s": 81.27845764160156,
+    "variable": "原生或同口径复测 graph-A",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20695.18889547365,
+    "p95": 61.72942090779543,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-A-dev-main-mixed-0.json",
+      "replay-graph-A-dev-main-mixed-1.json",
+      "replay-graph-A-dev-main-mixed-2.json",
+      "replay-graph-A-dev-main-mixed-3.json",
+      "replay-graph-A-dev-main-mixed-4.json",
+      "replay-graph-A-dev-main-mixed-5.json",
+      "replay-graph-A-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20455.132513899112,
+      21751.3166140056,
+      21202.591019418414,
+      21333.469472687728,
+      20446.561056949024,
+      20197.956717241486,
+      20695.18889547365
+    ],
+    "decode_tps": 5587.637706217268,
+    "gain": 0.0
+  },
+  {
+    "tag": "mask-L3",
+    "start": 1796334387.671946,
+    "ready_s": 34.26635003089905,
+    "variable": "只重排 L3 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L3",
+    "n": 5,
+    "tps": 8616.879140353954,
+    "p95": 65.05524828098714,
+    "errors": 0,
+    "pinned": [
+      11,
+      13
+    ],
+    "files": [
+      "replay-mask-L3-dev-main-mixed-0.json",
+      "replay-mask-L3-dev-main-mixed-1.json",
+      "replay-mask-L3-dev-main-mixed-2.json",
+      "replay-mask-L3-dev-main-mixed-3.json",
+      "replay-mask-L3-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      8570.840305194719,
+      10215.29329270351,
+      10340.80821471178,
+      8616.879140353954,
+      6213.98001493803
+    ],
+    "gain": -0.16091403289177308
+  },
+  {
+    "tag": "packet-256",
+    "start": 1796334488.992202,
+    "ready_s": 34.27532768249512,
+    "variable": "激活与路由位打包，Token 上限 256",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10508.636233081868,
+    "p95": 65.26050162501633,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-packet-256-dev-main-mixed-0.json",
+      "replay-packet-256-dev-main-mixed-1.json",
+      "replay-packet-256-dev-main-mixed-2.json",
+      "replay-packet-256-dev-main-mixed-3.json",
+      "replay-packet-256-dev-main-mixed-4.json",
+      "replay-packet-256-dev-main-mixed-5.json",
+      "replay-packet-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      10322.857938869176,
+      10374.34890702307,
+      10457.98030330762,
+      10952.465239420411,
+      10540.964484314041,
+      10594.96214525468,
+      10508.636233081868
+    ],
+    "decode_tps": 1248.9803972414675,
+    "gain": 0.023299625421211667
+  },
+  {
+    "tag": "tune-decode",
+    "start": 1796334577.8378103,
+    "ready_s": 34.2894241809845,
+    "variable": "形状分块表 decode",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10216.53218434532,
+    "p95": 67.71119590848684,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tune-decode-dev-main-mixed-0.json",
+      "replay-tune-decode-dev-main-mixed-1.json",
+      "replay-tune-decode-dev-main-mixed-2.json",
+      "replay-tune-decode-dev-main-mixed-3.json",
+      "replay-tune-decode-dev-main-mixed-4.json",
+      "replay-tune-decode-dev-main-mixed-5.json",
+      "replay-tune-decode-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      9612.925012605647,
+      9741.530782010885,
+      10355.477894067195,
+      10216.53218434532,
+      9845.945897942947,
+      10372.750160397009,
+      10746.968210976627
+    ],
+    "decode_tps": 1218.179278982459,
+    "gain": -0.005144594839752381
+  },
+  {
+    "tag": "graph-B",
+    "start": 1796334644.868385,
+    "ready_s": 84.28076028823853,
+    "variable": "原生或同口径复测 graph-B",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 15496.94321171335,
+    "p95": 88.93933091312647,
+    "errors": 0,
+    "pinned": [
+      10,
+      9
+    ],
+    "files": [
+      "replay-graph-B-dev-main-mixed-0.json",
+      "replay-graph-B-dev-main-mixed-1.json",
+      "replay-graph-B-dev-main-mixed-2.json",
+      "replay-graph-B-dev-main-mixed-3.json",
+      "replay-graph-B-dev-main-mixed-4.json",
+      "replay-graph-B-dev-main-mixed-5.json",
+      "replay-graph-B-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17979.770206734316,
+      12637.268363246727,
+      13438.386164307085,
+      16758.372666933737,
+      18394.571570239554,
+      13283.625556333342,
+      15496.94321171335
+    ],
+    "decode_tps": 4153.255558358592,
+    "gain": -0.25118135959112875
+  },
+  {
+    "tag": "mask-L2",
+    "start": 1796334749.4191692,
+    "ready_s": 35.213993072509766,
+    "variable": "只重排 L2 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L2",
+    "n": 5,
+    "tps": 10709.212950961306,
+    "p95": 63.6720578186214,
+    "errors": 0,
+    "pinned": [
+      11,
+      10
+    ],
+    "files": [
+      "replay-mask-L2-dev-main-mixed-0.json",
+      "replay-mask-L2-dev-main-mixed-1.json",
+      "replay-mask-L2-dev-main-mixed-2.json",
+      "replay-mask-L2-dev-main-mixed-3.json",
+      "replay-mask-L2-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      11173.701903529225,
+      10709.212950961306,
+      10455.737025641412,
+      10695.367703892654,
+      11209.524449050674
+    ],
+    "gain": 0.04283118743571013
+  },
+  {
+    "tag": "graph-packet-32",
+    "start": 1796334800.0947394,
+    "ready_s": 36.26135206222534,
+    "variable": "激活与路由位打包，Token 上限 32",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19547.803147210096,
+    "p95": 65.28911725617945,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-packet-32-dev-main-mixed-0.json",
+      "replay-graph-packet-32-dev-main-mixed-1.json",
+      "replay-graph-packet-32-dev-main-mixed-2.json",
+      "replay-graph-packet-32-dev-main-mixed-3.json",
+      "replay-graph-packet-32-dev-main-mixed-4.json",
+      "replay-graph-packet-32-dev-main-mixed-5.json",
+      "replay-graph-packet-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17529.37913618472,
+      14730.113062007593,
+      19593.91239072934,
+      18689.0207486719,
+      19613.286844315106,
+      19547.803147210096,
+      20799.749401222478
+    ],
+    "decode_tps": 5399.3287215225855,
+    "gain": -0.05544214909362366
+  },
+  {
+    "tag": "packet-8192",
+    "start": 1796334891.6859276,
+    "ready_s": 34.29622840881348,
+    "variable": "激活与路由位打包，Token 上限 8192",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10214.50872066894,
+    "p95": 66.35039867833257,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-packet-8192-dev-main-mixed-0.json",
+      "replay-packet-8192-dev-main-mixed-1.json",
+      "replay-packet-8192-dev-main-mixed-2.json",
+      "replay-packet-8192-dev-main-mixed-3.json",
+      "replay-packet-8192-dev-main-mixed-4.json",
+      "replay-packet-8192-dev-main-mixed-5.json",
+      "replay-packet-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      8286.975153506879,
+      6830.468329359247,
+      9925.27724867411,
+      10214.50872066894,
+      10244.371080595203,
+      10278.919710362205,
+      10460.710141405452
+    ],
+    "decode_tps": 1203.7844059371587,
+    "gain": -0.005341633692003689
+  },
+  {
+    "tag": "pad-32",
+    "start": 1796334958.4772563,
+    "ready_s": 34.25297784805298,
+    "variable": "不等长先填充再一次聚合，上限 32",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10257.05471492389,
+    "p95": 70.42107414454222,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-pad-32-dev-main-mixed-0.json",
+      "replay-pad-32-dev-main-mixed-1.json",
+      "replay-pad-32-dev-main-mixed-2.json",
+      "replay-pad-32-dev-main-mixed-3.json",
+      "replay-pad-32-dev-main-mixed-4.json",
+      "replay-pad-32-dev-main-mixed-5.json",
+      "replay-pad-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      9338.864269243579,
+      10257.05471492389,
+      10578.38048771663,
+      10946.972908948486,
+      7243.600120312623,
+      9150.058941527883,
+      10713.089466181249
+    ],
+    "decode_tps": 1292.9749005211754,
+    "gain": -0.0011986317820884551
+  },
+  {
+    "tag": "tune-topology",
+    "start": 1796335060.7088752,
+    "ready_s": 34.27122139930725,
+    "variable": "交换物理 rank 1 和 2",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10009.787030726542,
+    "p95": 63.32094226963818,
+    "errors": 0,
+    "pinned": [
+      12,
+      9
+    ],
+    "files": [
+      "replay-tune-topology-dev-main-mixed-0.json",
+      "replay-tune-topology-dev-main-mixed-1.json",
+      "replay-tune-topology-dev-main-mixed-2.json",
+      "replay-tune-topology-dev-main-mixed-3.json",
+      "replay-tune-topology-dev-main-mixed-4.json",
+      "replay-tune-topology-dev-main-mixed-5.json",
+      "replay-tune-topology-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      9682.685664352402,
+      10330.771245042257,
+      10681.016874875604,
+      10712.305275577053,
+      10009.787030726542,
+      9868.434885732771,
+      6261.7989288344115
+    ],
+    "decode_tps": 1222.1067790403174,
+    "gain": -0.025276820712195835
+  },
+  {
+    "tag": "graph-C",
+    "start": 1796335134.8836787,
+    "ready_s": 36.2600781917572,
+    "variable": "原生或同口径复测 graph-C",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "C",
+    "n": 7,
+    "tps": 20155.994231474084,
+    "p95": 63.32798623479903,
+    "errors": 0,
+    "pinned": [
+      10,
+      7
+    ],
+    "files": [
+      "replay-graph-C-dev-main-mixed-0.json",
+      "replay-graph-C-dev-main-mixed-1.json",
+      "replay-graph-C-dev-main-mixed-2.json",
+      "replay-graph-C-dev-main-mixed-3.json",
+      "replay-graph-C-dev-main-mixed-4.json",
+      "replay-graph-C-dev-main-mixed-5.json",
+      "replay-graph-C-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20101.952528586866,
+      19508.69735146289,
+      21491.432301690904,
+      21315.22296601154,
+      20155.994231474084,
+      20156.24221260241,
+      15621.478000420058
+    ],
+    "decode_tps": 5459.549984752086,
+    "gain": -0.026054106909722208
+  },
+  {
+    "tag": "mask-L1",
+    "start": 1796335191.4842708,
+    "ready_s": 34.26572847366333,
+    "variable": "只重排 L1 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L1",
+    "n": 5,
+    "tps": 10386.829716081491,
+    "p95": 66.18178864009678,
+    "errors": 0,
+    "pinned": [
+      9,
+      13
+    ],
+    "files": [
+      "replay-mask-L1-dev-main-mixed-0.json",
+      "replay-mask-L1-dev-main-mixed-1.json",
+      "replay-mask-L1-dev-main-mixed-2.json",
+      "replay-mask-L1-dev-main-mixed-3.json",
+      "replay-mask-L1-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      10360.551578615288,
+      10504.261169130965,
+      10386.829716081491,
+      10442.101227902525,
+      10185.474734414429
+    ],
+    "gain": 0.01143847041919921
+  },
+  {
+    "tag": "graph-packet-256",
+    "start": 1796335241.545629,
+    "ready_s": 36.248594522476196,
+    "variable": "激活与路由位打包，Token 上限 256",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19235.69099939498,
+    "p95": 64.00803085416555,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-packet-256-dev-main-mixed-0.json",
+      "replay-graph-packet-256-dev-main-mixed-1.json",
+      "replay-graph-packet-256-dev-main-mixed-2.json",
+      "replay-graph-packet-256-dev-main-mixed-3.json",
+      "replay-graph-packet-256-dev-main-mixed-4.json",
+      "replay-graph-packet-256-dev-main-mixed-5.json",
+      "replay-graph-packet-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16490.56557729245,
+      18507.195465986573,
+      19235.69099939498,
+      20632.180927767684,
+      18634.073263557613,
+      21083.078452493435,
+      20773.83790034632
+    ],
+    "decode_tps": 5399.428809567506,
+    "gain": -0.07052353585416571
+  },
+  {
+    "tag": "pad-256",
+    "start": 1796335303.080061,
+    "ready_s": 34.25839304924011,
+    "variable": "不等长先填充再一次聚合，上限 256",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "A",
+    "n": 7,
+    "tps": 10259.98764652019,
+    "p95": 66.98371805250645,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-pad-256-dev-main-mixed-0.json",
+      "replay-pad-256-dev-main-mixed-1.json",
+      "replay-pad-256-dev-main-mixed-2.json",
+      "replay-pad-256-dev-main-mixed-3.json",
+      "replay-pad-256-dev-main-mixed-4.json",
+      "replay-pad-256-dev-main-mixed-5.json",
+      "replay-pad-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      10259.98764652019,
+      11002.462938895083,
+      10354.614330665689,
+      10711.064679709072,
+      10214.758896067218,
+      9633.359906690659,
+      9829.049313722207
+    ],
+    "decode_tps": 1253.134827263006,
+    "gain": -0.0009130316587887544
+  },
+  {
+    "tag": "graph-D",
+    "start": 1796335389.5883064,
+    "ready_s": 36.22996711730957,
+    "variable": "原生或同口径复测 graph-D",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "D",
+    "n": 7,
+    "tps": 18953.159524327737,
+    "p95": 71.8831486068666,
+    "errors": 0,
+    "pinned": [
+      7,
+      12
+    ],
+    "files": [
+      "replay-graph-D-dev-main-mixed-0.json",
+      "replay-graph-D-dev-main-mixed-1.json",
+      "replay-graph-D-dev-main-mixed-2.json",
+      "replay-graph-D-dev-main-mixed-3.json",
+      "replay-graph-D-dev-main-mixed-4.json",
+      "replay-graph-D-dev-main-mixed-5.json",
+      "replay-graph-D-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19333.505152394046,
+      16549.60665922035,
+      19146.22295366394,
+      17207.343834875435,
+      18953.159524327737,
+      19507.38355917327,
+      17453.079090582676
+    ],
+    "decode_tps": 4731.434737340405,
+    "gain": -0.08417557239725992
+  },
+  {
+    "tag": "mask-L0",
+    "start": 1796335485.0406287,
+    "ready_s": 34.26976037025452,
+    "variable": "只重排 L0 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "L0",
+    "n": 5,
+    "tps": 10207.348148265984,
+    "p95": 66.70843553729355,
+    "errors": 0,
+    "pinned": [
+      6,
+      10
+    ],
+    "files": [
+      "replay-mask-L0-dev-main-mixed-0.json",
+      "replay-mask-L0-dev-main-mixed-1.json",
+      "replay-mask-L0-dev-main-mixed-2.json",
+      "replay-mask-L0-dev-main-mixed-3.json",
+      "replay-mask-L0-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9595.147581726631,
+      10332.650664071221,
+      8625.355245980092,
+      10473.553965385778,
+      10207.348148265984
+    ],
+    "gain": -0.006038908856470737
+  },
+  {
+    "tag": "graph-rep2-7",
+    "start": 1796335542.5928564,
+    "ready_s": 91.34708833694458,
+    "variable": "指定层各 DP 完整复制专家到 TP 对",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19592.1021635461,
+    "p95": 58.88815298676491,
+    "errors": 0,
+    "pinned": [
+      13,
+      16
+    ],
+    "files": [
+      "replay-graph-rep2-7-dev-main-mixed-0.json",
+      "replay-graph-rep2-7-dev-main-mixed-1.json",
+      "replay-graph-rep2-7-dev-main-mixed-2.json",
+      "replay-graph-rep2-7-dev-main-mixed-3.json",
+      "replay-graph-rep2-7-dev-main-mixed-4.json",
+      "replay-graph-rep2-7-dev-main-mixed-5.json",
+      "replay-graph-rep2-7-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      3460.1795905781846,
+      20585.584487494812,
+      19592.1021635461,
+      16674.705595568656,
+      20559.273421506936,
+      21674.567923378294,
+      19248.27236671878
+    ],
+    "decode_tps": 5183.998639035974,
+    "gain": -0.053301602488335376
+  },
+  {
+    "tag": "mask-S2",
+    "start": 1796335662.2131968,
+    "ready_s": 42.29890489578247,
+    "variable": "只重排 S2 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "S2",
+    "n": 5,
+    "tps": 10568.130043431098,
+    "p95": 65.65159009769559,
+    "errors": 0,
+    "pinned": [
+      13,
+      14
+    ],
+    "files": [
+      "replay-mask-S2-dev-main-mixed-0.json",
+      "replay-mask-S2-dev-main-mixed-1.json",
+      "replay-mask-S2-dev-main-mixed-2.json",
+      "replay-mask-S2-dev-main-mixed-3.json",
+      "replay-mask-S2-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9566.208951361812,
+      10855.679124127593,
+      10430.876074618733,
+      10687.604515542727,
+      10568.130043431098
+    ],
+    "gain": 0.029092955068839244
+  },
+  {
+    "tag": "graph-rep2-6_7",
+    "start": 1796335782.0242584,
+    "ready_s": 44.2779586315155,
+    "variable": "指定层各 DP 完整复制专家到 TP 对",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21027.02145163539,
+    "p95": 58.945446787402034,
+    "errors": 0,
+    "pinned": [
+      2,
+      0
+    ],
+    "files": [
+      "replay-graph-rep2-6_7-dev-main-mixed-0.json",
+      "replay-graph-rep2-6_7-dev-main-mixed-1.json",
+      "replay-graph-rep2-6_7-dev-main-mixed-2.json",
+      "replay-graph-rep2-6_7-dev-main-mixed-3.json",
+      "replay-graph-rep2-6_7-dev-main-mixed-4.json",
+      "replay-graph-rep2-6_7-dev-main-mixed-5.json",
+      "replay-graph-rep2-6_7-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      3853.9871248698387,
+      20817.780011007962,
+      23775.079564275005,
+      19469.459027716683,
+      21027.02145163539,
+      22338.26519336294,
+      22511.824026011283
+    ],
+    "decode_tps": 5920.73851524922,
+    "gain": 0.016034284965348533
+  },
+  {
+    "tag": "mask-S4",
+    "start": 1796335844.5201926,
+    "ready_s": 41.25522828102112,
+    "variable": "只重排 S4 层集合",
+    "graph": false,
+    "baseline": "dev01-A",
+    "config": "S4",
+    "n": 5,
+    "tps": 10183.035048442309,
+    "p95": 66.59144987352192,
+    "errors": 0,
+    "pinned": [
+      10,
+      9
+    ],
+    "files": [
+      "replay-mask-S4-dev-main-mixed-0.json",
+      "replay-mask-S4-dev-main-mixed-1.json",
+      "replay-mask-S4-dev-main-mixed-2.json",
+      "replay-mask-S4-dev-main-mixed-3.json",
+      "replay-mask-S4-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9162.103128521376,
+      10899.969979330866,
+      9223.785376399448,
+      10261.816500586147,
+      10183.035048442309
+    ],
+    "gain": -0.008406445936503415
+  },
+  {
+    "tag": "graph-ep4-variable-32",
+    "start": 1796335901.2869895,
+    "ready_s": 36.29475927352905,
+    "variable": "四 rank 真热路径 variable-32",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20651.097673252647,
+    "p95": 63.08065024204552,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-variable-32-dev-main-mixed-0.json",
+      "replay-graph-ep4-variable-32-dev-main-mixed-1.json",
+      "replay-graph-ep4-variable-32-dev-main-mixed-2.json",
+      "replay-graph-ep4-variable-32-dev-main-mixed-3.json",
+      "replay-graph-ep4-variable-32-dev-main-mixed-4.json",
+      "replay-graph-ep4-variable-32-dev-main-mixed-5.json",
+      "replay-graph-ep4-variable-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      15035.77183081908,
+      20651.097673252647,
+      18722.256820556933,
+      22146.500612121297,
+      20387.239028051536,
+      20684.190456261233,
+      20946.749057957957
+    ],
+    "decode_tps": 4798.7875084794005,
+    "gain": -0.002130505908580771
+  },
+  {
+    "tag": "graph-local-chunk",
+    "start": 1796335950.9843597,
+    "ready_s": 39.24039578437805,
+    "variable": "只物化本 TP rank 的序列切片",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20924.420387711503,
+    "p95": 62.24431409500539,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-local-chunk-dev-main-mixed-0.json",
+      "replay-graph-local-chunk-dev-main-mixed-1.json",
+      "replay-graph-local-chunk-dev-main-mixed-2.json",
+      "replay-graph-local-chunk-dev-main-mixed-3.json",
+      "replay-graph-local-chunk-dev-main-mixed-4.json",
+      "replay-graph-local-chunk-dev-main-mixed-5.json",
+      "replay-graph-local-chunk-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16598.063543490538,
+      14157.572979117305,
+      21731.862109026457,
+      21252.1187295001,
+      21332.666782195665,
+      20553.980523095255,
+      20924.420387711503
+    ],
+    "decode_tps": 5582.19314557535,
+    "gain": 0.011076559551867149
+  },
+  {
+    "tag": "graph-ep4-rs-32",
+    "start": 1796336003.4647064,
+    "ready_s": 39.25600457191467,
+    "variable": "四 rank 真热路径 rs-32",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18951.441480786434,
+    "p95": 67.42482897825539,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-rs-32-dev-main-mixed-0.json",
+      "replay-graph-ep4-rs-32-dev-main-mixed-1.json",
+      "replay-graph-ep4-rs-32-dev-main-mixed-2.json",
+      "replay-graph-ep4-rs-32-dev-main-mixed-3.json",
+      "replay-graph-ep4-rs-32-dev-main-mixed-4.json",
+      "replay-graph-ep4-rs-32-dev-main-mixed-5.json",
+      "replay-graph-ep4-rs-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19302.815450204824,
+      18951.441480786434,
+      20674.8021610039,
+      20096.88962703075,
+      16257.501330955727,
+      12873.49093558622,
+      15979.924672755627
+    ],
+    "decode_tps": 5362.984625462743,
+    "gain": -0.08425858896453942
+  },
+  {
+    "tag": "graph-rep2-4_5_6_7",
+    "start": 1796336056.3911934,
+    "ready_s": 43.212931871414185,
+    "variable": "指定层各 DP 完整复制专家到 TP 对",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20989.841338393304,
+    "p95": 57.82184354029596,
+    "errors": 0,
+    "pinned": [
+      0,
+      0
+    ],
+    "files": [
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-0.json",
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-1.json",
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-2.json",
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-3.json",
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-4.json",
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-5.json",
+      "replay-graph-rep2-4_5_6_7-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20229.095352965276,
+      18063.488290371217,
+      20989.841338393304,
+      22865.533315261757,
+      20720.413120507328,
+      23176.810877931428,
+      21274.799692184868
+    ],
+    "decode_tps": 5230.397220329221,
+    "gain": 0.01423772667202372
+  },
+  {
+    "tag": "graph-ep4-variable-256",
+    "start": 1796336112.3819191,
+    "ready_s": 43.285115003585815,
+    "variable": "四 rank 真热路径 variable-256",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21401.649017979616,
+    "p95": 54.193290043622255,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-variable-256-dev-main-mixed-0.json",
+      "replay-graph-ep4-variable-256-dev-main-mixed-1.json",
+      "replay-graph-ep4-variable-256-dev-main-mixed-2.json",
+      "replay-graph-ep4-variable-256-dev-main-mixed-3.json",
+      "replay-graph-ep4-variable-256-dev-main-mixed-4.json",
+      "replay-graph-ep4-variable-256-dev-main-mixed-5.json",
+      "replay-graph-ep4-variable-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19029.50598404682,
+      18885.492788101867,
+      17968.061617182935,
+      22645.58416942286,
+      21401.649017979616,
+      22041.990939131716,
+      21875.120037729543
+    ],
+    "decode_tps": 5513.819973665816,
+    "gain": 0.03413644234291002
+  },
+  {
+    "tag": "graph-ep4-rs-256",
+    "start": 1796336179.222797,
+    "ready_s": 36.31444025039673,
+    "variable": "四 rank 真热路径 rs-256",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19248.908188020512,
+    "p95": 63.6787697672844,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-rs-256-dev-main-mixed-0.json",
+      "replay-graph-ep4-rs-256-dev-main-mixed-1.json",
+      "replay-graph-ep4-rs-256-dev-main-mixed-2.json",
+      "replay-graph-ep4-rs-256-dev-main-mixed-3.json",
+      "replay-graph-ep4-rs-256-dev-main-mixed-4.json",
+      "replay-graph-ep4-rs-256-dev-main-mixed-5.json",
+      "replay-graph-ep4-rs-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17799.661301478045,
+      19248.908188020512,
+      18738.687047932766,
+      18565.228213067134,
+      20452.84470813605,
+      21270.1781730021,
+      21984.10500946857
+    ],
+    "decode_tps": 5252.678174822323,
+    "gain": -0.0698848758886883
+  },
+  {
+    "tag": "graph-rep2-0_1_2_3_4_5_6_7",
+    "start": 1796336229.3874838,
+    "ready_s": 44.27447748184204,
+    "variable": "指定层各 DP 完整复制专家到 TP 对",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 25436.177441465476,
+    "p95": 47.34742711298168,
+    "errors": 0,
+    "pinned": [
+      0,
+      0
+    ],
+    "files": [
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-0.json",
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-1.json",
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-2.json",
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-3.json",
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-4.json",
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-5.json",
+      "replay-graph-rep2-0_1_2_3_4_5_6_7-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      25436.177441465476,
+      22777.256105625573,
+      23930.092657334822,
+      27051.296266168938,
+      25020.55457296328,
+      27694.14317397597,
+      25719.15942560063
+    ],
+    "decode_tps": 6643.140492630348,
+    "gain": 0.2290865074939592
+  },
+  {
+    "tag": "graph-dp-96",
+    "start": 1796336285.5725176,
+    "ready_s": 43.27003860473633,
+    "variable": "按排队 Token 债务分发至 DP，单位 96",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 16590.43710222848,
+    "p95": 65.35095162689686,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-dp-96-dev-main-mixed-0.json",
+      "replay-graph-dp-96-dev-main-mixed-1.json",
+      "replay-graph-dp-96-dev-main-mixed-2.json",
+      "replay-graph-dp-96-dev-main-mixed-3.json",
+      "replay-graph-dp-96-dev-main-mixed-4.json",
+      "replay-graph-dp-96-dev-main-mixed-5.json",
+      "replay-graph-dp-96-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      15751.885989466813,
+      15442.085182671577,
+      18434.070197457804,
+      16590.43710222848,
+      16995.337106585263,
+      16831.440189594337,
+      16083.710140466615
+    ],
+    "decode_tps": 5447.592253045019,
+    "gain": -0.19834328712713234
+  },
+  {
+    "tag": "graph-ep4-variable-8192",
+    "start": 1796336341.8745873,
+    "ready_s": 36.28473782539368,
+    "variable": "四 rank 真热路径 variable-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21406.585108822474,
+    "p95": 53.41631178744137,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-variable-8192-dev-main-mixed-0.json",
+      "replay-graph-ep4-variable-8192-dev-main-mixed-1.json",
+      "replay-graph-ep4-variable-8192-dev-main-mixed-2.json",
+      "replay-graph-ep4-variable-8192-dev-main-mixed-3.json",
+      "replay-graph-ep4-variable-8192-dev-main-mixed-4.json",
+      "replay-graph-ep4-variable-8192-dev-main-mixed-5.json",
+      "replay-graph-ep4-variable-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19110.10279077109,
+      20186.13697317184,
+      21898.486381276016,
+      20654.670547645175,
+      21547.736759146817,
+      21406.585108822474,
+      21818.382221493164
+    ],
+    "decode_tps": 5450.001671052789,
+    "gain": 0.034374956273262924
+  },
+  {
+    "tag": "graph-ep4-rs-8192",
+    "start": 1796336391.032427,
+    "ready_s": 36.252713441848755,
+    "variable": "四 rank 真热路径 rs-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 22090.905090534423,
+    "p95": 51.31603870540857,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-rs-8192-dev-main-mixed-0.json",
+      "replay-graph-ep4-rs-8192-dev-main-mixed-1.json",
+      "replay-graph-ep4-rs-8192-dev-main-mixed-2.json",
+      "replay-graph-ep4-rs-8192-dev-main-mixed-3.json",
+      "replay-graph-ep4-rs-8192-dev-main-mixed-4.json",
+      "replay-graph-ep4-rs-8192-dev-main-mixed-5.json",
+      "replay-graph-ep4-rs-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19670.985986228516,
+      20712.40625382936,
+      19247.86115187682,
+      22090.905090534423,
+      22179.98693975654,
+      22708.51133228688,
+      22138.53974712856
+    ],
+    "decode_tps": 4933.857344644619,
+    "gain": 0.06744157794887484
+  },
+  {
+    "tag": "graph-adaptive",
+    "start": 1796336441.32639,
+    "ready_s": 36.24890685081482,
+    "variable": "EP4 自适应分发或只打包 Top-K 元数据",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20208.301894448858,
+    "p95": 61.48502975702286,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-adaptive-dev-main-mixed-0.json",
+      "replay-graph-adaptive-dev-main-mixed-1.json",
+      "replay-graph-adaptive-dev-main-mixed-2.json",
+      "replay-graph-adaptive-dev-main-mixed-3.json",
+      "replay-graph-adaptive-dev-main-mixed-4.json",
+      "replay-graph-adaptive-dev-main-mixed-5.json",
+      "replay-graph-adaptive-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18826.75882862499,
+      21168.149500914682,
+      19431.90234459148,
+      19970.8354669087,
+      20917.734111742582,
+      21650.672213196878,
+      20208.301894448858
+    ],
+    "decode_tps": 5402.200410130777,
+    "gain": -0.023526579220124022
+  },
+  {
+    "tag": "graph-dp-48",
+    "start": 1796336490.914979,
+    "ready_s": 36.215080976486206,
+    "variable": "按排队 Token 债务分发至 DP，单位 48",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 17565.677586880505,
+    "p95": 63.736714283004396,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-dp-48-dev-main-mixed-0.json",
+      "replay-graph-dp-48-dev-main-mixed-1.json",
+      "replay-graph-dp-48-dev-main-mixed-2.json",
+      "replay-graph-dp-48-dev-main-mixed-3.json",
+      "replay-graph-dp-48-dev-main-mixed-4.json",
+      "replay-graph-dp-48-dev-main-mixed-5.json",
+      "replay-graph-dp-48-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      13310.592608118162,
+      19379.74123819449,
+      18139.81663164436,
+      18245.142711501932,
+      17565.677586880505,
+      16793.275160772675,
+      16703.234918905666
+    ],
+    "decode_tps": 5214.826344759266,
+    "gain": -0.1512192676471591
+  },
+  {
+    "tag": "graph-ep4-pad-32",
+    "start": 1796336540.9485276,
+    "ready_s": 36.24970817565918,
+    "variable": "四 rank 真热路径 pad-32",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20779.88132668651,
+    "p95": 65.3078951407224,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-pad-32-dev-main-mixed-0.json",
+      "replay-graph-ep4-pad-32-dev-main-mixed-1.json",
+      "replay-graph-ep4-pad-32-dev-main-mixed-2.json",
+      "replay-graph-ep4-pad-32-dev-main-mixed-3.json",
+      "replay-graph-ep4-pad-32-dev-main-mixed-4.json",
+      "replay-graph-ep4-pad-32-dev-main-mixed-5.json",
+      "replay-graph-ep4-pad-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20779.88132668651,
+      21150.325340586434,
+      19912.99121064505,
+      19748.863723961862,
+      21276.885474241066,
+      19538.270970247504,
+      20881.013322489584
+    ],
+    "decode_tps": 5673.253668314327,
+    "gain": 0.0040923729491246785
+  },
+  {
+    "tag": "graph-ep4-duplex-256",
+    "start": 1796336590.063811,
+    "ready_s": 36.25720930099487,
+    "variable": "四 rank 真热路径 duplex-256",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20874.1279409813,
+    "p95": 65.63753946684301,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-duplex-256-dev-main-mixed-0.json",
+      "replay-graph-ep4-duplex-256-dev-main-mixed-1.json",
+      "replay-graph-ep4-duplex-256-dev-main-mixed-2.json",
+      "replay-graph-ep4-duplex-256-dev-main-mixed-3.json",
+      "replay-graph-ep4-duplex-256-dev-main-mixed-4.json",
+      "replay-graph-ep4-duplex-256-dev-main-mixed-5.json",
+      "replay-graph-ep4-duplex-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19356.571335334604,
+      20874.1279409813,
+      19319.248029316954,
+      21052.01087875806,
+      22339.44692238761,
+      19266.000766775305,
+      22093.6360699076
+    ],
+    "decode_tps": 5231.947593669845,
+    "gain": 0.008646407936232281
+  },
+  {
+    "tag": "graph-tiles-verified",
+    "start": 1796336641.5959096,
+    "ready_s": 37.279292345047,
+    "variable": "形状分块表 verified",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19261.91482914943,
+    "p95": 64.55148556269705,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-tiles-verified-dev-main-mixed-0.json",
+      "replay-graph-tiles-verified-dev-main-mixed-1.json",
+      "replay-graph-tiles-verified-dev-main-mixed-2.json",
+      "replay-graph-tiles-verified-dev-main-mixed-3.json",
+      "replay-graph-tiles-verified-dev-main-mixed-4.json",
+      "replay-graph-tiles-verified-dev-main-mixed-5.json",
+      "replay-graph-tiles-verified-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      5133.194522103966,
+      18059.86377538029,
+      19031.35245052223,
+      21543.76314773184,
+      19261.91482914943,
+      21052.66462423125,
+      22099.463079711066
+    ],
+    "decode_tps": 5242.349829035312,
+    "gain": -0.06925638966444503
+  },
+  {
+    "tag": "graph-metadata",
+    "start": 1796336696.2096272,
+    "ready_s": 36.31402277946472,
+    "variable": "EP4 自适应分发或只打包 Top-K 元数据",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20845.63637457755,
+    "p95": 64.41717748530209,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-metadata-dev-main-mixed-0.json",
+      "replay-graph-metadata-dev-main-mixed-1.json",
+      "replay-graph-metadata-dev-main-mixed-2.json",
+      "replay-graph-metadata-dev-main-mixed-3.json",
+      "replay-graph-metadata-dev-main-mixed-4.json",
+      "replay-graph-metadata-dev-main-mixed-5.json",
+      "replay-graph-metadata-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17387.189660937893,
+      21024.83484832798,
+      22371.579528422626,
+      21936.571027841524,
+      20531.4974664593,
+      20845.63637457755,
+      17792.673162250594
+    ],
+    "decode_tps": 4647.067522171543,
+    "gain": 0.007269683783210246
+  },
+  {
+    "tag": "graph-dp-192",
+    "start": 1796336746.211074,
+    "ready_s": 36.25085091590881,
+    "variable": "按排队 Token 债务分发至 DP，单位 192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 17960.95888665503,
+    "p95": 67.61545506305993,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-dp-192-dev-main-mixed-0.json",
+      "replay-graph-dp-192-dev-main-mixed-1.json",
+      "replay-graph-dp-192-dev-main-mixed-2.json",
+      "replay-graph-dp-192-dev-main-mixed-3.json",
+      "replay-graph-dp-192-dev-main-mixed-4.json",
+      "replay-graph-dp-192-dev-main-mixed-5.json",
+      "replay-graph-dp-192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17960.95888665503,
+      20369.73334125221,
+      19944.863405622134,
+      19480.073418693744,
+      17689.173805835875,
+      15756.326263212935,
+      17181.04893577303
+    ],
+    "decode_tps": 5449.770327442585,
+    "gain": -0.13211911341464666
+  },
+  {
+    "tag": "graph-ep4-pad-256",
+    "start": 1796336795.6634588,
+    "ready_s": 36.284241676330566,
+    "variable": "四 rank 真热路径 pad-256",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20146.617992194726,
+    "p95": 65.89955170638859,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-pad-256-dev-main-mixed-0.json",
+      "replay-graph-ep4-pad-256-dev-main-mixed-1.json",
+      "replay-graph-ep4-pad-256-dev-main-mixed-2.json",
+      "replay-graph-ep4-pad-256-dev-main-mixed-3.json",
+      "replay-graph-ep4-pad-256-dev-main-mixed-4.json",
+      "replay-graph-ep4-pad-256-dev-main-mixed-5.json",
+      "replay-graph-ep4-pad-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18073.98891537503,
+      20338.302310921998,
+      21331.69733261586,
+      20146.617992194726,
+      18079.283829877586,
+      19250.723921020137,
+      20825.074316167866
+    ],
+    "decode_tps": 5580.260751808883,
+    "gain": -0.026507170630315158
+  },
+  {
+    "tag": "graph-ep4-duplex-8192",
+    "start": 1796336845.5840514,
+    "ready_s": 36.256083488464355,
+    "variable": "四 rank 真热路径 duplex-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21207.213520651105,
+    "p95": 54.17882362380624,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-0.json",
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-1.json",
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-2.json",
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-3.json",
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-4.json",
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-5.json",
+      "replay-graph-ep4-duplex-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20681.52176370335,
+      21213.433132389153,
+      20556.74213842277,
+      21758.108120149067,
+      22116.400193059442,
+      18553.226837102353,
+      21207.213520651105
+    ],
+    "decode_tps": 4826.775445339998,
+    "gain": 0.02474123951047602
+  },
+  {
+    "tag": "dp-audit",
+    "start": 1796336895.554456,
+    "ready_s": 36.250261068344116,
+    "variable": "原生或同口径复测 dp-audit",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 5,
+    "tps": 16056.745249498836,
+    "p95": 71.51787686161697,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-dp-audit-dev-main-mixed-0.json",
+      "replay-dp-audit-dev-main-mixed-1.json",
+      "replay-dp-audit-dev-main-mixed-2.json",
+      "replay-dp-audit-dev-main-mixed-3.json",
+      "replay-dp-audit-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      13099.204690267225,
+      17744.27023128129,
+      15858.27776308339,
+      17067.900302591923,
+      16056.745249498836
+    ],
+    "decode_tps": 5280.181418615265,
+    "gain": -0.2241314959434515
+  },
+  {
+    "tag": "graph-ep4-pad-8192",
+    "start": 1796336942.5053403,
+    "ready_s": 36.29263639450073,
+    "variable": "四 rank 真热路径 pad-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21352.89884718743,
+    "p95": 55.05611249245703,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-ep4-pad-8192-dev-main-mixed-0.json",
+      "replay-graph-ep4-pad-8192-dev-main-mixed-1.json",
+      "replay-graph-ep4-pad-8192-dev-main-mixed-2.json",
+      "replay-graph-ep4-pad-8192-dev-main-mixed-3.json",
+      "replay-graph-ep4-pad-8192-dev-main-mixed-4.json",
+      "replay-graph-ep4-pad-8192-dev-main-mixed-5.json",
+      "replay-graph-ep4-pad-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20506.254947763024,
+      21163.03584119091,
+      21352.89884718743,
+      20132.326124038063,
+      22162.32060366545,
+      22228.535540854515,
+      22743.07001077277
+    ],
+    "decode_tps": 5420.022964724794,
+    "gain": 0.03178081413200484
+  },
+  {
+    "tag": "graph-calibrated-rs",
+    "start": 1796337003.1183238,
+    "ready_s": 36.234620809555054,
+    "variable": "按两套独立形状实测选择 NCCL 返回",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19413.729488832196,
+    "p95": 64.60148394107819,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-calibrated-rs-dev-main-mixed-0.json",
+      "replay-graph-calibrated-rs-dev-main-mixed-1.json",
+      "replay-graph-calibrated-rs-dev-main-mixed-2.json",
+      "replay-graph-calibrated-rs-dev-main-mixed-3.json",
+      "replay-graph-calibrated-rs-dev-main-mixed-4.json",
+      "replay-graph-calibrated-rs-dev-main-mixed-5.json",
+      "replay-graph-calibrated-rs-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18621.503291812554,
+      20524.291378201255,
+      16933.198612964523,
+      20077.76828146002,
+      19413.729488832196,
+      19361.787460935062,
+      20940.092831790033
+    ],
+    "decode_tps": 4717.357833277632,
+    "gain": -0.06192064315594281
+  },
+  {
+    "tag": "H1dev-0-graph-A",
+    "start": 1796337284.5065467,
+    "ready_s": 42.289711713790894,
+    "variable": "原生或同口径复测 H1dev-0-graph-A",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20040.86888540451,
+    "p95": 65.21513075567782,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H1dev-0-graph-A-dev-main-mixed-0.json",
+      "replay-H1dev-0-graph-A-dev-main-mixed-1.json",
+      "replay-H1dev-0-graph-A-dev-main-mixed-2.json",
+      "replay-H1dev-0-graph-A-dev-main-mixed-3.json",
+      "replay-H1dev-0-graph-A-dev-main-mixed-4.json",
+      "replay-H1dev-0-graph-A-dev-main-mixed-5.json",
+      "replay-H1dev-0-graph-A-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17943.363456781168,
+      21447.677902019208,
+      19722.129147055322,
+      21900.512824910118,
+      20040.86888540451,
+      20269.727975645274,
+      18431.66126762416
+    ],
+    "gain": -0.03161701076390022
+  },
+  {
+    "tag": "H1dev-1-graph-ep4-variable-8192",
+    "start": 1796337336.0907757,
+    "ready_s": 36.191123247146606,
+    "variable": "原生或同口径复测 H1dev-1-graph-ep4-variable-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20041.180896964805,
+    "p95": 63.74394744634629,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-0.json",
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-1.json",
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-2.json",
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-3.json",
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-4.json",
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-5.json",
+      "replay-H1dev-1-graph-ep4-variable-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18240.361646376354,
+      21602.53874745806,
+      20735.21829455529,
+      18240.653194896175,
+      21854.934933121334,
+      19285.612863405207,
+      20041.180896964805
+    ],
+    "gain": -0.03160193423756985
+  },
+  {
+    "tag": "H1dev-2-graph-ep4-rs-8192",
+    "start": 1796337381.3951342,
+    "ready_s": 36.20316982269287,
+    "variable": "原生或同口径复测 H1dev-2-graph-ep4-rs-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20867.449468356663,
+    "p95": 55.57679394260049,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-0.json",
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-1.json",
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-2.json",
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-3.json",
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-4.json",
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-5.json",
+      "replay-H1dev-2-graph-ep4-rs-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19032.354120101132,
+      20867.449468356663,
+      21400.59646539108,
+      21531.74840729675,
+      21981.135919083765,
+      20370.122834674516,
+      17296.890878614995
+    ],
+    "gain": 0.008323701404855832
+  },
+  {
+    "tag": "H1dev-3-graph-A",
+    "start": 1796337426.556756,
+    "ready_s": 37.213093280792236,
+    "variable": "原生或同口径复测 H1dev-3-graph-A",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20891.225836604564,
+    "p95": 55.68881602957845,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H1dev-3-graph-A-dev-main-mixed-0.json",
+      "replay-H1dev-3-graph-A-dev-main-mixed-1.json",
+      "replay-H1dev-3-graph-A-dev-main-mixed-2.json",
+      "replay-H1dev-3-graph-A-dev-main-mixed-3.json",
+      "replay-H1dev-3-graph-A-dev-main-mixed-4.json",
+      "replay-H1dev-3-graph-A-dev-main-mixed-5.json",
+      "replay-H1dev-3-graph-A-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20031.33905934303,
+      21207.30825696607,
+      20891.225836604564,
+      20443.796026648706,
+      20546.85286026314,
+      22029.276523987897,
+      22071.273414946805
+    ],
+    "gain": 0.00947258525259409
+  },
+  {
+    "tag": "H1dev-4-graph-ep4-rs-8192",
+    "start": 1796337472.5500875,
+    "ready_s": 36.25166940689087,
+    "variable": "原生或同口径复测 H1dev-4-graph-ep4-rs-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19450.437832915006,
+    "p95": 65.98543217405677,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-0.json",
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-1.json",
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-2.json",
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-3.json",
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-4.json",
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-5.json",
+      "replay-H1dev-4-graph-ep4-rs-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18499.728754970223,
+      19208.87563161763,
+      16486.30627634279,
+      22209.453542800053,
+      21910.127468863848,
+      19450.437832915006,
+      20658.147142100283
+    ],
+    "gain": -0.06014688094153564
+  },
+  {
+    "tag": "H1dev-5-graph-ep4-variable-8192",
+    "start": 1796337517.7022386,
+    "ready_s": 36.27698564529419,
+    "variable": "原生或同口径复测 H1dev-5-graph-ep4-variable-8192",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20885.47031000339,
+    "p95": 55.29579543508589,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-0.json",
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-1.json",
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-2.json",
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-3.json",
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-4.json",
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-5.json",
+      "replay-H1dev-5-graph-ep4-variable-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19392.70929891817,
+      21264.275088801773,
+      20782.955934307705,
+      21365.077344597903,
+      20688.441338308246,
+      20885.47031000339,
+      21087.138638253335
+    ],
+    "gain": 0.009194475850923922
+  },
+  {
+    "tag": "graph-slot-hot",
+    "start": 1796338271.6952496,
+    "ready_s": 37.283172607421875,
+    "variable": "只改变同设备的专家权重顺序",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "SlotHot",
+    "n": 7,
+    "tps": 18455.955923924823,
+    "p95": 66.91697537899017,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-slot-hot-dev-main-mixed-0.json",
+      "replay-graph-slot-hot-dev-main-mixed-1.json",
+      "replay-graph-slot-hot-dev-main-mixed-2.json",
+      "replay-graph-slot-hot-dev-main-mixed-3.json",
+      "replay-graph-slot-hot-dev-main-mixed-4.json",
+      "replay-graph-slot-hot-dev-main-mixed-5.json",
+      "replay-graph-slot-hot-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16801.49000916075,
+      20853.829956146597,
+      20559.295836044894,
+      18455.955923924823,
+      18430.33792235326,
+      16140.674818258243,
+      19856.538776698082
+    ],
+    "decode_tps": 4749.486324227544,
+    "gain": -0.10820065392293088
+  },
+  {
+    "tag": "graph-slot-pair",
+    "start": 1796338504.344557,
+    "ready_s": 43.295756101608276,
+    "variable": "只改变同设备的专家权重顺序",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "SlotPair",
+    "n": 7,
+    "tps": 21168.72310023059,
+    "p95": 54.901742143556476,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-slot-pair-dev-main-mixed-0.json",
+      "replay-graph-slot-pair-dev-main-mixed-1.json",
+      "replay-graph-slot-pair-dev-main-mixed-2.json",
+      "replay-graph-slot-pair-dev-main-mixed-3.json",
+      "replay-graph-slot-pair-dev-main-mixed-4.json",
+      "replay-graph-slot-pair-dev-main-mixed-5.json",
+      "replay-graph-slot-pair-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19294.591713894246,
+      21335.56635606505,
+      19956.19783742389,
+      19839.851570908002,
+      21658.155941944,
+      21287.142050088394,
+      21168.72310023059
+    ],
+    "decode_tps": 4798.989965001329,
+    "gain": 0.02288136663785223
+  },
+  {
+    "tag": "graph-stride-8192",
+    "start": 1796338561.0782003,
+    "ready_s": 36.24849510192871,
+    "variable": "按前向下游步幅打包 EP4 输入",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20142.263436799694,
+    "p95": 64.94319518096745,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-stride-8192-dev-main-mixed-0.json",
+      "replay-graph-stride-8192-dev-main-mixed-1.json",
+      "replay-graph-stride-8192-dev-main-mixed-2.json",
+      "replay-graph-stride-8192-dev-main-mixed-3.json",
+      "replay-graph-stride-8192-dev-main-mixed-4.json",
+      "replay-graph-stride-8192-dev-main-mixed-5.json",
+      "replay-graph-stride-8192-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      21190.657198371267,
+      20142.263436799694,
+      19238.4958338242,
+      20135.7104587935,
+      21646.781427047637,
+      21542.222921323988,
+      19842.16921019069
+    ],
+    "decode_tps": 5664.134737755534,
+    "gain": -0.026717584529749705
+  },
+  {
+    "tag": "course-eager-control",
+    "start": 1796338610.1453888,
+    "ready_s": 42.202300786972046,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 5,
+    "tps": 10580.045398644505,
+    "p95": 56.71942410990596,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-course-eager-control-dev-main-mixed-0.json",
+      "replay-course-eager-control-dev-main-mixed-1.json",
+      "replay-course-eager-control-dev-main-mixed-2.json",
+      "replay-course-eager-control-dev-main-mixed-3.json",
+      "replay-course-eager-control-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      10633.662183863387,
+      10608.466892746024,
+      10494.204125339167,
+      10580.045398644505,
+      9913.586718232198
+    ],
+    "decode_tps": 1257.1481632050377,
+    "gain": 0.0
+  },
+  {
+    "tag": "graph-nccl-channels4",
+    "start": 1796338682.961165,
+    "ready_s": 43.27558088302612,
+    "variable": "只改变 NCCL 协议或通道",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20212.229267987037,
+    "p95": 62.58923267014324,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-nccl-channels4-dev-main-mixed-0.json",
+      "replay-graph-nccl-channels4-dev-main-mixed-1.json",
+      "replay-graph-nccl-channels4-dev-main-mixed-2.json",
+      "replay-graph-nccl-channels4-dev-main-mixed-3.json",
+      "replay-graph-nccl-channels4-dev-main-mixed-4.json",
+      "replay-graph-nccl-channels4-dev-main-mixed-5.json",
+      "replay-graph-nccl-channels4-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20041.345596247364,
+      20111.87193716767,
+      20212.229267987037,
+      18515.711290319745,
+      20758.18505252524,
+      20276.92528400294,
+      21479.74191287434
+    ],
+    "decode_tps": 5595.402354508598,
+    "gain": -0.023336806922899966
+  },
+  {
+    "tag": "graph-sparse-0",
+    "start": 1796338739.473778,
+    "ready_s": 36.29609298706055,
+    "variable": "跳过无路由 SwiGLU 行",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21633.924697537463,
+    "p95": 60.12685461901128,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-sparse-0-dev-main-mixed-0.json",
+      "replay-graph-sparse-0-dev-main-mixed-1.json",
+      "replay-graph-sparse-0-dev-main-mixed-2.json",
+      "replay-graph-sparse-0-dev-main-mixed-3.json",
+      "replay-graph-sparse-0-dev-main-mixed-4.json",
+      "replay-graph-sparse-0-dev-main-mixed-5.json",
+      "replay-graph-sparse-0-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18755.80647385577,
+      21752.689369998334,
+      20197.24824190241,
+      22016.564362318626,
+      21633.924697537463,
+      20546.90245477886,
+      21977.334725345358
+    ],
+    "decode_tps": 5376.971521420945,
+    "gain": 0.04536009827236365
+  },
+  {
+    "tag": "graph-small-8",
+    "start": 1796338788.6913726,
+    "ready_s": 35.25360631942749,
+    "variable": "小批次专家本地对齐内核",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20654.367262405907,
+    "p95": 60.70929719135165,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-small-8-dev-main-mixed-0.json",
+      "replay-graph-small-8-dev-main-mixed-1.json",
+      "replay-graph-small-8-dev-main-mixed-2.json",
+      "replay-graph-small-8-dev-main-mixed-3.json",
+      "replay-graph-small-8-dev-main-mixed-4.json",
+      "replay-graph-small-8-dev-main-mixed-5.json",
+      "replay-graph-small-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18910.449627369355,
+      19557.58598703852,
+      19198.849127309863,
+      21375.39281090848,
+      22267.27709990604,
+      20654.367262405907,
+      22962.541694040192
+    ],
+    "decode_tps": 5281.845881411218,
+    "gain": -0.0019725180221317196
+  },
+  {
+    "tag": "graph-stride-256",
+    "start": 1796338891.644952,
+    "ready_s": 36.25584816932678,
+    "variable": "按前向下游步幅打包 EP4 输入",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20621.826804668188,
+    "p95": 60.69843638688326,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-stride-256-dev-main-mixed-0.json",
+      "replay-graph-stride-256-dev-main-mixed-1.json",
+      "replay-graph-stride-256-dev-main-mixed-2.json",
+      "replay-graph-stride-256-dev-main-mixed-3.json",
+      "replay-graph-stride-256-dev-main-mixed-4.json",
+      "replay-graph-stride-256-dev-main-mixed-5.json",
+      "replay-graph-stride-256-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20621.826804668188,
+      20149.680212116902,
+      22398.96461910573,
+      22000.156548636125,
+      20569.207459567286,
+      20596.130388665977,
+      20924.17104141433
+    ],
+    "decode_tps": 4814.894023743294,
+    "gain": -0.003544886262019431
+  },
+  {
+    "tag": "graph-nccl-channels2",
+    "start": 1796338995.5294764,
+    "ready_s": 44.33265471458435,
+    "variable": "只改变 NCCL 协议或通道",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20644.692418470342,
+    "p95": 61.912157433107495,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-nccl-channels2-dev-main-mixed-0.json",
+      "replay-graph-nccl-channels2-dev-main-mixed-1.json",
+      "replay-graph-nccl-channels2-dev-main-mixed-2.json",
+      "replay-graph-nccl-channels2-dev-main-mixed-3.json",
+      "replay-graph-nccl-channels2-dev-main-mixed-4.json",
+      "replay-graph-nccl-channels2-dev-main-mixed-5.json",
+      "replay-graph-nccl-channels2-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20239.05792923202,
+      21791.32466651635,
+      21653.022878317002,
+      20248.20502351978,
+      21642.242348096912,
+      20571.168475129252,
+      20644.692418470342
+    ],
+    "decode_tps": 4801.467662449327,
+    "gain": -0.0024400104419608493
+  },
+  {
+    "tag": "graph-sparse-32",
+    "start": 1796339053.1123886,
+    "ready_s": 36.230295181274414,
+    "variable": "跳过无路由 SwiGLU 行",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21024.840545832114,
+    "p95": 57.514183316379786,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-sparse-32-dev-main-mixed-0.json",
+      "replay-graph-sparse-32-dev-main-mixed-1.json",
+      "replay-graph-sparse-32-dev-main-mixed-2.json",
+      "replay-graph-sparse-32-dev-main-mixed-3.json",
+      "replay-graph-sparse-32-dev-main-mixed-4.json",
+      "replay-graph-sparse-32-dev-main-mixed-5.json",
+      "replay-graph-sparse-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19424.40816623373,
+      19612.066010041995,
+      21024.840545832114,
+      21857.881814087275,
+      21478.31080272293,
+      22295.616588869434,
+      20863.899270082056
+    ],
+    "decode_tps": 5467.611014484059,
+    "gain": 0.015928902704075654
+  },
+  {
+    "tag": "graph-small-32",
+    "start": 1796339102.4874766,
+    "ready_s": 36.31678605079651,
+    "variable": "小批次专家本地对齐内核",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18657.229052094335,
+    "p95": 65.86708375252783,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-small-32-dev-main-mixed-0.json",
+      "replay-graph-small-32-dev-main-mixed-1.json",
+      "replay-graph-small-32-dev-main-mixed-2.json",
+      "replay-graph-small-32-dev-main-mixed-3.json",
+      "replay-graph-small-32-dev-main-mixed-4.json",
+      "replay-graph-small-32-dev-main-mixed-5.json",
+      "replay-graph-small-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20080.655616894455,
+      18114.924059089397,
+      18574.14215149075,
+      18657.229052094335,
+      19327.010379385483,
+      17825.390854091915,
+      21760.032727044494
+    ],
+    "decode_tps": 5201.262315615909,
+    "gain": -0.09847505396894674
+  },
+  {
+    "tag": "graph-stride-32",
+    "start": 1796339206.5109212,
+    "ready_s": 36.233115434646606,
+    "variable": "按前向下游步幅打包 EP4 输入",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19053.920461814603,
+    "p95": 65.32082334160805,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-stride-32-dev-main-mixed-0.json",
+      "replay-graph-stride-32-dev-main-mixed-1.json",
+      "replay-graph-stride-32-dev-main-mixed-2.json",
+      "replay-graph-stride-32-dev-main-mixed-3.json",
+      "replay-graph-stride-32-dev-main-mixed-4.json",
+      "replay-graph-stride-32-dev-main-mixed-5.json",
+      "replay-graph-stride-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18855.347914177626,
+      20666.837498468343,
+      20796.01173288626,
+      19053.920461814603,
+      16058.06507596111,
+      21280.07173832581,
+      19027.935202578552
+    ],
+    "decode_tps": 5306.1694250264645,
+    "gain": -0.07930676264655967
+  },
+  {
+    "tag": "course-decode-control",
+    "start": 1796339255.9658816,
+    "ready_s": 42.276124000549316,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": true,
+    "baseline": "course-decode-control",
+    "config": "A",
+    "n": 5,
+    "tps": 17276.024599518558,
+    "p95": 73.17983382381499,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-course-decode-control-dev-main-mixed-0.json",
+      "replay-course-decode-control-dev-main-mixed-1.json",
+      "replay-course-decode-control-dev-main-mixed-2.json",
+      "replay-course-decode-control-dev-main-mixed-3.json",
+      "replay-course-decode-control-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      17249.827390252918,
+      15567.6868693659,
+      17276.024599518558,
+      18758.733625617322,
+      18258.844657821435
+    ],
+    "decode_tps": 4293.7808373209955,
+    "gain": 0.0
+  },
+  {
+    "tag": "graph-repfix-plain-8",
+    "start": 1796339312.3706565,
+    "ready_s": 46.30175280570984,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18751.58527273736,
+    "p95": 65.14604459516704,
+    "errors": 0,
+    "pinned": [
+      9,
+      11
+    ],
+    "files": [
+      "replay-graph-repfix-plain-8-dev-main-mixed-0.json",
+      "replay-graph-repfix-plain-8-dev-main-mixed-1.json",
+      "replay-graph-repfix-plain-8-dev-main-mixed-2.json",
+      "replay-graph-repfix-plain-8-dev-main-mixed-3.json",
+      "replay-graph-repfix-plain-8-dev-main-mixed-4.json",
+      "replay-graph-repfix-plain-8-dev-main-mixed-5.json",
+      "replay-graph-repfix-plain-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20212.68828819218,
+      18751.58527273736,
+      22512.800776737135,
+      19971.68193539661,
+      16645.02617456811,
+      15470.463450895559,
+      15678.696611446547
+    ],
+    "decode_tps": 5709.056657813606,
+    "gain": -0.09391572275821969
+  },
+  {
+    "tag": "graph-sparse-128",
+    "start": 1796339371.8408477,
+    "ready_s": 36.28270387649536,
+    "variable": "跳过无路由 SwiGLU 行",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18597.855395699695,
+    "p95": 67.18666004016995,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-sparse-128-dev-main-mixed-0.json",
+      "replay-graph-sparse-128-dev-main-mixed-1.json",
+      "replay-graph-sparse-128-dev-main-mixed-2.json",
+      "replay-graph-sparse-128-dev-main-mixed-3.json",
+      "replay-graph-sparse-128-dev-main-mixed-4.json",
+      "replay-graph-sparse-128-dev-main-mixed-5.json",
+      "replay-graph-sparse-128-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18597.855395699695,
+      17957.462738457427,
+      18185.246726049547,
+      19803.153908408156,
+      18142.247083985447,
+      19135.138863986504,
+      21423.25303090003
+    ],
+    "decode_tps": 5440.588963965558,
+    "gain": -0.10134401335339704
+  },
+  {
+    "tag": "graph-small-128",
+    "start": 1796339421.1060314,
+    "ready_s": 37.272473096847534,
+    "variable": "小批次专家本地对齐内核",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19948.821521526763,
+    "p95": 64.18043407611549,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-small-128-dev-main-mixed-0.json",
+      "replay-graph-small-128-dev-main-mixed-1.json",
+      "replay-graph-small-128-dev-main-mixed-2.json",
+      "replay-graph-small-128-dev-main-mixed-3.json",
+      "replay-graph-small-128-dev-main-mixed-4.json",
+      "replay-graph-small-128-dev-main-mixed-5.json",
+      "replay-graph-small-128-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19093.27471974369,
+      9361.202246106845,
+      19485.648974125863,
+      19948.821521526763,
+      23174.579841329294,
+      20407.797633041904,
+      21571.121984922593
+    ],
+    "decode_tps": 4535.183784013084,
+    "gain": -0.03606477707048761
+  },
+  {
+    "tag": "graph-repfix-tree-8",
+    "start": 1796339646.889222,
+    "ready_s": 46.30507183074951,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21424.94507705461,
+    "p95": 55.10046002455056,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-tree-8-dev-main-mixed-0.json",
+      "replay-graph-repfix-tree-8-dev-main-mixed-1.json",
+      "replay-graph-repfix-tree-8-dev-main-mixed-2.json",
+      "replay-graph-repfix-tree-8-dev-main-mixed-3.json",
+      "replay-graph-repfix-tree-8-dev-main-mixed-4.json",
+      "replay-graph-repfix-tree-8-dev-main-mixed-5.json",
+      "replay-graph-repfix-tree-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20466.776750867124,
+      21424.94507705461,
+      19521.43493815514,
+      21683.815473429728,
+      22215.555271640773,
+      22129.822704307415,
+      21092.729385180402
+    ],
+    "decode_tps": 5720.124258811651,
+    "gain": 0.03526211745477559
+  },
+  {
+    "tag": "graph-fusion-16-64-512",
+    "start": 1796339830.4446466,
+    "ready_s": 36.23888945579529,
+    "variable": "合并第一层专家 GEMM 与 SwiGLU",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 8694.927773634721,
+    "p95": 357.5792046263814,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-fusion-16-64-512-dev-main-mixed-0.json",
+      "replay-graph-fusion-16-64-512-dev-main-mixed-1.json",
+      "replay-graph-fusion-16-64-512-dev-main-mixed-2.json",
+      "replay-graph-fusion-16-64-512-dev-main-mixed-3.json",
+      "replay-graph-fusion-16-64-512-dev-main-mixed-4.json",
+      "replay-graph-fusion-16-64-512-dev-main-mixed-5.json",
+      "replay-graph-fusion-16-64-512-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      2830.080539212728,
+      6375.267744809794,
+      23486.488690632224,
+      5665.05347707506,
+      8694.927773634721,
+      9285.948596841286,
+      21666.343568805838
+    ],
+    "decode_tps": 2335.3042606848107,
+    "gain": -0.579857530291186
+  },
+  {
+    "tag": "graph-repfix-treecfg-8",
+    "start": 1796340012.4081151,
+    "ready_s": 38.25503969192505,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 3840.350429704171,
+    "p95": 87.73307171650231,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-0.json",
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-1.json",
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-2.json",
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-3.json",
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-4.json",
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-5.json",
+      "replay-graph-repfix-treecfg-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      2126.318245079826,
+      18937.141903406242,
+      3840.350429704171,
+      17594.442275659243,
+      2079.696026729916,
+      3664.93713749767,
+      15598.044602175194
+    ],
+    "decode_tps": 5499.681172606458,
+    "gain": -0.8144326950045808
+  },
+  {
+    "tag": "graph-fusion-32-16-512",
+    "start": 1796340124.088109,
+    "ready_s": 36.29155874252319,
+    "variable": "合并第一层专家 GEMM 与 SwiGLU",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 8006.856165309276,
+    "p95": 426.5200716909021,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-fusion-32-16-512-dev-main-mixed-0.json",
+      "replay-graph-fusion-32-16-512-dev-main-mixed-1.json",
+      "replay-graph-fusion-32-16-512-dev-main-mixed-2.json",
+      "replay-graph-fusion-32-16-512-dev-main-mixed-3.json",
+      "replay-graph-fusion-32-16-512-dev-main-mixed-4.json",
+      "replay-graph-fusion-32-16-512-dev-main-mixed-5.json",
+      "replay-graph-fusion-32-16-512-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      2328.2328174589716,
+      3698.876796446491,
+      5039.961456874853,
+      8470.499609686149,
+      21657.295210079967,
+      8006.856165309276,
+      21787.754729047036
+    ],
+    "decode_tps": 1836.0818977867564,
+    "gain": -0.6131054321006707
+  },
+  {
+    "tag": "graph-hier-list",
+    "start": 1796340200.3189266,
+    "ready_s": 37.23897457122803,
+    "variable": "TP 对内共享副本并重构四个原属 rank 的部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19424.223438925077,
+    "p95": 64.3364679068327,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-hier-list-dev-main-mixed-0.json",
+      "replay-graph-hier-list-dev-main-mixed-1.json",
+      "replay-graph-hier-list-dev-main-mixed-2.json",
+      "replay-graph-hier-list-dev-main-mixed-3.json",
+      "replay-graph-hier-list-dev-main-mixed-4.json",
+      "replay-graph-hier-list-dev-main-mixed-5.json",
+      "replay-graph-hier-list-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16859.20280027758,
+      19424.223438925077,
+      20646.37288831374,
+      14799.54109640305,
+      13939.861691352811,
+      21062.256115019525,
+      20197.22150228834
+    ],
+    "decode_tps": 5515.316676781743,
+    "gain": -0.06141357119125168
+  },
+  {
+    "tag": "graph-repfix-treecfg-1",
+    "start": 1796340297.8583496,
+    "ready_s": 37.306695222854614,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19764.115591352653,
+    "p95": 65.16699157655239,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-0.json",
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-1.json",
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-2.json",
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-3.json",
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-4.json",
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-5.json",
+      "replay-graph-repfix-treecfg-1-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19340.284944097104,
+      19297.96532725618,
+      19365.83308693151,
+      19764.115591352653,
+      21479.384775822517,
+      20020.432194466182,
+      19786.451457455296
+    ],
+    "decode_tps": 5304.631879198765,
+    "gain": -0.044989843234754745
+  },
+  {
+    "tag": "graph-hier-packet",
+    "start": 1796340404.9928842,
+    "ready_s": 37.272940158843994,
+    "variable": "TP 对内共享副本并重构四个原属 rank 的部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18723.191877052624,
+    "p95": 64.59744591265917,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-hier-packet-dev-main-mixed-0.json",
+      "replay-graph-hier-packet-dev-main-mixed-1.json",
+      "replay-graph-hier-packet-dev-main-mixed-2.json",
+      "replay-graph-hier-packet-dev-main-mixed-3.json",
+      "replay-graph-hier-packet-dev-main-mixed-4.json",
+      "replay-graph-hier-packet-dev-main-mixed-5.json",
+      "replay-graph-hier-packet-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18723.191877052624,
+      19037.731550916174,
+      18375.524467741478,
+      20157.969871578633,
+      21647.2828955218,
+      17489.045523686218,
+      18559.109079133512
+    ],
+    "decode_tps": 5549.995017948167,
+    "gain": -0.09528770326190794
+  },
+  {
+    "tag": "graph-repfix-treecfg-2",
+    "start": 1796340502.321918,
+    "ready_s": 38.318459272384644,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20651.68694118027,
+    "p95": 57.39062577486038,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-0.json",
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-1.json",
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-2.json",
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-3.json",
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-4.json",
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-5.json",
+      "replay-graph-repfix-treecfg-2-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17700.84060464166,
+      20651.68694118027,
+      20175.85539526708,
+      20977.48049091076,
+      19854.83140383558,
+      21134.08960616907,
+      21268.358062677515
+    ],
+    "decode_tps": 4740.438002659769,
+    "gain": -0.002102032241072971
+  },
+  {
+    "tag": "graph-fusion-rt16-64-512",
+    "start": 1796340563.9739106,
+    "ready_s": 36.234941244125366,
+    "variable": "合并第一层专家 GEMM 与 SwiGLU",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20335.62937612459,
+    "p95": 60.17107940278947,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-0.json",
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-1.json",
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-2.json",
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-3.json",
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-4.json",
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-5.json",
+      "replay-graph-fusion-rt16-64-512-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19559.96910328067,
+      20125.545353891866,
+      21277.7783389564,
+      20335.62937612459,
+      21067.283262708683,
+      20898.23186882517,
+      19858.77027362018
+    ],
+    "decode_tps": 5536.01846153708,
+    "gain": -0.017374063177925336
+  },
+  {
+    "tag": "course-eager-sm89",
+    "start": 1796340613.901414,
+    "ready_s": 44.280362129211426,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 5,
+    "tps": 8726.226714931301,
+    "p95": 69.79724378325045,
+    "errors": 0,
+    "pinned": [
+      6,
+      6
+    ],
+    "files": [
+      "replay-course-eager-sm89-dev-main-mixed-0.json",
+      "replay-course-eager-sm89-dev-main-mixed-1.json",
+      "replay-course-eager-sm89-dev-main-mixed-2.json",
+      "replay-course-eager-sm89-dev-main-mixed-3.json",
+      "replay-course-eager-sm89-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      4020.960451693357,
+      8838.049715225627,
+      8477.936008778512,
+      8726.226714931301,
+      8927.28062063297
+    ],
+    "decode_tps": 951.9706162823808,
+    "gain": -0.17521840539084177
+  },
+  {
+    "tag": "graph-combo-switch-8",
+    "start": 1796340699.9477332,
+    "ready_s": 45.28077816963196,
+    "variable": "保持完整副本驻留，按每步全局路由量切换执行路径",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20507.143386878724,
+    "p95": 60.04531872458756,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-combo-switch-8-dev-main-mixed-0.json",
+      "replay-graph-combo-switch-8-dev-main-mixed-1.json",
+      "replay-graph-combo-switch-8-dev-main-mixed-2.json",
+      "replay-graph-combo-switch-8-dev-main-mixed-3.json",
+      "replay-graph-combo-switch-8-dev-main-mixed-4.json",
+      "replay-graph-combo-switch-8-dev-main-mixed-5.json",
+      "replay-graph-combo-switch-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16167.662143785135,
+      19334.303273207996,
+      22205.955491325803,
+      20629.461225592313,
+      20507.143386878724,
+      20276.62640441944,
+      21098.38760237712
+    ],
+    "decode_tps": 5641.528164035607,
+    "gain": -0.009086435960777961
+  },
+  {
+    "tag": "graph-repfix-treecfg-4",
+    "start": 1796340757.9881728,
+    "ready_s": 37.319823026657104,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18914.186627587882,
+    "p95": 75.63610849902034,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-0.json",
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-1.json",
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-2.json",
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-3.json",
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-4.json",
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-5.json",
+      "replay-graph-repfix-treecfg-4-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18914.186627587882,
+      18495.320123075413,
+      19416.848055951326,
+      15196.172824995068,
+      4073.2713727141645,
+      21527.958782562484,
+      19403.855050968014
+    ],
+    "decode_tps": 4887.848380831334,
+    "gain": -0.08605875872315905
+  },
+  {
+    "tag": "graph-fusion-rt32-16-512",
+    "start": 1796340810.5569274,
+    "ready_s": 36.25100755691528,
+    "variable": "合并第一层专家 GEMM 与 SwiGLU",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20358.45824440886,
+    "p95": 60.375225357711315,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-0.json",
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-1.json",
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-2.json",
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-3.json",
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-4.json",
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-5.json",
+      "replay-graph-fusion-rt32-16-512-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      21485.729379478526,
+      19973.46360190696,
+      21501.211554562822,
+      20687.105057234177,
+      20358.45824440886,
+      19528.796889249974,
+      20060.0712788194
+    ],
+    "decode_tps": 5505.166487510943,
+    "gain": -0.016270962916334564
+  },
+  {
+    "tag": "H2dev-0-graph-A",
+    "start": 1796340907.827689,
+    "ready_s": 36.26158857345581,
+    "variable": "原生或同口径复测 H2dev-0-graph-A",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20441.304868857234,
+    "p95": 64.92598825134337,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-0-graph-A-dev-main-mixed-0.json",
+      "replay-H2dev-0-graph-A-dev-main-mixed-1.json",
+      "replay-H2dev-0-graph-A-dev-main-mixed-2.json",
+      "replay-H2dev-0-graph-A-dev-main-mixed-3.json",
+      "replay-H2dev-0-graph-A-dev-main-mixed-4.json",
+      "replay-H2dev-0-graph-A-dev-main-mixed-5.json",
+      "replay-H2dev-0-graph-A-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18031.024755657494,
+      19895.366246353544,
+      21941.142143359328,
+      18795.277976630667,
+      21673.09058334615,
+      20566.558461875313,
+      20441.304868857234
+    ],
+    "gain": -0.01226778010573959
+  },
+  {
+    "tag": "H2dev-1-graph-slot-pair",
+    "start": 1796340953.1686935,
+    "ready_s": 36.245153188705444,
+    "variable": "原生或同口径复测 H2dev-1-graph-slot-pair",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "SlotPair",
+    "n": 7,
+    "tps": 20437.88725743212,
+    "p95": 57.499201176688075,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-0.json",
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-1.json",
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-2.json",
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-3.json",
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-4.json",
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-5.json",
+      "replay-H2dev-1-graph-slot-pair-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20068.17923846708,
+      20579.690261464893,
+      18647.108183539323,
+      22386.520120551493,
+      22002.299992828066,
+      20437.88725743212,
+      19882.674734467226
+    ],
+    "gain": -0.012432920488964716
+  },
+  {
+    "tag": "H2dev-2-graph-repfix-tree-8",
+    "start": 1796340998.3452237,
+    "ready_s": 39.27401661872864,
+    "variable": "原生或同口径复测 H2dev-2-graph-repfix-tree-8",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21326.56155797719,
+    "p95": 56.183040188625455,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-0.json",
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-1.json",
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-2.json",
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-3.json",
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-4.json",
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-5.json",
+      "replay-H2dev-2-graph-repfix-tree-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18952.25763994377,
+      21976.277875936623,
+      22214.896279002336,
+      21326.56155797719,
+      21027.41304018559,
+      21032.903816893508,
+      21484.57929920494
+    ],
+    "gain": 0.03050818553493051
+  },
+  {
+    "tag": "H2dev-3-graph-sparse-0",
+    "start": 1796341050.9934218,
+    "ready_s": 36.28480529785156,
+    "variable": "原生或同口径复测 H2dev-3-graph-sparse-0",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 17931.681972293794,
+    "p95": 67.88795008324087,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-0.json",
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-1.json",
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-2.json",
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-3.json",
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-4.json",
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-5.json",
+      "replay-H2dev-3-graph-sparse-0-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      15721.899294322879,
+      14677.512567498825,
+      14637.510982317217,
+      17931.681972293794,
+      20520.124502392795,
+      19346.81862323028,
+      19504.292441333695
+    ],
+    "gain": -0.13353378590249432
+  },
+  {
+    "tag": "H2dev-4-graph-A",
+    "start": 1796341096.3999958,
+    "ready_s": 36.272602796554565,
+    "variable": "原生或同口径复测 H2dev-4-graph-A",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18967.704168244127,
+    "p95": 62.0905798394233,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-4-graph-A-dev-main-mixed-0.json",
+      "replay-H2dev-4-graph-A-dev-main-mixed-1.json",
+      "replay-H2dev-4-graph-A-dev-main-mixed-2.json",
+      "replay-H2dev-4-graph-A-dev-main-mixed-3.json",
+      "replay-H2dev-4-graph-A-dev-main-mixed-4.json",
+      "replay-H2dev-4-graph-A-dev-main-mixed-5.json",
+      "replay-H2dev-4-graph-A-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20726.126508843725,
+      19903.729857782633,
+      22332.52739387746,
+      18461.130883058784,
+      18655.661899598745,
+      17815.435792821914,
+      18967.704168244127
+    ],
+    "gain": -0.08347276924867064
+  },
+  {
+    "tag": "H2dev-5-graph-sparse-0",
+    "start": 1796341141.5980744,
+    "ready_s": 37.2736713886261,
+    "variable": "原生或同口径复测 H2dev-5-graph-sparse-0",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21295.459243992485,
+    "p95": 62.865460524335504,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-0.json",
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-1.json",
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-2.json",
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-3.json",
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-4.json",
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-5.json",
+      "replay-H2dev-5-graph-sparse-0-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16594.043111953404,
+      21390.264162724594,
+      20683.590273202095,
+      21590.53554135015,
+      21356.094903440477,
+      18633.7236110264,
+      21295.459243992485
+    ],
+    "gain": 0.029005308989961565
+  },
+  {
+    "tag": "H2dev-6-graph-repfix-tree-8",
+    "start": 1796341187.746094,
+    "ready_s": 37.21127271652222,
+    "variable": "原生或同口径复测 H2dev-6-graph-repfix-tree-8",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20799.93421287649,
+    "p95": 57.17696659266949,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-0.json",
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-1.json",
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-2.json",
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-3.json",
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-4.json",
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-5.json",
+      "replay-H2dev-6-graph-repfix-tree-8-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17655.458105633366,
+      20799.93421287649,
+      19576.823639724767,
+      19220.5890264228,
+      21060.900919745192,
+      21812.002253706483,
+      21574.945078264973
+    ],
+    "gain": 0.00506133661943764
+  },
+  {
+    "tag": "H2dev-7-graph-slot-pair",
+    "start": 1796341233.7016568,
+    "ready_s": 36.26325011253357,
+    "variable": "原生或同口径复测 H2dev-7-graph-slot-pair",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "SlotPair",
+    "n": 7,
+    "tps": 19896.273022872065,
+    "p95": 64.16937112808228,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-0.json",
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-1.json",
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-2.json",
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-3.json",
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-4.json",
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-5.json",
+      "replay-H2dev-7-graph-slot-pair-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18863.830388897593,
+      20119.16535276624,
+      21794.703616645056,
+      19896.273022872065,
+      21183.486479586736,
+      19828.38572637216,
+      19173.401742642487
+    ],
+    "gain": -0.03860394203873729
+  },
+  {
+    "tag": "graph-combo-switch-32",
+    "start": 1796342009.6008294,
+    "ready_s": 38.264121532440186,
+    "variable": "保持完整副本驻留，按每步全局路由量切换执行路径",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19945.358267335,
+    "p95": 60.70831655524671,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-combo-switch-32-dev-main-mixed-0.json",
+      "replay-graph-combo-switch-32-dev-main-mixed-1.json",
+      "replay-graph-combo-switch-32-dev-main-mixed-2.json",
+      "replay-graph-combo-switch-32-dev-main-mixed-3.json",
+      "replay-graph-combo-switch-32-dev-main-mixed-4.json",
+      "replay-graph-combo-switch-32-dev-main-mixed-5.json",
+      "replay-graph-combo-switch-32-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19945.358267335,
+      18784.35612346859,
+      19144.64398045596,
+      20079.26269717597,
+      20448.34592806937,
+      19133.987680477854,
+      21023.310144427607
+    ],
+    "decode_tps": 5389.145278962837,
+    "gain": -0.03623212293088318
+  },
+  {
+    "tag": "course-decode-sm89",
+    "start": 1796342061.0974972,
+    "ready_s": 43.2622652053833,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": true,
+    "baseline": "course-decode-control",
+    "config": "A",
+    "n": 5,
+    "tps": 15657.607395220717,
+    "p95": 70.19098969176412,
+    "errors": 0,
+    "pinned": [
+      8,
+      6
+    ],
+    "files": [
+      "replay-course-decode-sm89-dev-main-mixed-0.json",
+      "replay-course-decode-sm89-dev-main-mixed-1.json",
+      "replay-course-decode-sm89-dev-main-mixed-2.json",
+      "replay-course-decode-sm89-dev-main-mixed-3.json",
+      "replay-course-decode-sm89-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      14360.191550562839,
+      18059.738020774956,
+      12530.36838803005,
+      16816.665697562676,
+      15657.607395220717
+    ],
+    "decode_tps": 3762.1595773815593,
+    "gain": -0.09367995484001235
+  },
+  {
+    "tag": "graph-small-rt128",
+    "start": 1796342120.1688454,
+    "ready_s": 44.31464409828186,
+    "variable": "小批次专家本地对齐内核",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20959.668222896093,
+    "p95": 57.91826932691038,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-small-rt128-dev-main-mixed-0.json",
+      "replay-graph-small-rt128-dev-main-mixed-1.json",
+      "replay-graph-small-rt128-dev-main-mixed-2.json",
+      "replay-graph-small-rt128-dev-main-mixed-3.json",
+      "replay-graph-small-rt128-dev-main-mixed-4.json",
+      "replay-graph-small-rt128-dev-main-mixed-5.json",
+      "replay-graph-small-rt128-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20959.668222896093,
+      19706.44923223645,
+      20881.787682261493,
+      21829.98416786308,
+      19985.951234390108,
+      21678.997431078154,
+      22789.602628262634
+    ],
+    "decode_tps": 5578.114211156017,
+    "gain": 0.012779749378382776
+  },
+  {
+    "tag": "graph-repfix-tree-4",
+    "start": 1796342235.5435634,
+    "ready_s": 38.217085123062134,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 21171.664522701732,
+    "p95": 51.49861928075552,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-tree-4-dev-main-mixed-0.json",
+      "replay-graph-repfix-tree-4-dev-main-mixed-1.json",
+      "replay-graph-repfix-tree-4-dev-main-mixed-2.json",
+      "replay-graph-repfix-tree-4-dev-main-mixed-3.json",
+      "replay-graph-repfix-tree-4-dev-main-mixed-4.json",
+      "replay-graph-repfix-tree-4-dev-main-mixed-5.json",
+      "replay-graph-repfix-tree-4-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20169.301892860574,
+      23960.670278373756,
+      21209.69822737044,
+      21052.76059627664,
+      21468.56645316411,
+      21067.721628019925,
+      21171.664522701732
+    ],
+    "decode_tps": 5469.802413113602,
+    "gain": 0.023023497375870505
+  },
+  {
+    "tag": "eplb-roi-1.30",
+    "start": 1796342375.2176642,
+    "ready_s": 40.25797891616821,
+    "variable": "原生 EPLB 增加基于实际负载的重排判断",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 20772.32332256129,
+    "p95": 56.65052533149719,
+    "errors": 0,
+    "pinned": [
+      9,
+      10
+    ],
+    "files": [
+      "replay-eplb-roi-1.30-dev-main-mixed-0.json",
+      "replay-eplb-roi-1.30-dev-main-mixed-1.json",
+      "replay-eplb-roi-1.30-dev-main-mixed-2.json",
+      "replay-eplb-roi-1.30-dev-main-mixed-3.json",
+      "replay-eplb-roi-1.30-dev-main-mixed-4.json",
+      "replay-eplb-roi-1.30-dev-main-mixed-5.json",
+      "replay-eplb-roi-1.30-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17209.124723248384,
+      20963.070081567086,
+      20772.32332256129,
+      20286.128772527816,
+      21182.876222295738,
+      21558.742526238537,
+      18978.238145655
+    ],
+    "decode_tps": 5363.703644552503,
+    "gain": 0.0037271670955614233
+  },
+  {
+    "tag": "native-dep-0-original",
+    "start": 1796342515.1702616,
+    "ready_s": 36.30636024475098,
+    "variable": "原生部署拓扑控制，只在同组比较",
+    "graph": true,
+    "baseline": "native-dep-0-original",
+    "config": "A",
+    "n": 5,
+    "tps": 20388.869730764083,
+    "p95": 61.46315126679838,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-native-dep-0-original-dev-main-mixed-0.json",
+      "replay-native-dep-0-original-dev-main-mixed-1.json",
+      "replay-native-dep-0-original-dev-main-mixed-2.json",
+      "replay-native-dep-0-original-dev-main-mixed-3.json",
+      "replay-native-dep-0-original-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      21453.828100896168,
+      20171.058087164954,
+      21274.226163392897,
+      18953.18651075068,
+      20388.869730764083
+    ],
+    "decode_tps": 5434.444749335916,
+    "gain": 0.0
+  },
+  {
+    "tag": "graph-combo-switch-0",
+    "start": 1796342661.0007439,
+    "ready_s": 38.26283526420593,
+    "variable": "保持完整副本驻留，按每步全局路由量切换执行路径",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19306.071220665886,
+    "p95": 63.340529380366206,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-combo-switch-0-dev-main-mixed-0.json",
+      "replay-graph-combo-switch-0-dev-main-mixed-1.json",
+      "replay-graph-combo-switch-0-dev-main-mixed-2.json",
+      "replay-graph-combo-switch-0-dev-main-mixed-3.json",
+      "replay-graph-combo-switch-0-dev-main-mixed-4.json",
+      "replay-graph-combo-switch-0-dev-main-mixed-5.json",
+      "replay-graph-combo-switch-0-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18650.53064996053,
+      19592.56476104853,
+      19481.355512486898,
+      17915.01349844788,
+      19306.071220665886,
+      19138.187513141238,
+      20058.478076219588
+    ],
+    "decode_tps": 5329.156080898391,
+    "gain": -0.0671227347488278
+  },
+  {
+    "tag": "tree-tiles-0-default",
+    "start": 1796342724.2566853,
+    "ready_s": 37.273531913757324,
+    "variable": "形状分块表 default",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20327.913800592254,
+    "p95": 61.35795130394399,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tree-tiles-0-default-dev-main-mixed-0.json",
+      "replay-tree-tiles-0-default-dev-main-mixed-1.json",
+      "replay-tree-tiles-0-default-dev-main-mixed-2.json",
+      "replay-tree-tiles-0-default-dev-main-mixed-3.json",
+      "replay-tree-tiles-0-default-dev-main-mixed-4.json",
+      "replay-tree-tiles-0-default-dev-main-mixed-5.json",
+      "replay-tree-tiles-0-default-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19813.64706927558,
+      18758.254104607287,
+      21010.464993810543,
+      20327.913800592254,
+      21641.019140998298,
+      17904.259524509325,
+      22154.276245716082
+    ],
+    "decode_tps": 5877.5388448550575,
+    "gain": -0.017746882946389708
+  },
+  {
+    "tag": "graph-repfix-tree-2",
+    "start": 1796342774.310028,
+    "ready_s": 36.27337431907654,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19308.576237958605,
+    "p95": 63.998876744881265,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-tree-2-dev-main-mixed-0.json",
+      "replay-graph-repfix-tree-2-dev-main-mixed-1.json",
+      "replay-graph-repfix-tree-2-dev-main-mixed-2.json",
+      "replay-graph-repfix-tree-2-dev-main-mixed-3.json",
+      "replay-graph-repfix-tree-2-dev-main-mixed-4.json",
+      "replay-graph-repfix-tree-2-dev-main-mixed-5.json",
+      "replay-graph-repfix-tree-2-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17690.00926440298,
+      13966.753455757413,
+      15365.720980825416,
+      19334.452635664282,
+      19308.576237958605,
+      20537.4681055521,
+      20388.9228520047
+    ],
+    "decode_tps": 4558.4431455274835,
+    "gain": -0.06700169128769429
+  },
+  {
+    "tag": "eplb-roi-0.00",
+    "start": 1796342919.5504997,
+    "ready_s": 41.276952505111694,
+    "variable": "原生 EPLB 增加基于实际负载的重排判断",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 16079.72885141502,
+    "p95": 84.34563148766756,
+    "errors": 0,
+    "pinned": [
+      9,
+      10
+    ],
+    "files": [
+      "replay-eplb-roi-0.00-dev-main-mixed-0.json",
+      "replay-eplb-roi-0.00-dev-main-mixed-1.json",
+      "replay-eplb-roi-0.00-dev-main-mixed-2.json",
+      "replay-eplb-roi-0.00-dev-main-mixed-3.json",
+      "replay-eplb-roi-0.00-dev-main-mixed-4.json",
+      "replay-eplb-roi-0.00-dev-main-mixed-5.json",
+      "replay-eplb-roi-0.00-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16482.877748056457,
+      14610.287990042274,
+      12501.58251722126,
+      14300.280966854916,
+      16358.133231555024,
+      19665.97965604074,
+      16079.72885141502
+    ],
+    "decode_tps": 3978.4602146218062,
+    "gain": -0.22302091888941877
+  },
+  {
+    "tag": "native-dep-0-tp2noep",
+    "start": 1796342990.5802143,
+    "ready_s": 83.2993311882019,
+    "variable": "原生部署拓扑控制，只在同组比较",
+    "graph": true,
+    "baseline": "native-dep-0-original",
+    "config": "A",
+    "n": 5,
+    "tps": 20213.335405185026,
+    "p95": 65.17207864671946,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-native-dep-0-tp2noep-dev-main-mixed-0.json",
+      "replay-native-dep-0-tp2noep-dev-main-mixed-1.json",
+      "replay-native-dep-0-tp2noep-dev-main-mixed-2.json",
+      "replay-native-dep-0-tp2noep-dev-main-mixed-3.json",
+      "replay-native-dep-0-tp2noep-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      3677.8819065053176,
+      20213.335405185026,
+      21844.806040582524,
+      19811.495657858806,
+      20836.086515779996
+    ],
+    "decode_tps": 5685.944258561167,
+    "gain": -0.008609321060804032
+  },
+  {
+    "tag": "graph-combo-switch-2",
+    "start": 1796343147.3323636,
+    "ready_s": 38.29218363761902,
+    "variable": "保持完整副本驻留，按每步全局路由量切换执行路径",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20539.20635438905,
+    "p95": 64.81082290410995,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-combo-switch-2-dev-main-mixed-0.json",
+      "replay-graph-combo-switch-2-dev-main-mixed-1.json",
+      "replay-graph-combo-switch-2-dev-main-mixed-2.json",
+      "replay-graph-combo-switch-2-dev-main-mixed-3.json",
+      "replay-graph-combo-switch-2-dev-main-mixed-4.json",
+      "replay-graph-combo-switch-2-dev-main-mixed-5.json",
+      "replay-graph-combo-switch-2-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17361.18459047374,
+      19389.941493039016,
+      22190.96670325414,
+      22214.457214600843,
+      20539.20635438905,
+      20935.372816447285,
+      18091.643491499828
+    ],
+    "decode_tps": 5533.103765212939,
+    "gain": -0.007537140244161522
+  },
+  {
+    "tag": "course-eager-caps-0-base",
+    "start": 1796343198.8883116,
+    "ready_s": 41.32681584358215,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 5,
+    "tps": 8878.472085752624,
+    "p95": 64.74612727761269,
+    "errors": 0,
+    "pinned": [
+      6,
+      6
+    ],
+    "files": [
+      "replay-course-eager-caps-0-base-dev-main-mixed-0.json",
+      "replay-course-eager-caps-0-base-dev-main-mixed-1.json",
+      "replay-course-eager-caps-0-base-dev-main-mixed-2.json",
+      "replay-course-eager-caps-0-base-dev-main-mixed-3.json",
+      "replay-course-eager-caps-0-base-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      8849.400974099115,
+      9134.94905914368,
+      7139.167171699949,
+      8878.472085752624,
+      8896.215584614332
+    ],
+    "decode_tps": 1001.2373332021845,
+    "gain": -0.16082854550982195
+  },
+  {
+    "tag": "tree-tiles-1-tuned",
+    "start": 1796343288.660303,
+    "ready_s": 46.26420879364014,
+    "variable": "形状分块表 tuned",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20460.945652587063,
+    "p95": 53.708090260624886,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tree-tiles-1-tuned-dev-main-mixed-0.json",
+      "replay-tree-tiles-1-tuned-dev-main-mixed-1.json",
+      "replay-tree-tiles-1-tuned-dev-main-mixed-2.json",
+      "replay-tree-tiles-1-tuned-dev-main-mixed-3.json",
+      "replay-tree-tiles-1-tuned-dev-main-mixed-4.json",
+      "replay-tree-tiles-1-tuned-dev-main-mixed-5.json",
+      "replay-tree-tiles-1-tuned-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19256.120536091195,
+      19580.034359972688,
+      18594.285818594362,
+      23096.449918563223,
+      22350.353101878067,
+      20460.945652587063,
+      21930.59774612078
+    ],
+    "decode_tps": 5720.965401841099,
+    "gain": -0.011318729395015104
+  },
+  {
+    "tag": "graph-repfix-tree-6",
+    "start": 1796343347.5801823,
+    "ready_s": 37.26164698600769,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19403.569847204268,
+    "p95": 62.23380584269762,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-tree-6-dev-main-mixed-0.json",
+      "replay-graph-repfix-tree-6-dev-main-mixed-1.json",
+      "replay-graph-repfix-tree-6-dev-main-mixed-2.json",
+      "replay-graph-repfix-tree-6-dev-main-mixed-3.json",
+      "replay-graph-repfix-tree-6-dev-main-mixed-4.json",
+      "replay-graph-repfix-tree-6-dev-main-mixed-5.json",
+      "replay-graph-repfix-tree-6-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20611.95273600005,
+      19403.569847204268,
+      19143.195495707052,
+      16879.067462901956,
+      21341.149158984663,
+      16487.686656335125,
+      19787.159161140502
+    ],
+    "decode_tps": 5255.957393942108,
+    "gain": -0.06241156119874214
+  },
+  {
+    "tag": "eplb-roi-1.12",
+    "start": 1796343509.9453213,
+    "ready_s": 41.28316617012024,
+    "variable": "原生 EPLB 增加基于实际负载的重排判断",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 19478.390070880574,
+    "p95": 63.97349522449076,
+    "errors": 0,
+    "pinned": [
+      10,
+      12
+    ],
+    "files": [
+      "replay-eplb-roi-1.12-dev-main-mixed-0.json",
+      "replay-eplb-roi-1.12-dev-main-mixed-1.json",
+      "replay-eplb-roi-1.12-dev-main-mixed-2.json",
+      "replay-eplb-roi-1.12-dev-main-mixed-3.json",
+      "replay-eplb-roi-1.12-dev-main-mixed-4.json",
+      "replay-eplb-roi-1.12-dev-main-mixed-5.json",
+      "replay-eplb-roi-1.12-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      14355.818612873034,
+      19478.390070880574,
+      18625.251698462846,
+      18042.10289358795,
+      21576.138112076744,
+      20453.270816409018,
+      20034.810436518317
+    ],
+    "decode_tps": 4229.774416873855,
+    "gain": -0.05879621735944662
+  },
+  {
+    "tag": "dup-input-0-dup",
+    "start": 1796343566.9693685,
+    "ready_s": 93.30216765403748,
+    "variable": "原生或同口径复测 dup-input-0-dup",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18664.082804790945,
+    "p95": 59.714217809960246,
+    "errors": 0,
+    "pinned": [
+      14,
+      12
+    ],
+    "files": [
+      "replay-dup-input-0-dup-dev-main-mixed-0.json",
+      "replay-dup-input-0-dup-dev-main-mixed-1.json",
+      "replay-dup-input-0-dup-dev-main-mixed-2.json",
+      "replay-dup-input-0-dup-dev-main-mixed-3.json",
+      "replay-dup-input-0-dup-dev-main-mixed-4.json",
+      "replay-dup-input-0-dup-dev-main-mixed-5.json",
+      "replay-dup-input-0-dup-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      3551.632917519786,
+      3449.3354269228994,
+      19326.942977006405,
+      18779.27715550051,
+      18231.75013032327,
+      18664.082804790945,
+      19138.537470014777
+    ],
+    "decode_tps": 4558.862139237575,
+    "gain": -0.09814387783273326
+  },
+  {
+    "tag": "native-dep-0-dp4noep",
+    "start": 1796343746.467009,
+    "ready_s": 85.25974893569946,
+    "variable": "原生部署拓扑控制，只在同组比较",
+    "graph": true,
+    "baseline": "native-dep-0-original",
+    "config": "A",
+    "n": 5,
+    "tps": 18856.86878854121,
+    "p95": 71.81664453819393,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-native-dep-0-dp4noep-dev-main-mixed-0.json",
+      "replay-native-dep-0-dp4noep-dev-main-mixed-1.json",
+      "replay-native-dep-0-dp4noep-dev-main-mixed-2.json",
+      "replay-native-dep-0-dp4noep-dev-main-mixed-3.json",
+      "replay-native-dep-0-dp4noep-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      18331.219181755678,
+      16870.13877267424,
+      18856.86878854121,
+      22317.82613229981,
+      23374.36079575238
+    ],
+    "decode_tps": 5363.684190995581,
+    "gain": -0.07513908139357461
+  },
+  {
+    "tag": "graph-combo-switch-128",
+    "start": 1796343904.2181633,
+    "ready_s": 38.26967692375183,
+    "variable": "保持完整副本驻留，按每步全局路由量切换执行路径",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 19214.427725651447,
+    "p95": 59.63267586193979,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-combo-switch-128-dev-main-mixed-0.json",
+      "replay-graph-combo-switch-128-dev-main-mixed-1.json",
+      "replay-graph-combo-switch-128-dev-main-mixed-2.json",
+      "replay-graph-combo-switch-128-dev-main-mixed-3.json",
+      "replay-graph-combo-switch-128-dev-main-mixed-4.json",
+      "replay-graph-combo-switch-128-dev-main-mixed-5.json",
+      "replay-graph-combo-switch-128-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18598.71876928892,
+      18570.48419883528,
+      19983.814231166485,
+      19143.181933014286,
+      21738.124622716892,
+      19702.18107761062,
+      19214.427725651447
+    ],
+    "decode_tps": 5616.072805767378,
+    "gain": -0.07155098594659681
+  },
+  {
+    "tag": "course-eager-caps-1-cap",
+    "start": 1796343955.423146,
+    "ready_s": 42.2505624294281,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 5,
+    "tps": 8439.233441838336,
+    "p95": 63.84014296345413,
+    "errors": 0,
+    "pinned": [
+      6,
+      6
+    ],
+    "files": [
+      "replay-course-eager-caps-1-cap-dev-main-mixed-0.json",
+      "replay-course-eager-caps-1-cap-dev-main-mixed-1.json",
+      "replay-course-eager-caps-1-cap-dev-main-mixed-2.json",
+      "replay-course-eager-caps-1-cap-dev-main-mixed-3.json",
+      "replay-course-eager-caps-1-cap-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      8452.15368528466,
+      8418.471087528213,
+      8643.951255203683,
+      8439.233441838336,
+      4487.510849731203
+    ],
+    "decode_tps": 977.7294622649628,
+    "gain": -0.2023443072446972
+  },
+  {
+    "tag": "cost-layout-CostCount",
+    "start": 1796344035.7942998,
+    "ready_s": 43.275721073150635,
+    "variable": "原生或同口径复测 cost-layout-CostCount",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "CostCount",
+    "n": 7,
+    "tps": 18084.033985856957,
+    "p95": 65.01944265328348,
+    "errors": 0,
+    "pinned": [
+      14,
+      8
+    ],
+    "files": [
+      "replay-cost-layout-CostCount-dev-main-mixed-0.json",
+      "replay-cost-layout-CostCount-dev-main-mixed-1.json",
+      "replay-cost-layout-CostCount-dev-main-mixed-2.json",
+      "replay-cost-layout-CostCount-dev-main-mixed-3.json",
+      "replay-cost-layout-CostCount-dev-main-mixed-4.json",
+      "replay-cost-layout-CostCount-dev-main-mixed-5.json",
+      "replay-cost-layout-CostCount-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      16988.157059093835,
+      20807.868756027223,
+      19259.865919117172,
+      18084.033985856957,
+      19504.586077481046,
+      14539.16151023365,
+      17683.193305784294
+    ],
+    "decode_tps": 5332.841476221554,
+    "gain": -0.1261720742344996
+  },
+  {
+    "tag": "tree-tiles-2-tuned",
+    "start": 1796344092.2997909,
+    "ready_s": 38.23542594909668,
+    "variable": "形状分块表 tuned",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20071.75137521229,
+    "p95": 54.03554728254676,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tree-tiles-2-tuned-dev-main-mixed-0.json",
+      "replay-tree-tiles-2-tuned-dev-main-mixed-1.json",
+      "replay-tree-tiles-2-tuned-dev-main-mixed-2.json",
+      "replay-tree-tiles-2-tuned-dev-main-mixed-3.json",
+      "replay-tree-tiles-2-tuned-dev-main-mixed-4.json",
+      "replay-tree-tiles-2-tuned-dev-main-mixed-5.json",
+      "replay-tree-tiles-2-tuned-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      18983.137344757666,
+      20071.75137521229,
+      22809.96516283219,
+      22522.255384623233,
+      22640.877008310006,
+      19964.430968032364,
+      20032.427037459882
+    ],
+    "decode_tps": 5701.973904177762,
+    "gain": -0.030124756213156134
+  },
+  {
+    "tag": "graph-repfix-tree-1",
+    "start": 1796344250.0348072,
+    "ready_s": 37.27193021774292,
+    "variable": "每卡复制指定尾层，按指定策略合并部分和",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 18620.570511776972,
+    "p95": 64.02993677183986,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-graph-repfix-tree-1-dev-main-mixed-0.json",
+      "replay-graph-repfix-tree-1-dev-main-mixed-1.json",
+      "replay-graph-repfix-tree-1-dev-main-mixed-2.json",
+      "replay-graph-repfix-tree-1-dev-main-mixed-3.json",
+      "replay-graph-repfix-tree-1-dev-main-mixed-4.json",
+      "replay-graph-repfix-tree-1-dev-main-mixed-5.json",
+      "replay-graph-repfix-tree-1-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      14405.636664922098,
+      13854.576180589114,
+      15464.156123921675,
+      18620.570511776972,
+      21216.01435957893,
+      21478.69958845979,
+      21058.964074118296
+    ],
+    "decode_tps": 5097.294474919596,
+    "gain": -0.10024640964501796
+  },
+  {
+    "tag": "course-cap-window",
+    "start": 1796344344.9080238,
+    "ready_s": 42.30602717399597,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 1,
+    "tps": 7901.2408910717195,
+    "p95": 90.80109326168895,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-course-cap-window-dev-main-mixed-0.json"
+    ],
+    "raw_tps": [
+      7901.2408910717195
+    ],
+    "gain": -0.25319404658849465
+  },
+  {
+    "tag": "eplb-roi-1.48",
+    "start": 1796344448.976273,
+    "ready_s": 41.27212572097778,
+    "variable": "原生 EPLB 增加基于实际负载的重排判断",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 17819.392862213503,
+    "p95": 74.27585846744478,
+    "errors": 0,
+    "pinned": [
+      16,
+      14
+    ],
+    "files": [
+      "replay-eplb-roi-1.48-dev-main-mixed-0.json",
+      "replay-eplb-roi-1.48-dev-main-mixed-1.json",
+      "replay-eplb-roi-1.48-dev-main-mixed-2.json",
+      "replay-eplb-roi-1.48-dev-main-mixed-3.json",
+      "replay-eplb-roi-1.48-dev-main-mixed-4.json",
+      "replay-eplb-roi-1.48-dev-main-mixed-5.json",
+      "replay-eplb-roi-1.48-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      14913.330484549513,
+      13864.37027568846,
+      13617.28400507133,
+      18295.895669644207,
+      18710.651425658983,
+      18696.174311965864,
+      17819.392862213503
+    ],
+    "decode_tps": 4718.33377680198,
+    "gain": -0.13895964167252062
+  },
+  {
+    "tag": "native-dep-0-dp4ep",
+    "start": 1796344610.136827,
+    "ready_s": 82.26186084747314,
+    "variable": "原生部署拓扑控制，只在同组比较",
+    "graph": true,
+    "baseline": "native-dep-0-original",
+    "config": "A",
+    "n": 5,
+    "tps": 24429.272293852715,
+    "p95": 45.78732303343713,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-native-dep-0-dp4ep-dev-main-mixed-0.json",
+      "replay-native-dep-0-dp4ep-dev-main-mixed-1.json",
+      "replay-native-dep-0-dp4ep-dev-main-mixed-2.json",
+      "replay-native-dep-0-dp4ep-dev-main-mixed-3.json",
+      "replay-native-dep-0-dp4ep-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      3733.071720378201,
+      24977.000478156024,
+      24524.11289447459,
+      24429.272293852715,
+      24370.800598422025
+    ],
+    "decode_tps": 5161.419767805622,
+    "gain": 0.19816706940808015
+  },
+  {
+    "tag": "course-eager-caps-2-cap",
+    "start": 1796344764.3400059,
+    "ready_s": 42.27183556556702,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 5,
+    "tps": 8895.105275087515,
+    "p95": 63.498192373663194,
+    "errors": 0,
+    "pinned": [
+      6,
+      6
+    ],
+    "files": [
+      "replay-course-eager-caps-2-cap-dev-main-mixed-0.json",
+      "replay-course-eager-caps-2-cap-dev-main-mixed-1.json",
+      "replay-course-eager-caps-2-cap-dev-main-mixed-2.json",
+      "replay-course-eager-caps-2-cap-dev-main-mixed-3.json",
+      "replay-course-eager-caps-2-cap-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      9050.154524228947,
+      8728.388858722397,
+      8895.105275087515,
+      8886.850050242085,
+      8949.992411590078
+    ],
+    "decode_tps": 1034.0087891901778,
+    "gain": -0.15925641715798888
+  },
+  {
+    "tag": "cost-layout-CostTime",
+    "start": 1796344842.311607,
+    "ready_s": 43.28882932662964,
+    "variable": "原生或同口径复测 cost-layout-CostTime",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "CostTime",
+    "n": 7,
+    "tps": 20871.417474277805,
+    "p95": 59.331291215494275,
+    "errors": 0,
+    "pinned": [
+      11,
+      9
+    ],
+    "files": [
+      "replay-cost-layout-CostTime-dev-main-mixed-0.json",
+      "replay-cost-layout-CostTime-dev-main-mixed-1.json",
+      "replay-cost-layout-CostTime-dev-main-mixed-2.json",
+      "replay-cost-layout-CostTime-dev-main-mixed-3.json",
+      "replay-cost-layout-CostTime-dev-main-mixed-4.json",
+      "replay-cost-layout-CostTime-dev-main-mixed-5.json",
+      "replay-cost-layout-CostTime-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      20096.84924594827,
+      21039.549009286715,
+      21208.734455466347,
+      20160.51285874088,
+      20871.417474277805,
+      20840.222692457195,
+      21289.915423084425
+    ],
+    "decode_tps": 5159.219992313742,
+    "gain": 0.008515437075459653
+  },
+  {
+    "tag": "tree-tiles-3-default",
+    "start": 1796344898.9728067,
+    "ready_s": 38.24819803237915,
+    "variable": "形状分块表 default",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "A",
+    "n": 7,
+    "tps": 20434.16470944231,
+    "p95": 55.64142684452236,
+    "errors": 0,
+    "pinned": [
+      16,
+      16
+    ],
+    "files": [
+      "replay-tree-tiles-3-default-dev-main-mixed-0.json",
+      "replay-tree-tiles-3-default-dev-main-mixed-1.json",
+      "replay-tree-tiles-3-default-dev-main-mixed-2.json",
+      "replay-tree-tiles-3-default-dev-main-mixed-3.json",
+      "replay-tree-tiles-3-default-dev-main-mixed-4.json",
+      "replay-tree-tiles-3-default-dev-main-mixed-5.json",
+      "replay-tree-tiles-3-default-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      19070.853115254453,
+      20509.91574361614,
+      22445.701837752207,
+      19802.53177707181,
+      20452.41630697945,
+      20434.16470944231,
+      19771.55342743702
+    ],
+    "decode_tps": 4346.108824833204,
+    "gain": -0.012612795531836363
+  },
+  {
+    "tag": "native-bgt-1-0",
+    "start": 1796344950.8005128,
+    "ready_s": 41.27110314369202,
+    "variable": "原生或同口径复测 native-bgt-1-0",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 10497.309632397833,
+    "p95": 105.09432475082576,
+    "errors": 0,
+    "pinned": [
+      8,
+      12
+    ],
+    "files": [
+      "replay-native-bgt-1-0-dev-main-mixed-0.json",
+      "replay-native-bgt-1-0-dev-main-mixed-1.json",
+      "replay-native-bgt-1-0-dev-main-mixed-2.json",
+      "replay-native-bgt-1-0-dev-main-mixed-3.json",
+      "replay-native-bgt-1-0-dev-main-mixed-4.json",
+      "replay-native-bgt-1-0-dev-main-mixed-5.json",
+      "replay-native-bgt-1-0-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      14298.545368468189,
+      10444.251929060752,
+      10497.309632397833,
+      10535.103491404083,
+      11245.25304490125,
+      8644.695886219723,
+      9927.333081429584
+    ],
+    "decode_tps": 4068.8507426057317,
+    "gain": -0.49276570098407013
+  },
+  {
+    "tag": "native-dep-0-tp4",
+    "start": 1796345165.9320216,
+    "ready_s": 83.2818238735199,
+    "variable": "原生部署拓扑控制，只在同组比较",
+    "graph": true,
+    "baseline": "native-dep-0-original",
+    "config": "A",
+    "n": 5,
+    "tps": 16823.786016285547,
+    "p95": 81.07632561586797,
+    "errors": 0,
+    "pinned": null,
+    "files": [
+      "replay-native-dep-0-tp4-dev-main-mixed-0.json",
+      "replay-native-dep-0-tp4-dev-main-mixed-1.json",
+      "replay-native-dep-0-tp4-dev-main-mixed-2.json",
+      "replay-native-dep-0-tp4-dev-main-mixed-3.json",
+      "replay-native-dep-0-tp4-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      3449.6495406863446,
+      16368.16587109422,
+      17007.231939997506,
+      16823.786016285547,
+      16832.803792798968
+    ],
+    "decode_tps": 7215.357129745297,
+    "gain": -0.1748544064264289
+  },
+  {
+    "tag": "course-eager-caps-3-base",
+    "start": 1796345267.0323503,
+    "ready_s": 43.275896310806274,
+    "variable": "作者系统在相同插件接口和 Graph 模式的服务对照",
+    "graph": false,
+    "baseline": "course-eager-control",
+    "config": "A",
+    "n": 5,
+    "tps": 8539.147524196787,
+    "p95": 68.17616024054587,
+    "errors": 0,
+    "pinned": [
+      6,
+      6
+    ],
+    "files": [
+      "replay-course-eager-caps-3-base-dev-main-mixed-0.json",
+      "replay-course-eager-caps-3-base-dev-main-mixed-1.json",
+      "replay-course-eager-caps-3-base-dev-main-mixed-2.json",
+      "replay-course-eager-caps-3-base-dev-main-mixed-3.json",
+      "replay-course-eager-caps-3-base-dev-main-mixed-4.json"
+    ],
+    "raw_tps": [
+      8539.147524196787,
+      8966.767932062243,
+      8296.820248272354,
+      8635.776050352793,
+      8304.364067894752
+    ],
+    "decode_tps": 1028.8169166233442,
+    "gain": -0.19290067268607314
+  },
+  {
+    "tag": "native-bgt-2-4",
+    "start": 1796345346.400816,
+    "ready_s": 49.30318832397461,
+    "variable": "原生或同口径复测 native-bgt-2-4",
+    "graph": true,
+    "baseline": "graph-A",
+    "config": "B",
+    "n": 7,
+    "tps": 16988.261584261312,
+    "p95": 78.85143160820007,
+    "errors": 0,
+    "pinned": [
+      11,
+      8
+    ],
+    "files": [
+      "replay-native-bgt-2-4-dev-main-mixed-0.json",
+      "replay-native-bgt-2-4-dev-main-mixed-1.json",
+      "replay-native-bgt-2-4-dev-main-mixed-2.json",
+      "replay-native-bgt-2-4-dev-main-mixed-3.json",
+      "replay-native-bgt-2-4-dev-main-mixed-4.json",
+      "replay-native-bgt-2-4-dev-main-mixed-5.json",
+      "replay-native-bgt-2-4-dev-main-mixed-6.json"
+    ],
+    "raw_tps": [
+      17903.218860901612,
+      15262.571333886799,
+      19283.305781411145,
+      16429.896945899443,
+      16988.261584261312,
+      15356.68753508122,
+      17464.356858760988
+    ],
+    "decode_tps": 4094.825082076931,
+    "gain": -0.17912024528672454
+  }
+]

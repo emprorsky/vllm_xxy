@@ -1,0 +1,10 @@
+Counter({'gate_up_swiglu': 165, 'count_and_prefix': 53, 'compact_rows': 53})
+{'ref': 'graph-A-dp0', 'candidate': 'graph-fusion-rt16-64-512-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-fusion-rt16-64-512-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+Counter({'gate_up_swiglu': 165, 'count_and_prefix': 53, 'compact_rows': 53, 'gate_up_swiglu_runtime': 2})
+{'ref': 'graph-A-dp0', 'candidate': 'graph-fusion-rt32-16-512-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-fusion-rt32-16-512-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+Counter({'gate_up_swiglu': 165, 'count_and_prefix': 53, 'compact_rows': 53, 'gate_up_swiglu_runtime': 6})
+{'ref': 'graph-A-dp0', 'candidate': 'graph-small-rt128-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-small-rt128-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+Counter({'gate_up_swiglu': 165, 'count_and_prefix': 53, 'compact_rows': 53, 'count_and_prefix_runtime': 7, 'compact_rows_runtime': 7, 'gate_up_swiglu_runtime': 6})

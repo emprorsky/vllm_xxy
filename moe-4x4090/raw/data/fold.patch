@@ -1,0 +1,29 @@
+--- model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py
++++ model_executor/layers/fused_moe/prepare_finalize/naive_dp_ep.py
+@@ -115,7 +115,7 @@
+         return self._num_dispatchers
+ 
+     def output_is_reduced(self) -> bool:
+-        return False
++        return True
+ 
+     def _allocate_combine_input(
+         self,
+@@ -275,12 +275,17 @@
+             apply_router_weight_on_input=apply_router_weight_on_input,
+         )
+ 
++        from vllm.model_executor.layers.fused_moe.prepare_finalize.folded_return import try_write
++        from vllm.distributed import tensor_model_parallel_all_reduce
++        if try_write(out, output, self.is_sequence_parallel):
++            return
+         with self._comm_region():
+             get_ep_group().combine_into_output(
+                 out,
+                 output,
+                 is_sequence_parallel=self.is_sequence_parallel,
+             )
++        output.copy_(tensor_model_parallel_all_reduce(output))
+ 
+ 
+ class MoEPrepareAndFinalizeNaiveDPEPMonolithic(mk.FusedMoEPrepareAndFinalizeMonolithic):

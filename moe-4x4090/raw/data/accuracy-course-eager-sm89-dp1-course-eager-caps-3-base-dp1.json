@@ -1,0 +1,10 @@
+{
+  "ref": "course-eager-sm89-dp1",
+  "candidate": "course-eager-caps-3-base-dp1",
+  "exact_requests": 16,
+  "requests": 16,
+  "equal_positions": 128,
+  "total_positions": 128,
+  "max_logprob_delta_on_common_prefix_top5": 0,
+  "disagreements": []
+}

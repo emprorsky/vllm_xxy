@@ -1,0 +1,14 @@
+ready graph-fusion-rt32-16-512 36.25100755691528
+data/replay-graph-fusion-rt32-16-512-fit-warm-mixed-0.json 2880.411788894219 394.12852777168155 0
+data/replay-graph-fusion-rt32-16-512-dp0-correct-correct-mixed-0.json 2663.612449645781 None 0
+data/replay-graph-fusion-rt32-16-512-dp1-correct-correct-mixed-0.json 3534.5799362030175 None 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-0.json 21485.729379478526 59.40880551934242 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-1.json 19973.46360190696 60.375225357711315 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-2.json 21501.211554562822 51.7170378472656 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-3.json 20687.105057234177 60.56106435135007 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-4.json 20358.45824440886 59.21138138510287 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-5.json 19528.796889249974 62.67585381865501 0
+data/replay-graph-fusion-rt32-16-512-dev-main-mixed-6.json 20060.0712788194 64.08362425863743 0
+data/replay-graph-fusion-rt32-16-512-dev-decode-mixed-0.json 5505.166487510943 65.33314920961857 0
+data/replay-graph-fusion-rt32-16-512-dev-decode-mixed-1.json 5741.996644487528 48.08362754993139 0
+data/replay-graph-fusion-rt32-16-512-dev-decode-mixed-2.json 5371.1026520422065 52.688537864014506 0

@@ -1,0 +1,2 @@
+set -eu -o pipefail
+/root/miniconda3/envs/vllm-dev/bin/python serve_batch.py routeprobe02 A probe-client.sh --routes --dummy

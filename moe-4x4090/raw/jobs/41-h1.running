@@ -1,0 +1,10 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+while test "$(date +%s)" -lt 1796337240;do sleep 8;done
+export EP_RESERVED_SESSION=H1
+printf '%s\n' H1 > bench-reservation
+trap 'if [[ $(cat bench-reservation 2>/dev/null) == H1 ]];then : >bench-reservation.released-H1; mv bench-reservation bench-reservation.history-H1;fi' EXIT
+"$p" live_ledger.py
+"$p" select_finalize.py H1
+"$p" confirm.py H1
+"$p" score_confirm.py H1

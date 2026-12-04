@@ -1,0 +1,12 @@
+ready course-eager-control 42.202300786972046
+data/replay-course-eager-control-fit-warm-mixed-0.json 2685.2734378953937 89.65826490893936 0
+data/replay-course-eager-control-dp0-correct-correct-mixed-0.json 1042.9726496056894 None 0
+data/replay-course-eager-control-dp1-correct-correct-mixed-0.json 1053.6879578445066 None 0
+data/replay-course-eager-control-dev-main-mixed-0.json 10633.662183863387 55.883261281996965 0
+data/replay-course-eager-control-dev-main-mixed-1.json 10608.466892746024 56.71942410990596 0
+data/replay-course-eager-control-dev-main-mixed-2.json 10494.204125339167 56.0664102435112 0
+data/replay-course-eager-control-dev-main-mixed-3.json 10580.045398644505 57.58396345190703 0
+data/replay-course-eager-control-dev-main-mixed-4.json 9913.586718232198 57.47231370769441 0
+data/replay-course-eager-control-dev-decode-mixed-0.json 1257.3479592883439 42.24349637515843 0
+data/replay-course-eager-control-dev-decode-mixed-1.json 1257.1481632050377 41.99507599696517 0
+data/replay-course-eager-control-dev-decode-mixed-2.json 1252.932675843487 42.89914472028613 0

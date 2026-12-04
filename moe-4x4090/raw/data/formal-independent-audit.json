@@ -1,0 +1,44 @@
+{
+  "H1": {
+    "frozen_sha": "24e17232cf050b195c86691d28032561f8590cc4a4a8a7efa8bf940632920979",
+    "script_checks": {
+      "build-ep4.py": true,
+      "confirm-client.sh": true,
+      "confirm.py": true,
+      "ep4_packet.py": true,
+      "native-env.sh": true,
+      "packed_dispatch.py": true,
+      "replay.py": true,
+      "score_confirm.py": true,
+      "serve_batch.py": true
+    },
+    "services": 15,
+    "cycles": 45,
+    "validated_requests": 4320,
+    "gain": -0.04833223923069996,
+    "wins": 1,
+    "latest_epoch": 1796338231.7629654
+  },
+  "H2": {
+    "frozen_sha": "1e376de41d9b39df2710f6656d0db7a59b8610099af90a7dab4481969fb09359",
+    "script_checks": {
+      "build-full-rep.py": true,
+      "confirm-client.sh": true,
+      "confirm.py": true,
+      "data/nccl-trees.json": true,
+      "generate-rep-tree.py": true,
+      "native-env.sh": true,
+      "replay.py": true,
+      "replicate_tree.py": true,
+      "score_confirm.py": true,
+      "serve_batch.py": true
+    },
+    "services": 15,
+    "cycles": 45,
+    "validated_requests": 2880,
+    "gain": 0.02966850393787346,
+    "wins": 5,
+    "latest_epoch": 1796341955.24117,
+    "loaded_kernel_file_matches_frozen": true
+  }
+}

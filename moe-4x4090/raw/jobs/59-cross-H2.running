@@ -1,0 +1,5 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+while [[ ! -f data/confirmed-H2.json ]];do if [[ -f logs/50-h2-if-needed.rc ]] && [[ ! -f data/confirmed-H2.json ]];then exit 0;fi;sleep 6;done
+"$p" trace_frozen.py H2
+"$p" external_loads.py H2

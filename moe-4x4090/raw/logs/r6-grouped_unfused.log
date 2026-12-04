@@ -1,0 +1,101 @@
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 162, in <module>
+[rank1]:     main()
+[rank1]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 103, in main
+[rank1]:     run_layers()
+[rank1]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 96, in run_layers
+[rank1]:     y, meta = ep_forward(x, ids, weights, w13, w2, group,
+[rank1]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/mini_ep/model/deduplicated_moe.py", line 86, in ep_forward
+[rank1]:     raise ValueError("fixed-capacity owner A2A requires expert_backend='grouped'")
+[rank1]: ValueError: fixed-capacity owner A2A requires expert_backend='grouped'
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 162, in <module>
+[rank0]:     main()
+[rank0]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 103, in main
+[rank0]:     run_layers()
+[rank0]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 96, in run_layers
+[rank0]:     y, meta = ep_forward(x, ids, weights, w13, w2, group,
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/mini_ep/model/deduplicated_moe.py", line 86, in ep_forward
+[rank0]:     raise ValueError("fixed-capacity owner A2A requires expert_backend='grouped'")
+[rank0]: ValueError: fixed-capacity owner A2A requires expert_backend='grouped'
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 162, in <module>
+[rank3]:     main()
+[rank3]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 103, in main
+[rank3]:     run_layers()
+[rank3]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 96, in run_layers
+[rank3]:     y, meta = ep_forward(x, ids, weights, w13, w2, group,
+[rank3]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/mini_ep/model/deduplicated_moe.py", line 86, in ep_forward
+[rank3]:     raise ValueError("fixed-capacity owner A2A requires expert_backend='grouped'")
+[rank3]: ValueError: fixed-capacity owner A2A requires expert_backend='grouped'
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 162, in <module>
+[rank2]:     main()
+[rank2]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 103, in main
+[rank2]:     run_layers()
+[rank2]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/benchmarks/dedup_layer_bench.py", line 96, in run_layers
+[rank2]:     y, meta = ep_forward(x, ids, weights, w13, w2, group,
+[rank2]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/routeep/mini_ep/model/deduplicated_moe.py", line 86, in ep_forward
+[rank2]:     raise ValueError("fixed-capacity owner A2A requires expert_backend='grouped'")
+[rank2]: ValueError: fixed-capacity owner A2A requires expert_backend='grouped'
+[rank0]:[W1204 05:19:51.448853937 ProcessGroupNCCL.cpp:1624] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+W1204 05:19:52.262000 11844 site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 11854 closing signal SIGTERM
+W1204 05:19:52.264000 11844 site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 11855 closing signal SIGTERM
+E1204 05:19:52.296000 11844 site-packages/torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 0 (pid: 11852) of binary: /root/miniconda3/envs/vllm-dev/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/run.py", line 1032, in <module>
+    main()
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 367, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/run.py", line 1028, in main
+    run(args)
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/run.py", line 1019, in run
+    elastic_launch(
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 194, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 383, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+benchmarks/dedup_layer_bench.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-04_05:19:52
+  host      : localhost
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 11853) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-12-04_05:19:52
+  host      : localhost
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 11854) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-12-04_05:19:52
+  host      : localhost
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 11855) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-04_05:19:52
+  host      : localhost
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 11852) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

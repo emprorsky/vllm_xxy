@@ -1,0 +1,100 @@
+--- model_executor/layers/fused_moe/layer.py
++++ model_executor/layers/fused_moe/layer.py
+@@ -300,19 +300,23 @@
+     # Create ExpertMapManager to handle expert mapping and placement for EP.
+     # See ExpertMapManager for a detailed description of what it does and when
+     # it is required.
++    from dataclasses import replace
++    assert moe_parallel_config.is_sequence_parallel and moe_parallel_config.ep_size==4 and num_experts==128 and top_k==8
++    storage=replace(moe_parallel_config,ep_size=1,ep_rank=0,use_ep=False)
+     expert_map_manager = ExpertMapManager(
+         max_num_batched_tokens=max_num_batched_tokens,
+         top_k=top_k,
+         global_num_experts=global_num_experts,
+         num_redundant_experts=num_redundant_experts,
+         num_expert_group=num_expert_group,
+-        moe_parallel_config=moe_parallel_config,
++        moe_parallel_config=storage,
+         placement_strategy=vllm_config.parallel_config.expert_placement_strategy,
+         enable_eplb=eplb_state is not None,
+         num_fused_shared_experts=num_fused_shared_experts,
+         rocm_aiter_enabled=rocm_aiter_ops.is_fused_moe_enabled() and is_act_and_mul,
+     )
+ 
++    assert expert_map_manager.local_num_experts==128 and expert_map_manager.expert_map is None
+     # TODO(bnell): we should not have to create a router if the kernel is
+     # monolithic.
+     if router is None:
+
+--- distributed/device_communicators/all2all.py
++++ distributed/device_communicators/all2all.py
+@@ -131,6 +131,15 @@
+         sizes = self._get_sizes(hidden_states.shape[0], dist_group)
+         assert sizes[dist_group.rank_in_group] == hidden_states.shape[0]
+ 
++        from vllm.distributed.device_communicators.hybrid_policy import local_choice
++        take_local=local_choice()
++        if not hasattr(self,'_hybrid_log'):self._hybrid_log=set()
++        if take_local not in self._hybrid_log:
++            self._hybrid_log.add(take_local)
++            logger.info("EP4 hybrid replica take_local=%s sizes=%s", take_local, sizes)
++        if take_local:
++            assert extra_tensors is None and is_sequence_parallel
++            return hidden_states,topk_weights,topk_ids
+         tensors_to_gather = [hidden_states, topk_weights, topk_ids]
+         if extra_tensors is not None:
+             tensors_to_gather.extend(extra_tensors)
+@@ -169,6 +178,8 @@
+         device: torch.device,
+         is_sequence_parallel: bool = False,
+     ) -> torch.Tensor | None:
++        from vllm.distributed.device_communicators.hybrid_policy import local_choice
++        if local_choice():return None
+         dist_group = self._get_comm_group(is_sequence_parallel)
+         sizes = self._get_sizes(shape[0] // dist_group.world_size, dist_group)
+         if sum(sizes) != shape[0] or any(size != sizes[0] for size in sizes):
+@@ -191,6 +202,10 @@
+             hidden_states.shape[0] // dist_group.world_size,
+             dist_group,
+         )
++        from vllm.distributed.device_communicators.hybrid_policy import local_choice
++        if local_choice():
++            assert hidden_states.shape==output.shape
++            return output.copy_(hidden_states)
+         return dist_group.reduce_scatterv_into_output(
+             hidden_states,
+             output,
+
+--- model_executor/layers/fused_moe/experts/triton_moe.py
++++ model_executor/layers/fused_moe/experts/triton_moe.py
+@@ -331,6 +331,14 @@
+         expert_tokens_meta: mk.ExpertTokensMetadata | None,
+         apply_router_weight_on_input: bool,
+     ) -> UnfinalizedMoEOutput | None:
++        from vllm.distributed.device_communicators.hybrid_policy import local_choice,local_map
++        from vllm.distributed import get_ep_group
++        hybrid_local=local_choice()
++        assert w1.shape[0]==128 and expert_map is None
++        if not hybrid_local:
++            rank=get_ep_group().rank_in_group
++            w1=w1.narrow(0,rank*32,32);w2=w2.narrow(0,rank*32,32)
++            expert_map=local_map(rank,w1.device)
+         # Check constraints.
+         if self.quant_config.use_int4_w4a16:
+             assert hidden_states.size(-1) // 2 == w1.size(2), "Hidden size mismatch"
+@@ -816,9 +824,12 @@
+                 return routed
+             self._run_post_gemm2_hook(routed, output)
+         else:
+-            self._finalize_expert_output(
+-                intermediate_cache3, output, topk_ids, expert_map
+-            )
++            if hybrid_local:
++                from vllm.model_executor.layers.fused_moe.experts import replicate_tree
++                replicate_tree.apply(intermediate_cache3,output,topk_ids)
++            else:
++                self._finalize_expert_output(intermediate_cache3,output,topk_ids,expert_map)
++
+         return None
+ 
+     def moe_sum(

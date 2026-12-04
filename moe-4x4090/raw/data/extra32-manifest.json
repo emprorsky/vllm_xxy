@@ -1,0 +1,54 @@
+{
+  "sha256": "d28ff37ed197fa19e02c9df0bae93e2ad584d201401361c1679960da8b20b624",
+  "ids": [
+    "HumanEval/153",
+    "HumanEval/71",
+    "HumanEval/113",
+    "HumanEval/61",
+    "HumanEval/46",
+    "HumanEval/50",
+    "HumanEval/119",
+    "HumanEval/30",
+    "HumanEval/104",
+    "HumanEval/11",
+    "HumanEval/87",
+    "HumanEval/120",
+    "HumanEval/124",
+    "HumanEval/45",
+    "HumanEval/54",
+    "HumanEval/135",
+    "math/1188",
+    "math/819",
+    "math/673",
+    "math/205",
+    "math/1286",
+    "math/1165",
+    "math/498",
+    "math/650",
+    "math/1055",
+    "math/642",
+    "math/1204",
+    "math/223",
+    "math/568",
+    "math/1272",
+    "math/788",
+    "math/990"
+  ],
+  "disjoint_with": [
+    "fit",
+    "dev",
+    "correct",
+    "H1",
+    "H2"
+  ],
+  "greedy_tokens": 16,
+  "fixed_dp": [
+    0,
+    1
+  ],
+  "atomic_batch": [
+    1,
+    4
+  ],
+  "seed": 9071
+}

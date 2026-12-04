@@ -1,0 +1,39 @@
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to _torchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/_torchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/_extension/utils.py:55: UserWarning: Expected a single file path to libtorchaudio, got paths=[PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.abi3.so'), PosixPath('/root/autodl-tmp/miniep1/stage1-20261204-0437/runtime/torchaudio/lib/libtorchaudio.so')]
+  warnings.warn(f"Expected a single file path to {lib}, got {paths=}")
+(MainProcess pid=10663) INFO 12-04 05:15:03 [serve.py:128] Defaulting api_server_count to data_parallel_size (2).
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:38] 
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:38]        █     █     █▄   ▄█
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.35.0rc1.dev179+g519fc2628
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:38]   █▄█▀ █     █     █     █  model   /root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:38] 
+(MainProcess pid=10663) INFO 12-04 05:15:03 [startup.py:96] non-default args: {'model_tag': '/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer', 'api_server_count': 2, 'host': '127.0.0.1', 'port': 8137, 'model': '/root/autodl-tmp/miniep1/stage2-20261204-episode1/data/qwen3-8layer', 'dtype': 'bfloat16', 'seed': 42, 'max_model_len': 1024, 'enforce_eager': True, 'enable_return_routed_experts': True, 'served_model_name': ['epstudy'], 'load_format': 'dummy', 'tensor_parallel_size': 2, 'data_parallel_size': 2, 'enable_expert_parallel': True, 'gpu_memory_utilization': 0.66, 'kv_cache_memory_bytes': 536870912, 'enable_prefix_caching': False, 'max_num_seqs': 8}
+(MainProcess pid=10663) INFO 12-04 05:15:03 [model.py:788] Resolved architecture: Qwen3MoeForCausalLM
+(MainProcess pid=10663) INFO 12-04 05:15:03 [model.py:2434] Using max model len 1024
+(MainProcess pid=10663) INFO 12-04 05:15:03 [vllm.py:1863] Disabling NCCL for DP synchronization when using async scheduling.
+(MainProcess pid=10663) WARNING 12-04 05:15:03 [vllm.py:1928] Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False
+(MainProcess pid=10663) WARNING 12-04 05:15:03 [vllm.py:1952] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(MainProcess pid=10663) INFO 12-04 05:15:03 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+(MainProcess pid=10663) INFO 12-04 05:15:03 [vllm.py:2141] Cudagraph is disabled under eager mode
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/entrypoints/cli/main.py", line 123, in <module>
+    main()
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/entrypoints/cli/main.py", line 117, in main
+    args.dispatch_function(args)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/entrypoints/cli/serve.py", line 153, in cmd
+    run_multi_api_server(args)
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/entrypoints/cli/serve.py", line 331, in run_multi_api_server
+    vllm_config = engine_args.create_engine_config(usage_context=usage_context)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/miniep1/stage1-20261204-0437/vllm-d7964f956acf9e871cd763fcac22d269647f820f/vllm/engine/arg_utils.py", line 2948, in create_engine_config
+    config = VllmConfig(
+             ^^^^^^^^^^^
+  File "/root/miniconda3/envs/vllm-dev/lib/python3.12/site-packages/pydantic/_internal/_dataclasses.py", line 121, in __init__
+    s.__pydantic_validator__.validate_python(ArgsKwargs(args, kwargs), self_instance=s)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for VllmConfig
+  Value error, AuxOutput Connector requires prefix caching. [type=value_error, input_value=ArgsKwargs((), {'model_co... 'shutdown_timeout': 0}), input_type=ArgsKwargs]
+    For further information visit https://errors.pydantic.dev/2.13/v/value_error

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/miniep1/stage2-20261204-episode1/flow_sweep.py", line 6, in <module>
+    w=json.loads((d/'frozen-H2.json').read_text())['candidate']
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'winner'

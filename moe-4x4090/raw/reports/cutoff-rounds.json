@@ -1,0 +1,400 @@
+{
+  "coverage": "supplementary registered service groups listed below; H1/H2 independently completed and audited",
+  "gpu_cutoff": {
+    "time": 1796345530.1908655,
+    "remaining": [],
+    "truncated": []
+  },
+  "counts": {
+    "完整": 46,
+    "截止时截断（未轮到 GPU）": 2,
+    "按预算主动省略": 7
+  },
+  "rounds": [
+    {
+      "job": "59-cross-H2",
+      "tag": "xval-H2-0-A",
+      "status": "完整",
+      "job_exit": "7",
+      "metadata": "service-xval-H2-0-A.json"
+    },
+    {
+      "job": "59-cross-H2",
+      "tag": "xval-H2-0-B",
+      "status": "完整",
+      "job_exit": "7",
+      "metadata": "service-xval-H2-0-B.json"
+    },
+    {
+      "job": "59-cross-H2",
+      "tag": "xval-H2-0-W",
+      "status": "完整",
+      "job_exit": "7",
+      "metadata": "service-xval-H2-0-W.json"
+    },
+    {
+      "job": "59-cross-H2",
+      "tag": "xval-H2-1-A",
+      "status": "截止时截断（未轮到 GPU）",
+      "job_exit": "7",
+      "metadata": null
+    },
+    {
+      "job": "59-cross-H2",
+      "tag": "xval-H2-1-B",
+      "status": "完整",
+      "job_exit": "7",
+      "metadata": "service-xval-H2-1-B.json"
+    },
+    {
+      "job": "59-cross-H2",
+      "tag": "xval-H2-1-W",
+      "status": "完整",
+      "job_exit": "7",
+      "metadata": "service-xval-H2-1-W.json"
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-0-original",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-dep-0-original.json"
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-0-tp2noep",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-dep-0-tp2noep.json"
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-0-dp4noep",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-dep-0-dp4noep.json"
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-0-dp4ep",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-dep-0-dp4ep.json"
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-0-tp4",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-dep-0-tp4.json"
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-1-original",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-1-tp2noep",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-1-dp4noep",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-1-dp4ep",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "62-deployment-controls",
+      "tag": "native-dep-1-tp4",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "70-tail-layers",
+      "tag": "graph-repfix-tree-4",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-graph-repfix-tree-4.json"
+    },
+    {
+      "job": "70-tail-layers",
+      "tag": "graph-repfix-tree-2",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-graph-repfix-tree-2.json"
+    },
+    {
+      "job": "70-tail-layers",
+      "tag": "graph-repfix-tree-6",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-graph-repfix-tree-6.json"
+    },
+    {
+      "job": "70-tail-layers",
+      "tag": "graph-repfix-tree-1",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-graph-repfix-tree-1.json"
+    },
+    {
+      "job": "71-eplb-roi",
+      "tag": "eplb-roi-1.30",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-eplb-roi-1.30.json"
+    },
+    {
+      "job": "71-eplb-roi",
+      "tag": "eplb-roi-0.00",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-eplb-roi-0.00.json"
+    },
+    {
+      "job": "71-eplb-roi",
+      "tag": "eplb-roi-1.12",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-eplb-roi-1.12.json"
+    },
+    {
+      "job": "71-eplb-roi",
+      "tag": "eplb-roi-1.48",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-eplb-roi-1.48.json"
+    },
+    {
+      "job": "73-local-reduce-tiles",
+      "tag": "tree-tiles-0-default",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-tree-tiles-0-default.json"
+    },
+    {
+      "job": "73-local-reduce-tiles",
+      "tag": "tree-tiles-1-tuned",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-tree-tiles-1-tuned.json"
+    },
+    {
+      "job": "73-local-reduce-tiles",
+      "tag": "tree-tiles-2-tuned",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-tree-tiles-2-tuned.json"
+    },
+    {
+      "job": "73-local-reduce-tiles",
+      "tag": "tree-tiles-3-default",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-tree-tiles-3-default.json"
+    },
+    {
+      "job": "75-common-prefix-correctness",
+      "tag": "teacher-A1",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-teacher-A1.json"
+    },
+    {
+      "job": "75-common-prefix-correctness",
+      "tag": "teacher-W1",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-teacher-W1.json"
+    },
+    {
+      "job": "75-common-prefix-correctness",
+      "tag": "teacher-W2",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-teacher-W2.json"
+    },
+    {
+      "job": "75-common-prefix-correctness",
+      "tag": "teacher-A2",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-teacher-A2.json"
+    },
+    {
+      "job": "76-offered-rate-retry",
+      "tag": "offered-0-graph-A",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-offered-0-graph-A.json"
+    },
+    {
+      "job": "76-offered-rate-retry",
+      "tag": "offered-0-graph-repfix-tree-8",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-offered-0-graph-repfix-tree-8.json"
+    },
+    {
+      "job": "76-offered-rate-retry",
+      "tag": "offered-1-graph-A",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-offered-1-graph-A.json"
+    },
+    {
+      "job": "76-offered-rate-retry",
+      "tag": "offered-1-graph-repfix-tree-8",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-offered-1-graph-repfix-tree-8.json"
+    },
+    {
+      "job": "77-author-source-cap",
+      "tag": "course-eager-caps-0-base",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-course-eager-caps-0-base.json"
+    },
+    {
+      "job": "77-author-source-cap",
+      "tag": "course-eager-caps-1-cap",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-course-eager-caps-1-cap.json"
+    },
+    {
+      "job": "77-author-source-cap",
+      "tag": "course-eager-caps-2-cap",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-course-eager-caps-2-cap.json"
+    },
+    {
+      "job": "77-author-source-cap",
+      "tag": "course-eager-caps-3-base",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-course-eager-caps-3-base.json"
+    },
+    {
+      "job": "80-empirical-placement",
+      "tag": "cost-layout-CostCount",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-cost-layout-CostCount.json"
+    },
+    {
+      "job": "80-empirical-placement",
+      "tag": "cost-layout-CostTime",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-cost-layout-CostTime.json"
+    },
+    {
+      "job": "81-author-paired-and-hits",
+      "tag": "course-cap-window",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-course-cap-window.json"
+    },
+    {
+      "job": "82-figures-and-abcd",
+      "tag": "trace-graph-B",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-trace-graph-B.json"
+    },
+    {
+      "job": "82-figures-and-abcd",
+      "tag": "trace-graph-C",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-trace-graph-C.json"
+    },
+    {
+      "job": "82-figures-and-abcd",
+      "tag": "trace-graph-D",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-trace-graph-D.json"
+    },
+    {
+      "job": "84-native-replica-budget",
+      "tag": "native-bgt-diag4",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-bgt-diag4.json"
+    },
+    {
+      "job": "84-native-replica-budget",
+      "tag": "native-bgt-1-0",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-bgt-1-0.json"
+    },
+    {
+      "job": "84-native-replica-budget",
+      "tag": "native-bgt-2-4",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-native-bgt-2-4.json"
+    },
+    {
+      "job": "84-native-replica-budget",
+      "tag": "native-bgt-3-4",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "84-native-replica-budget",
+      "tag": "native-bgt-4-0",
+      "status": "按预算主动省略",
+      "job_exit": "0",
+      "metadata": null
+    },
+    {
+      "job": "86-source-cap-traffic",
+      "tag": "source-skew-0-base",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-source-skew-0-base.json"
+    },
+    {
+      "job": "86-source-cap-traffic",
+      "tag": "source-skew-1-cap",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-source-skew-1-cap.json"
+    },
+    {
+      "job": "86-source-cap-traffic",
+      "tag": "source-skew-2-cap",
+      "status": "完整",
+      "job_exit": "0",
+      "metadata": "service-source-skew-2-cap.json"
+    },
+    {
+      "job": "86-source-cap-traffic",
+      "tag": "source-skew-3-base",
+      "status": "截止时截断（未轮到 GPU）",
+      "job_exit": "0",
+      "metadata": null
+    }
+  ]
+}

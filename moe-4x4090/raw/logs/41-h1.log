@@ -1,0 +1,2 @@
+FROZEN H1 graph-ep4-variable-8192
+{'split': 'H1', 'candidate': 'graph-ep4-variable-8192', 'best': 'A', 'relative_throughput': -0.04833223923069996, 'paired_wins': 1, 'relative_ttft_p95': -0.012692751275390823, 'correct': True, 'passed': False}

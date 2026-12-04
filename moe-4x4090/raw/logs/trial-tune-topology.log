@@ -1,0 +1,16 @@
+ready tune-topology 34.27122139930725
+data/replay-tune-topology-fit-warm-mixed-0.json 2575.289433165802 79.90324501879503 0
+data/replay-tune-topology-dp0-correct-correct-mixed-0.json 1027.1133403654796 None 0
+data/replay-tune-topology-dp1-correct-correct-mixed-0.json 1050.3682808510014 None 0
+data/replay-tune-topology-dev-main-mixed-0.json 9682.685664352402 77.97662480734289 0
+data/replay-tune-topology-dev-main-mixed-1.json 10330.771245042257 63.32094226963818 0
+data/replay-tune-topology-dev-main-mixed-2.json 10681.016874875604 63.62613798119128 0
+data/replay-tune-topology-dev-main-mixed-3.json 10712.305275577053 59.18274084106088 0
+data/replay-tune-topology-dev-main-mixed-4.json 10009.787030726542 63.203555112704635 0
+data/replay-tune-topology-dev-main-mixed-5.json 9868.434885732771 60.84274067543447 0
+data/replay-tune-topology-dev-main-mixed-6.json 6261.7989288344115 191.0946283955127 0
+data/replay-tune-topology-dev-decode-mixed-0.json 1222.1067790403174 60.44273297302425 0
+data/replay-tune-topology-dev-decode-mixed-1.json 1188.5754149625238 59.01678744703531 0
+data/replay-tune-topology-dev-decode-mixed-2.json 1257.3030450110234 55.083617148920894 0
+{'ref': 'pin-A-dp0', 'candidate': 'tune-topology-dp0', 'exact_requests': 12, 'requests': 16, 'equal_positions': 111, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.5328264236450195}
+{'ref': 'pin-A-dp1', 'candidate': 'tune-topology-dp1', 'exact_requests': 9, 'requests': 16, 'equal_positions': 104, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.5238561630249023}

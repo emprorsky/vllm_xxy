@@ -1,0 +1,13 @@
+--- kernels/grouped_gemm/triton_impl.py
++++ kernels/grouped_gemm/triton_impl.py
+@@ -326,6 +326,10 @@
+     """
+     if dtype == torch.bfloat16:
+         bm, bn, warps, stages = _select(_BF16_FUSED_TILES if fused_swiglu else _BF16_TILES, rows)
++        if rows > 16384 and torch.cuda.get_device_capability() == (8,9):
++            # Keep the row tile used by the device plan; reduce shared-memory staging.
++            bn = min(bn,64 if fused_swiglu else 128)
++            stages = min(stages,2)
+         return bm, bn, _BF16_BLOCK_K, warps, stages
+     if dtype == torch.float32:
+         return 16, 32, 32, 4, 3

@@ -1,0 +1,14 @@
+ready graph-combo-switch-128 38.26967692375183
+data/replay-graph-combo-switch-128-fit-warm-mixed-0.json 6027.538534967849 55.156171880662434 0
+data/replay-graph-combo-switch-128-dp0-correct-correct-mixed-0.json 2462.751666514018 None 0
+data/replay-graph-combo-switch-128-dp1-correct-correct-mixed-0.json 3196.992345507536 None 0
+data/replay-graph-combo-switch-128-dev-main-mixed-0.json 18598.71876928892 62.986907176673405 0
+data/replay-graph-combo-switch-128-dev-main-mixed-1.json 18570.48419883528 78.03047122433782 0
+data/replay-graph-combo-switch-128-dev-main-mixed-2.json 19983.814231166485 58.64823507145047 0
+data/replay-graph-combo-switch-128-dev-main-mixed-3.json 19143.181933014286 71.58350120298564 0
+data/replay-graph-combo-switch-128-dev-main-mixed-4.json 21738.124622716892 50.17471550963819 0
+data/replay-graph-combo-switch-128-dev-main-mixed-5.json 19702.18107761062 52.80885752290487 0
+data/replay-graph-combo-switch-128-dev-main-mixed-6.json 19214.427725651447 59.63267586193979 0
+data/replay-graph-combo-switch-128-dev-decode-mixed-0.json 5543.714813060238 50.279640732333064 0
+data/replay-graph-combo-switch-128-dev-decode-mixed-1.json 5616.072805767378 52.61952639557421 0
+data/replay-graph-combo-switch-128-dev-decode-mixed-2.json 5744.815112503077 50.11525661684573 0

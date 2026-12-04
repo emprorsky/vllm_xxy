@@ -1,0 +1,14 @@
+ready cost-layout-CostTime 43.28882932662964
+data/replay-cost-layout-CostTime-fit-warm-mixed-0.json 5508.857351614495 55.334298918023705 0
+data/replay-cost-layout-CostTime-dp0-correct-correct-mixed-0.json 2482.294140066191 None 0
+data/replay-cost-layout-CostTime-dp1-correct-correct-mixed-0.json 3166.182981267484 None 0
+data/replay-cost-layout-CostTime-dev-main-mixed-0.json 20096.84924594827 61.250909604132175 0
+data/replay-cost-layout-CostTime-dev-main-mixed-1.json 21039.549009286715 59.326988738030195 0
+data/replay-cost-layout-CostTime-dev-main-mixed-2.json 21208.734455466347 59.331291215494275 0
+data/replay-cost-layout-CostTime-dev-main-mixed-3.json 20160.51285874088 61.917450884357095 0
+data/replay-cost-layout-CostTime-dev-main-mixed-4.json 20871.417474277805 57.29687809944153 0
+data/replay-cost-layout-CostTime-dev-main-mixed-5.json 20840.222692457195 65.32496428117156 0
+data/replay-cost-layout-CostTime-dev-main-mixed-6.json 21289.915423084425 54.328326089307666 0
+data/replay-cost-layout-CostTime-dev-decode-mixed-0.json 5159.219992313742 55.671572126448154 0
+data/replay-cost-layout-CostTime-dev-decode-mixed-1.json 4613.096419829701 61.93089918233454 0
+data/replay-cost-layout-CostTime-dev-decode-mixed-2.json 5278.96671549782 61.0386807937175 0

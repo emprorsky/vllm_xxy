@@ -1,0 +1,2 @@
+set -eu -o pipefail
+/root/miniconda3/envs/vllm-dev/bin/python serve_batch.py probe01 A smoke.sh --dummy --timeout 300

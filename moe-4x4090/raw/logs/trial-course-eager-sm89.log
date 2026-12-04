@@ -1,0 +1,12 @@
+ready course-eager-sm89 44.280362129211426
+data/replay-course-eager-sm89-fit-warm-mixed-0.json 1131.0687677437052 951.4685377012904 0
+data/replay-course-eager-sm89-dp0-correct-correct-mixed-0.json 684.8981423044014 None 0
+data/replay-course-eager-sm89-dp1-correct-correct-mixed-0.json 910.9555068776895 None 0
+data/replay-course-eager-sm89-dev-main-mixed-0.json 4020.960451693357 577.3242470342666 0
+data/replay-course-eager-sm89-dev-main-mixed-1.json 8838.049715225627 61.57930279150605 0
+data/replay-course-eager-sm89-dev-main-mixed-2.json 8477.936008778512 69.90166786126792 0
+data/replay-course-eager-sm89-dev-main-mixed-3.json 8726.226714931301 69.79724378325045 0
+data/replay-course-eager-sm89-dev-main-mixed-4.json 8927.28062063297 63.37732565589249 0
+data/replay-course-eager-sm89-dev-decode-mixed-0.json 951.9706162823808 235.76396675780416 0
+data/replay-course-eager-sm89-dev-decode-mixed-1.json 924.9157457106729 316.97603366337717 0
+data/replay-course-eager-sm89-dev-decode-mixed-2.json 986.5333022305426 317.6705630030483 0

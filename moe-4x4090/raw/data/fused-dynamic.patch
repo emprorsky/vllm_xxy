@@ -1,0 +1,20 @@
+--- fused_gate_up.py
++++ fused_gate_up.py
+@@ -2,8 +2,8 @@
+ import torch
+ from vllm.triton_utils import triton,tl
+ from triton.language.extra.cuda import libdevice
+-@triton.jit
+-def gate_up_swiglu(X,W,Y,S,E,T,M:tl.constexpr,H:tl.constexpr,D:tl.constexpr,K:tl.constexpr,SM:tl.constexpr,BM:tl.constexpr,BN:tl.constexpr,BK:tl.constexpr,GN:tl.constexpr):
++@triton.jit(do_not_specialize=["M"])
++def gate_up_swiglu_runtime(X,W,Y,S,E,T,M,H:tl.constexpr,D:tl.constexpr,K:tl.constexpr,SM:tl.constexpr,BM:tl.constexpr,BN:tl.constexpr,BK:tl.constexpr,GN:tl.constexpr):
+     # Group neighboring output tiles on the same expert before moving to another row block.
+     pid=tl.program_id(0);nblocks=tl.cdiv(D,BN);mb=pid//nblocks;nb=pid%nblocks
+     if mb*BM>=tl.load(T):return
+@@ -27,5 +27,5 @@
+     m,h=x.shape;d=y.shape[1];bm=config['BLOCK_SIZE_M'];bk=config['BLOCK_SIZE_K'];em=sorted_ids.numel()
+     if m<bm:em=min(em,m*8*bm)
+     assert h%bk==0 and w.is_contiguous() and y.is_contiguous() and d%bn==0
+-    gate_up_swiglu[(triton.cdiv(em,bm)*triton.cdiv(d,bn),)](x,w,y,sorted_ids,experts,total,m,h,d,8,x.stride(0),bm,bn,bk,1,num_warps=4,num_stages=1)
++    gate_up_swiglu_runtime[(triton.cdiv(em,bm)*triton.cdiv(d,bn),)](x,w,y,sorted_ids,experts,total,m,h,d,8,x.stride(0),bm,bn,bk,1,num_warps=4,num_stages=1)
+ 

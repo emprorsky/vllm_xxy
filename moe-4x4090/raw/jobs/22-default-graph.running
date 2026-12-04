@@ -1,0 +1,7 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+export EP_GRAPHS=default
+"$p" serve_batch.py graph-A A tune-client.sh --timeout 600 >logs/trial-graph-A.log 2>&1
+"$p" serve_batch.py graph-B B tune-client.sh --timeout 600 >logs/trial-graph-B.log 2>&1
+for g in C D;do "$p" serve_batch.py graph-$g $g tune-client.sh --timeout 540 >logs/trial-graph-$g.log 2>&1 || continue;done
+for g in B C D;do for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r graph-$g-dp$r || true;done;done

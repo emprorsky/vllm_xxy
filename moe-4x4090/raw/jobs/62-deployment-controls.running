@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+while [[ ! -f data/confirmed-H2.json ]];do if [[ -f logs/50-h2-if-needed.rc ]];then break;fi;sleep 8;done
+"$p" deployment_ablation.py

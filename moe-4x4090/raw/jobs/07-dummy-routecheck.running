@@ -1,0 +1,4 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+"$P" eplb-observer.py
+"$P" serve_batch.py routeprobe A probe-client.sh --routes --dummy

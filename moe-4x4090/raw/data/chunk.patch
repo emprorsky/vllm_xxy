@@ -1,0 +1,13 @@
+--- model_executor/models/utils.py
++++ model_executor/models/utils.py
+@@ -1322,6 +1322,10 @@
+     tp_size = get_tensor_model_parallel_world_size()
+     tp_rank = get_tensor_model_parallel_rank()
+ 
++    if x.ndim == 2:
++        from vllm.model_executor.models.sp_chunk import local_chunk
++        return local_chunk(x,tp_size,tp_rank)
++
+     # all_gather needs the sequence length to be divisible by tp_size
+     seq_len = x.size(0)
+     remainder = seq_len % tp_size

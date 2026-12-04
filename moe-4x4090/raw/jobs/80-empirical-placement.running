@@ -1,0 +1,8 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+(
+ exec 9>gpu.lock;flock 9
+ timeout -k 5 195 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 empirical_cost_probe.py
+)
+"$p" empirical_cost_fit.py
+"$p" empirical_cost_serve.py

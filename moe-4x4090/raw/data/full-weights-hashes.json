@@ -1,0 +1,8 @@
+{
+  "projections": 8192,
+  "unique": 2048,
+  "missing": 0,
+  "wrong": 0,
+  "first_bad": [],
+  "four_copies": 2048
+}

@@ -1,0 +1,16 @@
+ready packet-256 34.27532768249512
+data/replay-packet-256-fit-warm-mixed-0.json 2723.4012992837165 69.93676507845512 0
+data/replay-packet-256-dp0-correct-correct-mixed-0.json 1052.1902626433834 None 0
+data/replay-packet-256-dp1-correct-correct-mixed-0.json 1106.870973149611 None 0
+data/replay-packet-256-dev-main-mixed-0.json 10322.857938869176 61.51456837542354 0
+data/replay-packet-256-dev-main-mixed-1.json 10374.34890702307 66.32801853120327 0
+data/replay-packet-256-dev-main-mixed-2.json 10457.98030330762 65.83985714241862 0
+data/replay-packet-256-dev-main-mixed-3.json 10952.465239420411 57.37112513743341 0
+data/replay-packet-256-dev-main-mixed-4.json 10540.964484314041 55.67329032346606 0
+data/replay-packet-256-dev-main-mixed-5.json 10594.96214525468 66.68294775299728 0
+data/replay-packet-256-dev-main-mixed-6.json 10508.636233081868 65.26050162501633 0
+data/replay-packet-256-dev-decode-mixed-0.json 1248.9803972414675 56.865257397294044 0
+data/replay-packet-256-dev-decode-mixed-1.json 1216.7255194553402 55.977436155080795 0
+data/replay-packet-256-dev-decode-mixed-2.json 1260.9789530332284 58.000163501128554 0
+{'ref': 'pin-A-dp0', 'candidate': 'packet-256-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'pin-A-dp1', 'candidate': 'packet-256-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

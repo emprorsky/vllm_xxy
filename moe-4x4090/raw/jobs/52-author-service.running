@@ -1,0 +1,13 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-author-compat.py
+export VLLM_MOE_SKIP_PADDING=0 MINIEP_TRANSPORT=nccl MINIEP_OWNER_FIXED=auto MINIEP_MODEL_FAMILY=qwen3_moe
+for graph in eager decode;do
+ if [[ "$graph" == decode ]];then export EP_GRAPHS=decode;else unset EP_GRAPHS;fi
+ for mode in control miniep;do
+  export EP_OBS_PATH="$PWD/author-$mode:$PWD/routeep" MINIEP_BACKEND=$mode
+  tag=course-$graph-$mode
+  "$p" serve_author.py "$tag" A author-compat-client.sh --timeout 280 >"logs/trial-$tag.log" 2>&1 || continue
+  if [[ "$mode" == miniep ]];then for r in 0 1;do "$p" check_accuracy.py course-$graph-control-dp$r "$tag-dp$r";done;fi
+ done
+done

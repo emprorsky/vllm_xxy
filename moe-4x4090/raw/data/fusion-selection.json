@@ -1,0 +1,118 @@
+{
+  "chosen": [
+    {
+      "bn": 16,
+      "lo": 64,
+      "hi": 512,
+      "score": 0.040003482801288875,
+      "shapes": {
+        "4": {
+          "median": -0.4245182026192898,
+          "positive": 0,
+          "exact": true,
+          "noise": 0.0
+        },
+        "8": {
+          "median": -0.35644818720791677,
+          "positive": 2,
+          "exact": true,
+          "noise": 0.012469982403720326
+        },
+        "16": {
+          "median": -0.06313325681260407,
+          "positive": 1,
+          "exact": true,
+          "noise": 0.0017700791531722881
+        },
+        "32": {
+          "median": -0.04607032045727205,
+          "positive": 3,
+          "exact": true,
+          "noise": 0.002071888928045218
+        },
+        "64": {
+          "median": 0.002796065555161431,
+          "positive": 5,
+          "exact": true,
+          "noise": 0.0014296691958024521
+        },
+        "128": {
+          "median": 0.1398667966094428,
+          "positive": 8,
+          "exact": true,
+          "noise": 0.001842866686312672
+        },
+        "256": {
+          "median": 0.07845723812742866,
+          "positive": 8,
+          "exact": true,
+          "noise": 0.0030184683007216107
+        },
+        "512": {
+          "median": 0.10647777127281188,
+          "positive": 8,
+          "exact": true,
+          "noise": 0.0012790049716970286
+        }
+      }
+    },
+    {
+      "bn": 32,
+      "lo": 16,
+      "hi": 512,
+      "score": 0.027332918147028755,
+      "shapes": {
+        "4": {
+          "median": -0.22758649498275102,
+          "positive": 0,
+          "exact": true,
+          "noise": 0.0
+        },
+        "8": {
+          "median": -0.05446732933740833,
+          "positive": 3,
+          "exact": true,
+          "noise": 0.012469982403720326
+        },
+        "16": {
+          "median": 0.026037594276920095,
+          "positive": 7,
+          "exact": true,
+          "noise": 0.0017700791531722881
+        },
+        "32": {
+          "median": 0.028785379814340928,
+          "positive": 7,
+          "exact": true,
+          "noise": 0.002071888928045218
+        },
+        "64": {
+          "median": -0.010663638325199731,
+          "positive": 2,
+          "exact": true,
+          "noise": 0.0014296691958024521
+        },
+        "128": {
+          "median": 0.022066450603033694,
+          "positive": 8,
+          "exact": true,
+          "noise": 0.001842866686312672
+        },
+        "256": {
+          "median": 0.06495151314396563,
+          "positive": 8,
+          "exact": true,
+          "noise": 0.0030184683007216107
+        },
+        "512": {
+          "median": 0.09889802289892069,
+          "positive": 8,
+          "exact": true,
+          "noise": 0.0012790049716970286
+        }
+      }
+    }
+  ],
+  "eligible_intervals": 108,
+  "rule": "Exact at all sampled ranks/seeds. Rank by sum of gain less A/A noise over range divided by eight shape classes."
+}

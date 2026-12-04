@@ -1,0 +1,14 @@
+ready graph-slot-hot 37.283172607421875
+data/replay-graph-slot-hot-fit-warm-mixed-0.json 5376.404886699749 61.10928058624267 0
+data/replay-graph-slot-hot-dp0-correct-correct-mixed-0.json 2467.7059819626243 None 0
+data/replay-graph-slot-hot-dp1-correct-correct-mixed-0.json 2649.6857564275606 None 0
+data/replay-graph-slot-hot-dev-main-mixed-0.json 16801.49000916075 76.40566481277347 0
+data/replay-graph-slot-hot-dev-main-mixed-1.json 20853.829956146597 55.323968501761556 0
+data/replay-graph-slot-hot-dev-main-mixed-2.json 20559.295836044894 58.600385300815105 0
+data/replay-graph-slot-hot-dev-main-mixed-3.json 18455.955923924823 78.72261800803244 0
+data/replay-graph-slot-hot-dev-main-mixed-4.json 18430.33792235326 66.91697537899017 0
+data/replay-graph-slot-hot-dev-main-mixed-5.json 16140.674818258243 80.87865984998639 0
+data/replay-graph-slot-hot-dev-main-mixed-6.json 19856.538776698082 64.69390569254756 0
+data/replay-graph-slot-hot-dev-decode-mixed-0.json 5399.450064881685 57.73812900297343 0
+data/replay-graph-slot-hot-dev-decode-mixed-1.json 4693.345667585724 55.235866364091635 0
+data/replay-graph-slot-hot-dev-decode-mixed-2.json 4749.486324227544 61.60100782290101 0

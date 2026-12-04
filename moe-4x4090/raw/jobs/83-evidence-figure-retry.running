@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" repair-plot-tools.py
+"$p" evidence_figures.py >logs/evidence-figures-retry.log 2>&1

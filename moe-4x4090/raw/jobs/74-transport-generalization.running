@@ -1,0 +1,14 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" extend_oracle.py
+while [[ ! -s data/confirmed-H2.json ]];do sleep 4;done
+exec 9>gpu.lock
+for group in shapes simple channels4;do
+ flock 9
+ opt=()
+ if [[ "$group" == simple ]];then opt=(NCCL_PROTO=Simple);fi
+ if [[ "$group" == channels4 ]];then opt=(NCCL_MAX_NCHANNELS=4);fi
+ env EP_TREE_FILE="$PWD/data/nccl-trees.json" "${opt[@]}" timeout -k 5 160 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 oracle_stress_run.py "$group" >"logs/oracle-$group.log" 2>&1 || true
+ flock -u 9
+ "$p" score_oracle_stress.py
+done

@@ -1,0 +1,14 @@
+ready graph-stride-256 36.25584816932678
+data/replay-graph-stride-256-fit-warm-mixed-0.json 5945.044235264501 58.83208997547626 0
+data/replay-graph-stride-256-dp0-correct-correct-mixed-0.json 2466.0486368824113 None 0
+data/replay-graph-stride-256-dp1-correct-correct-mixed-0.json 2581.889802110222 None 0
+data/replay-graph-stride-256-dev-main-mixed-0.json 20621.826804668188 63.206202583387494 0
+data/replay-graph-stride-256-dev-main-mixed-1.json 20149.680212116902 61.43928179517388 0
+data/replay-graph-stride-256-dev-main-mixed-2.json 22398.96461910573 50.6641763728112 0
+data/replay-graph-stride-256-dev-main-mixed-3.json 22000.156548636125 50.42481366544962 0
+data/replay-graph-stride-256-dev-main-mixed-4.json 20569.207459567286 60.616620164364576 0
+data/replay-graph-stride-256-dev-main-mixed-5.json 20596.130388665977 63.13066761940718 0
+data/replay-graph-stride-256-dev-main-mixed-6.json 20924.17104141433 60.69843638688326 0
+data/replay-graph-stride-256-dev-decode-mixed-0.json 5458.220563713438 54.988979548215866 0
+data/replay-graph-stride-256-dev-decode-mixed-1.json 4683.688745356852 56.39581400901079 0
+data/replay-graph-stride-256-dev-decode-mixed-2.json 4814.894023743294 54.210366401821375 0

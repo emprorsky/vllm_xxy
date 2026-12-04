@@ -1,0 +1,13 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+while [[ ! -f data/confirmed-H1.json ]];do sleep 8;done
+if "$p" -c "import sys,json;sys.exit(0 if json.load(open('data/confirmed-H1.json'))['passed'] else 1)";then echo 'H1 passed, preserve winner for ablations';exit 0;fi
+"$p" prepare-H2.py
+while test "$(date +%s)" -lt 1796340900;do sleep 7;done
+export EP_RESERVED_SESSION=H2
+printf '%s\n' H2 > bench-reservation
+trap 'if [[ $(cat bench-reservation 2>/dev/null) == H2 ]];then mv bench-reservation bench-reservation.history-H2;fi' EXIT
+"$p" live_ledger.py
+"$p" select_finalize.py H2
+"$p" confirm.py H2
+"$p" score_confirm.py H2

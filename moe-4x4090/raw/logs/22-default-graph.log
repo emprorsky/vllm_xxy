@@ -1,0 +1,6 @@
+{'ref': 'graph-A-dp0', 'candidate': 'graph-B-dp0', 'exact_requests': 10, 'requests': 16, 'equal_positions': 108, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.9802441596984863}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-B-dp1', 'exact_requests': 9, 'requests': 16, 'equal_positions': 110, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.7383882999420166}
+{'ref': 'graph-A-dp0', 'candidate': 'graph-C-dp0', 'exact_requests': 10, 'requests': 16, 'equal_positions': 104, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.6779417991638184}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-C-dp1', 'exact_requests': 7, 'requests': 16, 'equal_positions': 86, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.9761919975280762}
+{'ref': 'graph-A-dp0', 'candidate': 'graph-D-dp0', 'exact_requests': 7, 'requests': 16, 'equal_positions': 86, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.5114402770996094}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-D-dp1', 'exact_requests': 12, 'requests': 16, 'equal_positions': 118, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.7403202056884766}

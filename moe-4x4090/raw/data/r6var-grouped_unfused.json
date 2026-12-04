@@ -1,0 +1,53 @@
+{
+  "label": "current",
+  "expert_backend": "grouped_unfused",
+  "fixed": false,
+  "transport": "nccl",
+  "ep_size": 4,
+  "hidden_size": 2048,
+  "expert_hidden_size": 768,
+  "num_experts": 128,
+  "top_k": 8,
+  "skew": 0.0,
+  "dtype": "bfloat16",
+  "layers_per_repeat": 4,
+  "warmup": 5,
+  "repeats": 15,
+  "statistic": "per-repeat max-rank mean ms/layer, median over repeats",
+  "routing": "synthetic softmax top-k",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.13.0+cu130",
+  "nccl": "2.29.7",
+  "results": [
+    {
+      "tokens_per_rank": 4,
+      "ms_per_layer_median": 2.8090879917144775,
+      "ms_per_layer_min": 2.642944097518921,
+      "ms_per_layer_max": 3.7555201053619385,
+      "host_ms_per_layer_rank0": 2.761770971119404,
+      "send_rows": 15,
+      "recv_rows": 13,
+      "received_branches": 27
+    },
+    {
+      "tokens_per_rank": 32,
+      "ms_per_layer_median": 2.639359951019287,
+      "ms_per_layer_min": 2.583791971206665,
+      "ms_per_layer_max": 3.2368481159210205,
+      "host_ms_per_layer_rank0": 2.6172359939664602,
+      "send_rows": 117,
+      "recv_rows": 117,
+      "received_branches": 258
+    },
+    {
+      "tokens_per_rank": 128,
+      "ms_per_layer_median": 2.8088319301605225,
+      "ms_per_layer_min": 2.6357760429382324,
+      "ms_per_layer_max": 3.413248062133789,
+      "host_ms_per_layer_rank0": 2.6844656094908714,
+      "send_rows": 459,
+      "recv_rows": 460,
+      "received_branches": 1009
+    }
+  ]
+}

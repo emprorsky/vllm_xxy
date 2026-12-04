@@ -1,0 +1,4 @@
+{'ref': 'graph-A-dp0', 'candidate': 'native-bgt-1-0-dp0', 'exact_requests': 8, 'requests': 16, 'equal_positions': 96, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.7740204334259033}
+{'ref': 'graph-A-dp1', 'candidate': 'native-bgt-1-0-dp1', 'exact_requests': 12, 'requests': 16, 'equal_positions': 109, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.6774163246154785}
+{'ref': 'graph-A-dp0', 'candidate': 'native-bgt-2-4-dp0', 'exact_requests': 11, 'requests': 16, 'equal_positions': 105, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.46604037284851074}
+{'ref': 'graph-A-dp1', 'candidate': 'native-bgt-2-4-dp1', 'exact_requests': 8, 'requests': 16, 'equal_positions': 97, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0.7439298629760742}

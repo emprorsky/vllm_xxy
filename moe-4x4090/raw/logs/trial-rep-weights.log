@@ -1,0 +1,4 @@
+ready rep-weights 48.23293876647949
+data/replay-rep-weights-fit-warm-mixed-0.json 5799.100927823819 57.201664429157965 0
+data/replay-rep-weights-dp0-correct-correct-mixed-0.json 2810.1507108199 None 0
+data/replay-rep-weights-dp1-correct-correct-mixed-0.json 2785.8830719356374 None 0

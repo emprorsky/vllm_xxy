@@ -1,0 +1,18 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-course-sm89.py
+(
+ exec 9>gpu.lock
+ while true;do flock 9;if [[ ! -s bench-reservation ]];then break;fi;flock -u 9;sleep 4;done
+ for v in original patched;do
+  if [[ "$v" == original ]];then path="$PWD/routeep";else path="$PWD/author-sm89-v2";fi
+  EP_OBS_PATH="$path" timeout -k 5 125 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 course_boundary.py "$v" >"logs/course-boundary-$v.log" 2>&1
+ done
+)
+export VLLM_MOE_SKIP_PADDING=0 MINIEP_TRANSPORT=nccl MINIEP_OWNER_FIXED=auto MINIEP_MODEL_FAMILY=qwen3_moe MINIEP_BACKEND=miniep EP_OBS_PATH="$PWD/author-miniep:$PWD/author-sm89-v2"
+for g in eager decode;do
+ if [[ "$g" == decode ]];then export EP_GRAPHS=decode;else unset EP_GRAPHS;fi
+ tag=course-$g-sm89
+ "$p" serve_author.py "$tag" A author-compat-client.sh --timeout 390 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py course-$g-control-dp$r "$tag-dp$r";done
+done

@@ -1,0 +1,110 @@
+[
+  {
+    "tag": "source-skew-0-base",
+    "group": "base",
+    "mode": "balanced",
+    "counts": [
+      24,
+      24
+    ],
+    "tps": 8797.089598816137,
+    "p95": 64.42770138382912,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-0-base",
+    "group": "base",
+    "mode": "skew",
+    "counts": [
+      42,
+      6
+    ],
+    "tps": 4430.681823817396,
+    "p95": 367.25566699169576,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-0-base",
+    "group": "base",
+    "mode": "single",
+    "counts": [
+      48,
+      0
+    ],
+    "tps": 4978.111967521691,
+    "p95": 213.16173681989312,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-1-cap",
+    "group": "cap",
+    "mode": "balanced",
+    "counts": [
+      24,
+      24
+    ],
+    "tps": 8712.95337674883,
+    "p95": 62.42723488248885,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-1-cap",
+    "group": "cap",
+    "mode": "skew",
+    "counts": [
+      42,
+      6
+    ],
+    "tps": 4731.025084893697,
+    "p95": 247.5786719005555,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-1-cap",
+    "group": "cap",
+    "mode": "single",
+    "counts": [
+      48,
+      0
+    ],
+    "tps": 5112.017181798074,
+    "p95": 196.92465271800756,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-2-cap",
+    "group": "cap",
+    "mode": "balanced",
+    "counts": [
+      24,
+      24
+    ],
+    "tps": 8689.353411598768,
+    "p95": 70.00968577340245,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-2-cap",
+    "group": "cap",
+    "mode": "skew",
+    "counts": [
+      42,
+      6
+    ],
+    "tps": 4981.383351453807,
+    "p95": 212.79697832651436,
+    "errors": 0
+  },
+  {
+    "tag": "source-skew-2-cap",
+    "group": "cap",
+    "mode": "single",
+    "counts": [
+      48,
+      0
+    ],
+    "tps": 5187.576467318773,
+    "p95": 208.0936294514686,
+    "errors": 0
+  }
+]

@@ -1,0 +1,6 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" extra_controls.py run
+"$p" extra_controls.py H1
+while [[ ! -f data/extra32-report-H2.json ]];do if [[ -f logs/61-extra-correct.rc ]];then exit 0;fi;sleep 6;done
+"$p" extra_controls.py H2

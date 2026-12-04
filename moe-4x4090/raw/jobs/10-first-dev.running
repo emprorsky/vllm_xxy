@@ -1,0 +1,2 @@
+set -eu -o pipefail
+bash initial-dev.sh

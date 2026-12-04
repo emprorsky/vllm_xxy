@@ -1,0 +1,14 @@
+ready graph-small-rt128 44.31464409828186
+data/replay-graph-small-rt128-fit-warm-mixed-0.json 3272.519138587332 290.28477375395585 0
+data/replay-graph-small-rt128-dp0-correct-correct-mixed-0.json 2593.458694774458 None 0
+data/replay-graph-small-rt128-dp1-correct-correct-mixed-0.json 3153.810174557136 None 0
+data/replay-graph-small-rt128-dev-main-mixed-0.json 20959.668222896093 63.43732490204275 0
+data/replay-graph-small-rt128-dev-main-mixed-1.json 19706.44923223645 57.91826932691038 0
+data/replay-graph-small-rt128-dev-main-mixed-2.json 20881.787682261493 63.35431821644306 0
+data/replay-graph-small-rt128-dev-main-mixed-3.json 21829.98416786308 51.29406428895891 0
+data/replay-graph-small-rt128-dev-main-mixed-4.json 19985.951234390108 64.06865082681179 0
+data/replay-graph-small-rt128-dev-main-mixed-5.json 21678.997431078154 51.82390711270273 0
+data/replay-graph-small-rt128-dev-main-mixed-6.json 22789.602628262634 46.78553747944534 0
+data/replay-graph-small-rt128-dev-decode-mixed-0.json 5492.363603187228 69.04528224840757 0
+data/replay-graph-small-rt128-dev-decode-mixed-1.json 5578.114211156017 54.72995485179126 0
+data/replay-graph-small-rt128-dev-decode-mixed-2.json 5595.755971370798 57.36491265706718 0

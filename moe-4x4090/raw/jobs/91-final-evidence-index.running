@@ -1,0 +1,2 @@
+set -eu -o pipefail
+/root/miniconda3/envs/vllm-dev/bin/python enable_cutoff_report.py

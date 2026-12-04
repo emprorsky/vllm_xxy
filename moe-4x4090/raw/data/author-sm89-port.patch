@@ -1,0 +1,17 @@
+--- integration/runner.py
++++ integration/runner.py
+@@ -93,7 +93,13 @@
+             p.tensor_parallel_size == 1 and p.data_parallel_size != 2
+         ):
+             raise ValueError("RouteEP requires TP2/DP1,2 or TP1/DP2")
+-        if p.all2all_backend != "deepep_high_throughput":
++        standalone_agrs = (
++            p.all2all_backend == "allgather_reducescatter"
++            and os.environ.get("MINIEP_TRANSPORT") == "nccl"
++            and p.tensor_parallel_size == p.data_parallel_size == 2
++            and cfg.model_config.hf_text_config.model_type == "qwen3_moe"
++        )
++        if p.all2all_backend != "deepep_high_throughput" and not standalone_agrs:
+             raise ValueError(f"unsupported RouteEP framework backend {p.all2all_backend!r}")
+         if p.data_parallel_size not in (1, 2):
+             raise ValueError(f"RouteEP requires DP=1/2, got {p.data_parallel_size}")

@@ -1,0 +1,27 @@
+--- model_executor/layers/fused_moe/experts/triton_moe.py
++++ model_executor/layers/fused_moe/experts/triton_moe.py
+@@ -698,9 +698,21 @@
+                 num_align_experts,
+             )
+         else:
+-            self.activation(
+-                activation, intermediate_cache2, intermediate_cache1.view(-1, N)
+-            )
++            import os
++            from vllm.logger import init_logger
++            logger = init_logger(__name__)
++            if (skip_invalid and self.quant_dtype is None
++                and self.activation_config.clamp_limit is None and activation == MoEActivation.SILU
++                and hidden_states.dtype == torch.bfloat16 and N == 1536 and top_k_num == 8
++                and num_tokens >= int(os.environ['EP_SPARSE_MIN']) and not use_sorted_a):
++                from vllm.model_executor.layers.fused_moe.experts import sparse_swiglu
++                if not getattr(self, '_sparse_seen', False):
++                    self._sparse_seen = True
++                    logger.info("EP4 sparse SwiGLU hit M=%s", num_tokens)
++                sparse_swiglu.apply(intermediate_cache1.view(-1,N), intermediate_cache2, topk_ids, expert_map)
++            else:
++                self.activation(activation, intermediate_cache2, intermediate_cache1.view(-1,N))
++
+ 
+             # Row-local schemes quantize per row, but a per-tensor dynamic
+             # scale spans the whole activation. Restrict it to routed rows so

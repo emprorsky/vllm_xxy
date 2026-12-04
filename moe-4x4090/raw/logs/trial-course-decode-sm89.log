@@ -1,0 +1,12 @@
+ready course-decode-sm89 43.2622652053833
+data/replay-course-decode-sm89-fit-warm-mixed-0.json 4018.504995104364 243.7464309390625 0
+data/replay-course-decode-sm89-dp0-correct-correct-mixed-0.json 1980.6998742880037 None 0
+data/replay-course-decode-sm89-dp1-correct-correct-mixed-0.json 2051.1208102708483 None 0
+data/replay-course-decode-sm89-dev-main-mixed-0.json 14360.191550562839 70.19098969176412 0
+data/replay-course-decode-sm89-dev-main-mixed-1.json 18059.738020774956 55.107480473816395 0
+data/replay-course-decode-sm89-dev-main-mixed-2.json 12530.36838803005 88.55963503010567 0
+data/replay-course-decode-sm89-dev-main-mixed-3.json 16816.665697562676 62.244498543441296 0
+data/replay-course-decode-sm89-dev-main-mixed-4.json 15657.607395220717 73.8408612087369 0
+data/replay-course-decode-sm89-dev-decode-mixed-0.json 3420.791273588349 304.23457035794854 0
+data/replay-course-decode-sm89-dev-decode-mixed-1.json 3946.714952046294 55.771744484081864 0
+data/replay-course-decode-sm89-dev-decode-mixed-2.json 3762.1595773815593 69.4507678039372 0

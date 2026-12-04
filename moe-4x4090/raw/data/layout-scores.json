@@ -1,0 +1,338 @@
+[
+  {
+    "group": "A",
+    "layer": 0,
+    "split": "fit",
+    "busiest_mean": 901.0,
+    "imbalance": 1.1979646289270587
+  },
+  {
+    "group": "A",
+    "layer": 0,
+    "split": "dev",
+    "busiest_mean": 981.5833333333334,
+    "imbalance": 1.17664148100243
+  },
+  {
+    "group": "C",
+    "layer": 0,
+    "split": "fit",
+    "busiest_mean": 807.9375,
+    "imbalance": 1.081882516951958
+  },
+  {
+    "group": "C",
+    "layer": 0,
+    "split": "dev",
+    "busiest_mean": 907.0,
+    "imbalance": 1.0922496127519181
+  },
+  {
+    "group": "D",
+    "layer": 0,
+    "split": "fit",
+    "busiest_mean": 761.25,
+    "imbalance": 1.0137184526755543
+  },
+  {
+    "group": "D",
+    "layer": 0,
+    "split": "dev",
+    "busiest_mean": 874.4166666666666,
+    "imbalance": 1.0466658206859665
+  },
+  {
+    "group": "A",
+    "layer": 1,
+    "split": "fit",
+    "busiest_mean": 842.6875,
+    "imbalance": 1.1256098097906693
+  },
+  {
+    "group": "A",
+    "layer": 1,
+    "split": "dev",
+    "busiest_mean": 921.4166666666666,
+    "imbalance": 1.126967240818488
+  },
+  {
+    "group": "C",
+    "layer": 1,
+    "split": "fit",
+    "busiest_mean": 834.1875,
+    "imbalance": 1.1129845443906328
+  },
+  {
+    "group": "C",
+    "layer": 1,
+    "split": "dev",
+    "busiest_mean": 905.1666666666666,
+    "imbalance": 1.0939343523469667
+  },
+  {
+    "group": "D",
+    "layer": 1,
+    "split": "fit",
+    "busiest_mean": 766.4375,
+    "imbalance": 1.0202256072264047
+  },
+  {
+    "group": "D",
+    "layer": 1,
+    "split": "dev",
+    "busiest_mean": 888.0833333333334,
+    "imbalance": 1.0642711431292957
+  },
+  {
+    "group": "A",
+    "layer": 2,
+    "split": "fit",
+    "busiest_mean": 936.5625,
+    "imbalance": 1.26560052043419
+  },
+  {
+    "group": "A",
+    "layer": 2,
+    "split": "dev",
+    "busiest_mean": 1034.1666666666667,
+    "imbalance": 1.2661122866524817
+  },
+  {
+    "group": "C",
+    "layer": 2,
+    "split": "fit",
+    "busiest_mean": 889.625,
+    "imbalance": 1.2081526869336594
+  },
+  {
+    "group": "C",
+    "layer": 2,
+    "split": "dev",
+    "busiest_mean": 985.0833333333334,
+    "imbalance": 1.1997890199215917
+  },
+  {
+    "group": "D",
+    "layer": 2,
+    "split": "fit",
+    "busiest_mean": 771.3125,
+    "imbalance": 1.0281210043311764
+  },
+  {
+    "group": "D",
+    "layer": 2,
+    "split": "dev",
+    "busiest_mean": 902.0833333333334,
+    "imbalance": 1.086270216791582
+  },
+  {
+    "group": "A",
+    "layer": 3,
+    "split": "fit",
+    "busiest_mean": 881.625,
+    "imbalance": 1.1492395022194544
+  },
+  {
+    "group": "A",
+    "layer": 3,
+    "split": "dev",
+    "busiest_mean": 959.5833333333334,
+    "imbalance": 1.1513604021666062
+  },
+  {
+    "group": "C",
+    "layer": 3,
+    "split": "fit",
+    "busiest_mean": 883.125,
+    "imbalance": 1.1880886864657474
+  },
+  {
+    "group": "C",
+    "layer": 3,
+    "split": "dev",
+    "busiest_mean": 958.5,
+    "imbalance": 1.1589278226325515
+  },
+  {
+    "group": "D",
+    "layer": 3,
+    "split": "fit",
+    "busiest_mean": 775.75,
+    "imbalance": 1.0339498767536723
+  },
+  {
+    "group": "D",
+    "layer": 3,
+    "split": "dev",
+    "busiest_mean": 908.75,
+    "imbalance": 1.082555361108865
+  },
+  {
+    "group": "A",
+    "layer": 4,
+    "split": "fit",
+    "busiest_mean": 950.1875,
+    "imbalance": 1.2747078703917394
+  },
+  {
+    "group": "A",
+    "layer": 4,
+    "split": "dev",
+    "busiest_mean": 1031.8333333333333,
+    "imbalance": 1.2529745711339377
+  },
+  {
+    "group": "C",
+    "layer": 4,
+    "split": "fit",
+    "busiest_mean": 892.8125,
+    "imbalance": 1.2015952779264767
+  },
+  {
+    "group": "C",
+    "layer": 4,
+    "split": "dev",
+    "busiest_mean": 968.3333333333334,
+    "imbalance": 1.174442552259552
+  },
+  {
+    "group": "D",
+    "layer": 4,
+    "split": "fit",
+    "busiest_mean": 770.3125,
+    "imbalance": 1.0233354853918337
+  },
+  {
+    "group": "D",
+    "layer": 4,
+    "split": "dev",
+    "busiest_mean": 890.0,
+    "imbalance": 1.0661561007643725
+  },
+  {
+    "group": "A",
+    "layer": 5,
+    "split": "fit",
+    "busiest_mean": 1062.1875,
+    "imbalance": 1.4011907880298389
+  },
+  {
+    "group": "A",
+    "layer": 5,
+    "split": "dev",
+    "busiest_mean": 1158.4166666666667,
+    "imbalance": 1.3569275817159197
+  },
+  {
+    "group": "C",
+    "layer": 5,
+    "split": "fit",
+    "busiest_mean": 884.25,
+    "imbalance": 1.1897730136418918
+  },
+  {
+    "group": "C",
+    "layer": 5,
+    "split": "dev",
+    "busiest_mean": 970.1666666666666,
+    "imbalance": 1.186404486079638
+  },
+  {
+    "group": "D",
+    "layer": 5,
+    "split": "fit",
+    "busiest_mean": 771.5625,
+    "imbalance": 1.0293094420832825
+  },
+  {
+    "group": "D",
+    "layer": 5,
+    "split": "dev",
+    "busiest_mean": 890.5,
+    "imbalance": 1.065801998654737
+  },
+  {
+    "group": "A",
+    "layer": 6,
+    "split": "fit",
+    "busiest_mean": 965.375,
+    "imbalance": 1.330206024883719
+  },
+  {
+    "group": "A",
+    "layer": 6,
+    "split": "dev",
+    "busiest_mean": 1073.3333333333333,
+    "imbalance": 1.3369322736089462
+  },
+  {
+    "group": "C",
+    "layer": 6,
+    "split": "fit",
+    "busiest_mean": 966.25,
+    "imbalance": 1.314385141178813
+  },
+  {
+    "group": "C",
+    "layer": 6,
+    "split": "dev",
+    "busiest_mean": 1052.0,
+    "imbalance": 1.2978964845968808
+  },
+  {
+    "group": "D",
+    "layer": 6,
+    "split": "fit",
+    "busiest_mean": 776.5,
+    "imbalance": 1.0351363871419959
+  },
+  {
+    "group": "D",
+    "layer": 6,
+    "split": "dev",
+    "busiest_mean": 946.0833333333334,
+    "imbalance": 1.13380117736921
+  },
+  {
+    "group": "A",
+    "layer": 7,
+    "split": "fit",
+    "busiest_mean": 1208.1875,
+    "imbalance": 1.6158421919092674
+  },
+  {
+    "group": "A",
+    "layer": 7,
+    "split": "dev",
+    "busiest_mean": 1294.0833333333333,
+    "imbalance": 1.564865375506477
+  },
+  {
+    "group": "C",
+    "layer": 7,
+    "split": "fit",
+    "busiest_mean": 970.625,
+    "imbalance": 1.3064302156048622
+  },
+  {
+    "group": "C",
+    "layer": 7,
+    "split": "dev",
+    "busiest_mean": 1015.1666666666666,
+    "imbalance": 1.2272998480885102
+  },
+  {
+    "group": "D",
+    "layer": 7,
+    "split": "fit",
+    "busiest_mean": 782.5,
+    "imbalance": 1.040878866512672
+  },
+  {
+    "group": "D",
+    "layer": 7,
+    "split": "dev",
+    "busiest_mean": 965.1666666666666,
+    "imbalance": 1.1578582159867647
+  }
+]

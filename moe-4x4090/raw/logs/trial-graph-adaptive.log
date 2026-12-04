@@ -1,0 +1,16 @@
+ready graph-adaptive 36.24890685081482
+data/replay-graph-adaptive-fit-warm-mixed-0.json 5144.59308254399 74.14476657286285 0
+data/replay-graph-adaptive-dp0-correct-correct-mixed-0.json 2565.5519191556796 None 0
+data/replay-graph-adaptive-dp1-correct-correct-mixed-0.json 2956.4862038699157 None 0
+data/replay-graph-adaptive-dev-main-mixed-0.json 18826.75882862499 69.61673083715141 0
+data/replay-graph-adaptive-dev-main-mixed-1.json 21168.149500914682 57.202051067724824 0
+data/replay-graph-adaptive-dev-main-mixed-2.json 19431.90234459148 64.54302808269858 0
+data/replay-graph-adaptive-dev-main-mixed-3.json 19970.8354669087 67.28786365129054 0
+data/replay-graph-adaptive-dev-main-mixed-4.json 20917.734111742582 51.273357681930065 0
+data/replay-graph-adaptive-dev-main-mixed-5.json 21650.672213196878 51.682117814198136 0
+data/replay-graph-adaptive-dev-main-mixed-6.json 20208.301894448858 61.48502975702286 0
+data/replay-graph-adaptive-dev-decode-mixed-0.json 5421.20204676197 56.724481005221605 0
+data/replay-graph-adaptive-dev-decode-mixed-1.json 5402.200410130777 52.53536952659488 0
+data/replay-graph-adaptive-dev-decode-mixed-2.json 4738.258739039606 54.245088156312704 0
+{'ref': 'graph-A-dp0', 'candidate': 'graph-adaptive-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'graph-A-dp1', 'candidate': 'graph-adaptive-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}

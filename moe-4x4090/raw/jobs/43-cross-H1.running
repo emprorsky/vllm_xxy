@@ -1,0 +1,6 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" strengthen-evidence.py
+while [[ ! -f data/confirmed-H1.json ]];do sleep 8;done
+"$p" external_loads.py H1
+"$p" trace_frozen.py H1

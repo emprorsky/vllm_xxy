@@ -1,0 +1,8 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+for g in A A C D B;do
+ tag=pin-$g
+ [[ ! -f "data/service-$tag.json" ]] || tag=pin-A2
+ "$P" serve_batch.py "$tag" "$g" pinned-client.sh >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$P" check_accuracy.py "pin-A-dp$r" "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

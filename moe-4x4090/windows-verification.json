@@ -1,0 +1,14 @@
+{
+  "beijing": "2026-12-04T08:53:58.7696883+08:00",
+  "archive_sha256": "1b96767951b646f8ad22ef07342158b73f895fceb2e7a594a9fda828c3cc734f",
+  "archive_bytes": 32069620,
+  "files": 4245,
+  "manifest_files": 4245,
+  "payload_bytes": 100918022,
+  "author_matches": true,
+  "bad": [],
+  "watchdog_remaining": 0,
+  "tagged_processes": 0,
+  "truncated": [],
+  "verified": true
+}

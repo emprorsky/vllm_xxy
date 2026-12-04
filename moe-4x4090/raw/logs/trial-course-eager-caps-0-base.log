@@ -1,0 +1,12 @@
+ready course-eager-caps-0-base 41.32681584358215
+data/replay-course-eager-caps-0-base-fit-warm-mixed-0.json 2272.6507280294118 94.56819873303147 0
+data/replay-course-eager-caps-0-base-dp0-correct-correct-mixed-0.json 904.7627522872418 None 0
+data/replay-course-eager-caps-0-base-dp1-correct-correct-mixed-0.json 886.8040838280808 None 0
+data/replay-course-eager-caps-0-base-dev-main-mixed-0.json 8849.400974099115 73.82124718278646 0
+data/replay-course-eager-caps-0-base-dev-main-mixed-1.json 9134.94905914368 58.55347118340432 0
+data/replay-course-eager-caps-0-base-dev-main-mixed-2.json 7139.167171699949 68.6956764664501 0
+data/replay-course-eager-caps-0-base-dev-main-mixed-3.json 8878.472085752624 64.74612727761269 0
+data/replay-course-eager-caps-0-base-dev-main-mixed-4.json 8896.215584614332 64.23509330488741 0
+data/replay-course-eager-caps-0-base-dev-decode-mixed-0.json 979.9517205813672 335.07931362837553 0
+data/replay-course-eager-caps-0-base-dev-decode-mixed-1.json 1034.5297915081796 51.13253607414663 0
+data/replay-course-eager-caps-0-base-dev-decode-mixed-2.json 1001.2373332021845 210.52070762962103 0

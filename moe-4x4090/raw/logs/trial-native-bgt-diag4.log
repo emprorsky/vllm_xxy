@@ -1,0 +1,14 @@
+ready native-bgt-diag4 86.30651783943176
+data/replay-native-bgt-diag4-fit-warm-mixed-0.json 1058.502155294422 1233.4462551865724 0
+data/replay-native-bgt-diag4-dp0-correct-correct-mixed-0.json 1619.6597257027984 None 0
+data/replay-native-bgt-diag4-dp1-correct-correct-mixed-0.json 2052.002819117844 None 0
+data/replay-native-bgt-diag4-dev-main-mixed-0.json 10531.164774095894 133.94391406327486 0
+data/replay-native-bgt-diag4-dev-main-mixed-1.json 12296.772300041186 97.81625685282052 0
+data/replay-native-bgt-diag4-dev-main-mixed-2.json 11693.556170935932 110.61209798790514 0
+data/replay-native-bgt-diag4-dev-main-mixed-3.json 15227.349608165734 96.44408887252212 0
+data/replay-native-bgt-diag4-dev-main-mixed-4.json 18472.601060366742 66.956338705495 0
+data/replay-native-bgt-diag4-dev-main-mixed-5.json 13484.07523249295 104.46593626402318 0
+data/replay-native-bgt-diag4-dev-main-mixed-6.json 15342.079385522475 85.07601176388562 0
+data/replay-native-bgt-diag4-dev-decode-mixed-0.json 3978.8260675584756 120.24271055124696 0
+data/replay-native-bgt-diag4-dev-decode-mixed-1.json 4623.243490623015 73.64107798784971 0
+data/replay-native-bgt-diag4-dev-decode-mixed-2.json 4255.562977856271 68.95808614790438 0

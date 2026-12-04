@@ -1,0 +1,14 @@
+ready graph-local-chunk 39.24039578437805
+data/replay-graph-local-chunk-fit-warm-mixed-0.json 5337.475885055511 62.27596984244881 0
+data/replay-graph-local-chunk-dp0-correct-correct-mixed-0.json 2483.6010123728734 None 0
+data/replay-graph-local-chunk-dp1-correct-correct-mixed-0.json 2462.670726387059 None 0
+data/replay-graph-local-chunk-dev-main-mixed-0.json 16598.063543490538 79.71518402919173 0
+data/replay-graph-local-chunk-dev-main-mixed-1.json 14157.572979117305 104.08454188145697 0
+data/replay-graph-local-chunk-dev-main-mixed-2.json 21731.862109026457 53.410909278318286 0
+data/replay-graph-local-chunk-dev-main-mixed-3.json 21252.1187295001 52.429486624896526 0
+data/replay-graph-local-chunk-dev-main-mixed-4.json 21332.666782195665 52.11321730166674 0
+data/replay-graph-local-chunk-dev-main-mixed-5.json 20553.980523095255 63.15357647836209 0
+data/replay-graph-local-chunk-dev-main-mixed-6.json 20924.420387711503 62.24431409500539 0
+data/replay-graph-local-chunk-dev-decode-mixed-0.json 5582.19314557535 60.23352490738034 0
+data/replay-graph-local-chunk-dev-decode-mixed-1.json 5479.920633797022 64.4375593867153 0
+data/replay-graph-local-chunk-dev-decode-mixed-2.json 5709.5338354798205 51.5834501478821 0

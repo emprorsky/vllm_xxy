@@ -1,0 +1,34 @@
+--- local_align.py
++++ local_align.py
+@@ -1,8 +1,8 @@
+ """Compact only this GPU's routed branches into BM-sized expert blocks."""
+ import torch
+ from vllm.triton_utils import triton, tl
+-@triton.jit
+-def count_and_prefix(IDS,MAP,OFF,COUNT,TOTAL,N:tl.constexpr,E:tl.constexpr,BM:tl.constexpr,V:tl.constexpr):
++@triton.jit(do_not_specialize=["N"])
++def count_and_prefix_runtime(IDS,MAP,OFF,COUNT,TOTAL,N,E:tl.constexpr,BM:tl.constexpr,V:tl.constexpr):
+     i=tl.arange(0,V)
+     g=tl.load(IDS+i,mask=i<N,other=0)
+     local=tl.load(MAP+g,mask=i<N,other=-1)
+@@ -12,8 +12,8 @@
+     j=tl.arange(0,E)
+     tl.store(OFF+j,inclusive-blocks);tl.store(COUNT+j,bins)
+     tl.store(TOTAL,tl.sum(blocks,0)*BM)
+-@triton.jit
+-def compact_rows(IDS,MAP,OFF,COUNT,SORTED,EXPERT,N:tl.constexpr,E:tl.constexpr,BM:tl.constexpr,V:tl.constexpr,MAX_BLOCKS:tl.constexpr):
++@triton.jit(do_not_specialize=["N"])
++def compact_rows_runtime(IDS,MAP,OFF,COUNT,SORTED,EXPERT,N,E:tl.constexpr,BM:tl.constexpr,V:tl.constexpr,MAX_BLOCKS:tl.constexpr):
+     e=tl.program_id(0);count=tl.load(COUNT+e)
+     if count>0:
+         off=tl.load(OFF+e);i=tl.arange(0,V)
+@@ -30,7 +30,7 @@
+     dev=ids.device;kw=dict(device=dev,dtype=torch.int32)
+     sorted_ids=torch.empty(max_blocks*bm,**kw);expert=torch.empty(max_blocks,**kw);total=torch.empty(1,**kw)
+     offsets=torch.empty(experts,**kw);counts=torch.empty_like(offsets);v=triton.next_power_of_2(n)
+-    count_and_prefix[(1,)](ids,emap,offsets,counts,total,n,experts,bm,v,num_warps=4)
+-    compact_rows[(experts,)](ids,emap,offsets,counts,sorted_ids,expert,n,experts,bm,v,triton.next_power_of_2(triton.cdiv(n,bm)),num_warps=4)
++    count_and_prefix_runtime[(1,)](ids,emap,offsets,counts,total,n,experts,bm,v,num_warps=4)
++    compact_rows_runtime[(experts,)](ids,emap,offsets,counts,sorted_ids,expert,n,experts,bm,v,triton.next_power_of_2(triton.cdiv(n,bm)),num_warps=4)
+     return sorted_ids,expert,total
+ 

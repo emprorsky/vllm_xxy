@@ -1,0 +1,14 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-fold.py;export EP_OBS_PATH="$PWD/fold-overlay"
+(
+ exec 9>gpu.lock;flock 9
+ timeout -k 5 100 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 fold_check.py >logs/fold-bits.log 2>&1
+)
+export EP_GRAPHS=default
+for setting in gather-32 gather-256 gather-8192 allreduce-256;do
+ export EP_FOLD_KIND=${setting%-*} EP_FOLD_LIMIT=${setting##*-}
+ tag=graph-fold-$setting
+ "$p" serve_batch.py "$tag" A tune-client.sh --timeout 450 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py "graph-A-dp$r" "$tag-dp$r" >>"logs/trial-$tag.log";done
+done

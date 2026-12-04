@@ -1,0 +1,9 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-dp.py;export EP_OBS_PATH="$PWD/dp-debt" EP_GRAPHS=default
+for unit in 96 48 192;do
+ export EP_DEBT_UNIT=$unit;tag=graph-dp-$unit
+ "$p" serve_batch.py "$tag" A tune-client.sh --timeout 440 >"logs/trial-$tag.log" 2>&1 || continue
+ for r in 0 1;do "$p" check_accuracy.py graph-A-dp$r "$tag-dp$r" >>"logs/trial-$tag.log";done
+done
+EP_DEBT_AUDIT=1 EP_DEBT_UNIT=96 "$p" serve_batch.py dp-audit A dev.sh --timeout 450 >logs/trial-dp-audit.log 2>&1

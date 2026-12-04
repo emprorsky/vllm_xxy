@@ -1,0 +1,2 @@
+FROZEN H2 graph-repfix-tree-8
+{'split': 'H2', 'candidate': 'graph-repfix-tree-8', 'best': 'A', 'relative_throughput': 0.02966850393787346, 'paired_wins': 5, 'relative_ttft_p95': -0.09549741250906385, 'correct': True, 'passed': False}

@@ -1,0 +1,18 @@
+--- 
++++ 
+@@ -191,6 +191,15 @@
+             hidden_states.shape[0] // dist_group.world_size,
+             dist_group,
+         )
++        from vllm.distributed.device_communicators import rs_policy
++        strategy = rs_policy.strategy(hidden_states, sizes)
++        if strategy != "native":
++            if not getattr(self, "_rsp_seen", None):
++                self._rsp_seen = set()
++            if strategy not in self._rsp_seen:
++                self._rsp_seen.add(strategy)
++                logger.info("EP4 calibrated return name=%s sizes=%s", strategy, sizes)
++            return rs_policy.run(dist_group, hidden_states, output, sizes, strategy)
+         return dist_group.reduce_scatterv_into_output(
+             hidden_states,
+             output,

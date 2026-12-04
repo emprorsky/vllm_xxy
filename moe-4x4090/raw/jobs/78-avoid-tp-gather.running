@@ -1,0 +1,8 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-dup-input.py
+(
+ exec 9>gpu.lock;flock 9
+ EP_TREE_FILE="$PWD/data/nccl-trees.json" timeout -k 6 130 bash native-env.sh -m torch.distributed.run --standalone --nproc-per-node=4 dup_check.py
+)
+"$p" dup_service.py

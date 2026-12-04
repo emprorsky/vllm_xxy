@@ -1,0 +1,4 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-hier.py
+for v in list packet;do "$p" launch-graph-tag.py graph-hier-$v || continue;done

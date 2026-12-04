@@ -1,0 +1,3 @@
+set -eu -o pipefail
+while ! test -f data/qwen3-8layer/sha256.json;do sleep 2;done
+/root/miniconda3/envs/vllm-dev/bin/python audit-model.py

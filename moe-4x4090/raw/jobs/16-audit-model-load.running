@@ -1,0 +1,9 @@
+set -eu -o pipefail
+P=/root/miniconda3/envs/vllm-dev/bin/python
+while ! test -f logs/10-first-dev.rc;do sleep 3;done
+export EP_OBS_PATH="$PWD/weight-observation"
+for g in A C D;do
+ t=weights-$g; "$P" serve_batch.py "$t" "$g" audit-client.sh >"logs/trial-$t.log" 2>&1 || true
+ if test -f "data/replay-$t-correct-correct-mixed-0.json";then "$P" check_accuracy.py dev01-A "$t";fi
+done
+"$P" compare_weights.py

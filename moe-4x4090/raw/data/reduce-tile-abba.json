@@ -1,0 +1,46 @@
+[
+  {
+    "tag": "tree-tiles-0-default",
+    "group": "default",
+    "tps": 20327.913800592254,
+    "p95": 61.35795130394399,
+    "correct": [
+      16,
+      16
+    ],
+    "errors": 0
+  },
+  {
+    "tag": "tree-tiles-1-tuned",
+    "group": "tuned",
+    "tps": 20460.945652587063,
+    "p95": 53.708090260624886,
+    "correct": [
+      16,
+      16
+    ],
+    "errors": 0
+  },
+  {
+    "tag": "tree-tiles-2-tuned",
+    "group": "tuned",
+    "tps": 20071.75137521229,
+    "p95": 54.03554728254676,
+    "correct": [
+      16,
+      16
+    ],
+    "errors": 0
+  },
+  {
+    "tag": "tree-tiles-3-default",
+    "group": "default",
+    "tps": 20434.16470944231,
+    "p95": 55.64142684452236,
+    "correct": [
+      16,
+      16
+    ],
+    "errors": 0
+  }
+]

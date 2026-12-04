@@ -1,0 +1,722 @@
+{
+  "0,1,1": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,1,2": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,2,2": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,2,4": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,4,4": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,4,8": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,8,8": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,16,16": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,8,32": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,16,64": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,32,32": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,32,128": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,64,64": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,64,128": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,128,128": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,64,256": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,128,256": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,256,256": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,256,512": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,512,512": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,2,1": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,4,2": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,8,4": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,32,8": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,64,16": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,128,32": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,128,64": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,256,64": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,256,128": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "0,512,256": {
+    "code": 77430,
+    "order": "(0, ((1, 2), 3))",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,1,1": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,1,2": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,2,2": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,2,4": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,4,4": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,4,8": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,8,8": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,16,16": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,8,32": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,16,64": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,32,32": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,32,128": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,64,64": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,64,128": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,128,128": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,64,256": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,128,256": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,256,256": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,256,512": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,512,512": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,2,1": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,4,2": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,8,4": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,32,8": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,64,16": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,128,32": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,128,64": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,256,64": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,256,128": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "1,512,256": {
+    "code": 68710,
+    "order": "((0, (2, 3)), 1)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,1,1": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,1,2": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,2,2": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,2,4": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,4,4": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,4,8": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,8,8": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,16,16": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,8,32": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,16,64": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,32,32": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,32,128": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,64,64": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,64,128": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,128,128": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,64,256": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,128,256": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,256,256": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,256,512": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,512,512": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,2,1": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,4,2": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,8,4": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,32,8": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,64,16": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,128,32": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,128,64": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,256,64": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,256,128": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "2,512,256": {
+    "code": 71490,
+    "order": "(((0, 3), 1), 2)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,1,1": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,1,2": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,2,2": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,2,4": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,4,4": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,4,8": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,8,8": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,16,16": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,8,32": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,16,64": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,32,32": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,32,128": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,64,64": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,64,128": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,128,128": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,64,256": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,128,256": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,256,256": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,256,512": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,512,512": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,2,1": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,4,2": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,8,4": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,32,8": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,64,16": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,128,32": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,128,64": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,256,64": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,256,128": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  },
+  "3,512,256": {
+    "code": 74730,
+    "order": "(((0, 1), 2), 3)",
+    "perfect": true,
+    "min_match": 1.0
+  }
+}

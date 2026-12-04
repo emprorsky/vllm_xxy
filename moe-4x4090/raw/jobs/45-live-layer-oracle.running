@@ -1,0 +1,8 @@
+set -eu -o pipefail
+p=/root/miniconda3/envs/vllm-dev/bin/python
+"$p" build-rep-probe.py
+for v in native rep;do
+ export EP_OBS_PATH="$PWD/probe-$v";if [[ "$v" == rep ]];then export EP_REPLICA_LAYERS=0,1,2,3,4,5,6,7;fi
+ "$p" serve_batch.py "capture-$v" A rep-probe-client.sh --timeout 440 >"logs/trial-capture-$v.log" 2>&1
+done
+bash native-env.sh rep_oracle.py

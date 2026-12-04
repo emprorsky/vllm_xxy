@@ -1,0 +1,16 @@
+ready packet-8192 34.29622840881348
+data/replay-packet-8192-fit-warm-mixed-0.json 2746.313047186846 73.81893168203524 0
+data/replay-packet-8192-dp0-correct-correct-mixed-0.json 1028.3709519526303 None 0
+data/replay-packet-8192-dp1-correct-correct-mixed-0.json 1124.6212620023773 None 0
+data/replay-packet-8192-dev-main-mixed-0.json 8286.975153506879 80.79398889094591 0
+data/replay-packet-8192-dev-main-mixed-1.json 6830.468329359247 136.42546678893254 0
+data/replay-packet-8192-dev-main-mixed-2.json 9925.27724867411 65.91855883598328 0
+data/replay-packet-8192-dev-main-mixed-3.json 10214.50872066894 65.42217913083732 0
+data/replay-packet-8192-dev-main-mixed-4.json 10244.371080595203 54.65877074748278 0
+data/replay-packet-8192-dev-main-mixed-5.json 10278.919710362205 68.29924583435059 0
+data/replay-packet-8192-dev-main-mixed-6.json 10460.710141405452 66.35039867833257 0
+data/replay-packet-8192-dev-decode-mixed-0.json 1191.2648222776577 62.223261687904596 0
+data/replay-packet-8192-dev-decode-mixed-1.json 1254.1535729381526 58.58729458414018 0
+data/replay-packet-8192-dev-decode-mixed-2.json 1203.7844059371587 55.82560617476701 0
+{'ref': 'pin-A-dp0', 'candidate': 'packet-8192-dp0', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
+{'ref': 'pin-A-dp1', 'candidate': 'packet-8192-dp1', 'exact_requests': 16, 'requests': 16, 'equal_positions': 128, 'total_positions': 128, 'max_logprob_delta_on_common_prefix_top5': 0}
